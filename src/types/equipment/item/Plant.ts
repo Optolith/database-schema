@@ -294,15 +294,15 @@ const ConstantPlantPrice = DB.TypeAlias(import.meta.url, {
         type: DB.Float({ minimum: 0 }),
       }),
       translations: NestedTranslationMap(
-          DB.Optional,
-          "PlantPrice",
-          DB.Object({
-            note: DB.Required({
-              comment: "A note about the price.",
-              type: DB.String({ minLength: 1, markdown: "block" }),
-            }),
+        DB.Optional,
+        "PlantPrice",
+        DB.Object({
+          note: DB.Required({
+            comment: "A note about the price.",
+            type: DB.String({ minLength: 1, markdown: "block" }),
           }),
-        ),
+        }),
+      ),
     }),
 })
 
