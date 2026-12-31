@@ -482,7 +482,21 @@ const optionMatchesSelectOptions = (
         )
       )
     case "Disease":
-      return derivedSelectOptions?.kind === "Diseases"
+      return (
+        derivedSelectOptions?.kind === "Diseases" ||
+        (derivedSelectOptions?.kind === "TradeSecrets" &&
+          getInstanceById("Disease", actualOption.Disease)?.trade_secret !== undefined)
+      )
+    case "Elixir":
+      return (
+        derivedSelectOptions?.kind === "TradeSecrets" &&
+        getInstanceById("Elixir", actualOption.Elixir)?.trade_secret !== undefined
+      )
+    case "HerbalAid":
+      return (
+        derivedSelectOptions?.kind === "TradeSecrets" &&
+        getInstanceById("HerbalAid", actualOption.HerbalAid)?.trade_secret !== undefined
+      )
     case "Element":
       return (
         derivedSelectOptions?.kind === "Elements" &&
@@ -491,16 +505,68 @@ const optionMatchesSelectOptions = (
       )
     case "Language":
       return derivedSelectOptions?.kind === "Languages"
-    case "Poison":
-      return derivedSelectOptions?.kind === "Poisons"
+    case "Poison": {
+      if (derivedSelectOptions?.kind === "Poisons") {
+        return true
+      }
+
+      if (derivedSelectOptions?.kind !== "TradeSecrets") {
+        return false
+      }
+
+      const poison = getInstanceById("Poison", actualOption.Poison)
+      return (
+        poison !== undefined &&
+        (poison.source_type.kind === "AlchemicalPoison" ||
+          (poison.source_type.kind === "AnimalVenom" &&
+            poison.source_type.AnimalVenom.complexity?.kind === "Complex"))
+      )
+    }
     case "Property":
       return derivedSelectOptions?.kind === "Properties"
     case "Race":
       return derivedSelectOptions?.kind === "Races"
     case "SkillApplication":
       return false // only as Child config option
+    case "Talisman":
+      return (
+        derivedSelectOptions?.kind === "TradeSecrets" &&
+        getInstanceById("Talisman", actualOption.Talisman)?.ap_value !== undefined
+      )
     case "TradeSecret":
       return derivedSelectOptions?.kind === "TradeSecrets"
+    case "Ammunition":
+    case "AnimalCare":
+    case "Armor":
+    case "ArmorAccessory":
+    case "BandageOrRemedy":
+    case "Book":
+    case "CeremonialItem":
+    case "Clothes":
+    case "Container":
+    case "IlluminationLightSource":
+    case "IlluminationRefillOrSupply":
+    case "Item":
+    case "Jewelry":
+    case "Laboratory":
+    case "Liebesspielzeug":
+    case "LuxuryGood":
+    case "MagicalArtifact":
+    case "MusicalInstrument":
+    case "OrienteeringAid":
+    case "RopeOrChain":
+    case "SpecialAmmunition":
+    case "Stationery":
+    case "ThievesTool":
+    case "ToolOfTheTrade":
+    case "TravelGearOrTool":
+    case "Vehicle":
+    case "Weapon":
+    case "WeaponAccessory":
+      return (
+        derivedSelectOptions?.kind === "TradeSecrets" &&
+        getInstanceById(actualOption)?.complexity?.kind === "Complex"
+      )
     case "Region":
       return false // not configurable as derived select option
     case "Select":
