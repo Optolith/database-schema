@@ -43,38 +43,40 @@ import type { TSONDBTypes } from "../main.js"
 import { ActivatableIdentifier } from "../types/_IdentifierGroup.ts"
 import type { CacheBuilder } from "./internal.ts"
 import type { ResolvedNewSkillApplication, ResolvedSkillUse } from "./newApplicationsAndUses.ts"
+import type { DerivedTradeSecretIdentifier, DerivedTradeSecretsCache } from "./tradeSecrets.ts"
 
-export type DerivedSelectOptionIdentifier = Case<
-  | "Advantage"
-  | "AnimalShape"
-  | "ArcaneBardTradition"
-  | "ArcaneDancerTradition"
-  | "Aspect"
-  | "BlessedTradition"
-  | "Blessing"
-  | "Cantrip"
-  | "CloseCombatTechnique"
-  | "RangedCombatTechnique"
-  | "Culture"
-  | "Disease"
-  | "Element"
-  | "HomunculusType"
-  | "Language"
-  | "Poison"
-  | "Property"
-  | "Race"
-  | "Script"
-  | "SexPractice"
-  | "Skill"
-  | "Spell"
-  | "Ritual"
-  | "LiturgicalChant"
-  | "Ceremony"
-  | "TargetCategory"
-  | "TradeSecret"
-  | "Patron",
-  string
->
+export type DerivedSelectOptionIdentifier =
+  | Case<
+      | "Advantage"
+      | "AnimalShape"
+      | "ArcaneBardTradition"
+      | "ArcaneDancerTradition"
+      | "Aspect"
+      | "BlessedTradition"
+      | "Blessing"
+      | "Cantrip"
+      | "CloseCombatTechnique"
+      | "RangedCombatTechnique"
+      | "Culture"
+      | "Disease"
+      | "Element"
+      | "HomunculusType"
+      | "Language"
+      | "Poison"
+      | "Property"
+      | "Race"
+      | "Script"
+      | "SexPractice"
+      | "Skill"
+      | "Spell"
+      | "Ritual"
+      | "LiturgicalChant"
+      | "Ceremony"
+      | "TargetCategory"
+      | "Patron",
+      string
+    >
+  | DerivedTradeSecretIdentifier
 
 export type ResolvedSelectOptionIdentifier =
   | RequirableSelectOptionIdentifier
@@ -347,6 +349,7 @@ const getDerivedSelectOptions = (
   entryId: ActivatableIdentifierType,
   database: ReadonlyTSONDB<TSONDBTypes>,
   parentSrc: PublicationRefs,
+  derivedTradeSecrets: DerivedTradeSecretsCache,
 ): DerivedResolvedSelectOption[] => {
   switch (selectOptionCategory.kind) {
     case "Blessings":
@@ -378,23 +381,21 @@ const getDerivedSelectOptions = (
         }))
 
     case "TradeSecrets":
-      return database
-        .getAllInstanceContainersOfEntity("TradeSecret")
-        .map(({ id, content }): DerivedResolvedSelectOption => ({
-          id: Case("TradeSecret", id),
-          content: {
-            parent: entryId,
-            prerequisites: content.prerequisites?.map(p => ({ level: 1, prerequisite: p })),
-            ap_value: content.ap_value,
-            src: content.src,
-            translations: mapObject(content.translations, t10n => ({
-              name: t10n.name,
-              errata: t10n.errata,
-            })),
-          },
-          newApplications: [],
-          uses: [],
-        }))
+      return derivedTradeSecrets.all.map(({ id, content }): DerivedResolvedSelectOption => ({
+        id,
+        content: {
+          parent: entryId,
+          prerequisites: content.prerequisites?.map(p => ({ level: 1, prerequisite: p })),
+          ap_value: content.ap_value,
+          src: content.src,
+          translations: mapObject(content.translations, t10n => ({
+            name: t10n.name,
+            errata: t10n.errata,
+          })),
+        },
+        newApplications: [],
+        uses: [],
+      }))
 
     case "Scripts":
       return database
@@ -1208,10 +1209,11 @@ const getSelectOptions = (
   id: ActivatableIdentifierType,
   database: ReadonlyTSONDB<TSONDBTypes>,
   parentSrc: PublicationRefs,
+  derivedTradeSecrets: DerivedTradeSecretsCache,
 ): ResolvedSelectOption[] => [
   ...(selectOptions.derived === undefined
     ? []
-    : getDerivedSelectOptions(selectOptions.derived, id, database, parentSrc)),
+    : getDerivedSelectOptions(selectOptions.derived, id, database, parentSrc, derivedTradeSecrets)),
   ...getExplicitSelectOptions(id, database),
 ]
 
@@ -1222,6 +1224,7 @@ const getSelectOptionsForResults = (
     id: string
     content: { select_options?: SelectOptions; src: PublicationRefs; translations?: object }
   }[],
+  derivedTradeSecrets: DerivedTradeSecretsCache,
 ) =>
   results.reduce<{
     [id: string]: ResolvedSelectOption[]
@@ -1231,6 +1234,7 @@ const getSelectOptionsForResults = (
       Case(entity, id),
       database,
       content.src,
+      derivedTradeSecrets,
     )
     if (options.length > 0) {
       acc[id] = options
@@ -1251,8 +1255,9 @@ const cacheKeyBase: Record<ActivatableIdentifierType["kind"], null> = mapObject(
 )
 
 export const activatableSelectOptionsCacheBuilder: CacheBuilder<
-  ActivatableSelectOptionsCache
-> = database =>
+  ActivatableSelectOptionsCache,
+  [DerivedTradeSecretsCache]
+> = (database, _settings, derivedTradeSecrets) =>
   Object.fromEntries(
     (Object.keys(cacheKeyBase) as (keyof typeof cacheKeyBase)[]).map(
       (
@@ -1268,6 +1273,7 @@ export const activatableSelectOptionsCacheBuilder: CacheBuilder<
           database,
           entity,
           database.getAllInstanceContainersOfEntity(entity),
+          derivedTradeSecrets,
         ),
       ],
     ),
