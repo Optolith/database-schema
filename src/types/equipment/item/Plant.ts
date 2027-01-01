@@ -21,10 +21,7 @@ export const Plant = DB.Entity(import.meta.url, {
     DB.Object({
       types: DB.Required({
         comment: "The plant types of this plant.",
-        type: DB.Array(DB.IncludeIdentifier(EffectType), {
-          minItems: 1,
-          uniqueItems: true,
-        }),
+        type: DB.Array(DB.IncludeIdentifier(EffectType), { minItems: 1, uniqueItems: true }),
       }),
       occurences: DB.Required({
         comment: "The biomes this plant occurs in and its rarity in those biomes.",
@@ -77,9 +74,7 @@ export const Plant = DB.Entity(import.meta.url, {
           }),
           alternative_names: DB.Optional({
             comment: "A list of alternative names.",
-            type: DB.Array(DB.IncludeIdentifier(AlternativeName), {
-              minItems: 1,
-            }),
+            type: DB.Array(DB.IncludeIdentifier(AlternativeName), { minItems: 1 }),
           }),
           remedies_and_traditions: DB.Required({
             comment: "How this plant is used as a household remedy and in folk traditions.",
@@ -112,9 +107,7 @@ const PlantOccurences = DB.TypeAlias(import.meta.url, {
       {
         items: DB.Optional({
           comment: "The biomes this plant occurs in and its rarity in those biomes.",
-          type: DB.Array(DB.IncludeIdentifier(PlantOccurrence), {
-            minItems: 1,
-          }),
+          type: DB.Array(DB.IncludeIdentifier(PlantOccurrence), { minItems: 1 }),
         }),
         translation: NestedTranslationMap(
           DB.Optional,
@@ -210,9 +203,7 @@ const PlantDifficulty = DB.Enum(import.meta.url, {
   name: "PlantDifficulty",
   values: () => ({
     Constant: DB.EnumCase({ type: DB.Integer() }),
-    Indefinite: DB.EnumCase({
-      type: DB.IncludeIdentifier(IndefinitePlantDescription),
-    }),
+    Indefinite: DB.EnumCase({ type: DB.IncludeIdentifier(IndefinitePlantDescription) }),
   }),
 })
 
@@ -236,12 +227,8 @@ const IndefinitePlantDescription = DB.TypeAlias(import.meta.url, {
 const PlantApplications = DB.Enum(import.meta.url, {
   name: "PlantApplications",
   values: () => ({
-    Constant: DB.EnumCase({
-      type: DB.Array(DB.Integer(), { minItems: 6, maxItems: 6 }),
-    }),
-    Indefinite: DB.EnumCase({
-      type: DB.IncludeIdentifier(IndefinitePlantDescription),
-    }),
+    Constant: DB.EnumCase({ type: DB.Array(DB.Integer(), { minItems: 6, maxItems: 6 }) }),
+    Indefinite: DB.EnumCase({ type: DB.IncludeIdentifier(IndefinitePlantDescription) }),
   }),
 })
 
@@ -251,10 +238,7 @@ const PlantEffect = DB.TypeAlias(import.meta.url, {
     DB.Object({
       types: DB.Optional({
         comment: "The effect type of this plant effect.",
-        type: DB.Array(DB.IncludeIdentifier(EffectType), {
-          minItems: 1,
-          uniqueItems: true,
-        }),
+        type: DB.Array(DB.IncludeIdentifier(EffectType), { minItems: 1, uniqueItems: true }),
       }),
       translations: NestedTranslationMap(
         DB.Required,
@@ -275,9 +259,7 @@ const PlantPrice = DB.Enum(import.meta.url, {
     Constant: DB.EnumCase({
       type: DB.IncludeIdentifier(ConstantPlantPrice),
     }),
-    Indefinite: DB.EnumCase({
-      type: DB.IncludeIdentifier(IndefinitePlantPrice),
-    }),
+    Indefinite: DB.EnumCase({ type: DB.IncludeIdentifier(IndefinitePlantPrice) }),
   }),
 })
 
@@ -432,10 +414,7 @@ const PlantLongevity = DB.TypeAlias(import.meta.url, {
       {
         preservations: DB.Optional({
           comment: "The preservations with alternative effect of this preserved plant",
-          type: DB.Array(HerbalPreservationIdentifier(), {
-            minItems: 1,
-            uniqueItems: true,
-          }),
+          type: DB.Array(HerbalPreservationIdentifier(), { minItems: 1, uniqueItems: true }),
         }),
         translations: NestedTranslationMap(
           DB.Optional,
