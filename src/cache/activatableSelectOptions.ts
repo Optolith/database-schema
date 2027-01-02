@@ -199,7 +199,7 @@ const getSkillishBindingCost = (
 
 const getApValueForSkillish = (
   config:
-    | SelectOptionsAdventurePointsValue<SkillishIdentifier | CombatTechniqueIdentifier>
+    | SelectOptionsAdventurePointsValue<SkillishIdentifier | CombatTechniqueIdentifier | Skill_ID>
     | undefined,
   id: SkillishIdentifier | CombatTechniqueIdentifier,
   ic: ImprovementCost,
@@ -230,8 +230,11 @@ const getApValueForSkillish = (
       )
     case "Fixed":
       return (
-        config.Fixed.map.find(mapping => equalsSkillishIdGroup(mapping.id, id))?.ap_value ??
-        config.Fixed.default
+        config.Fixed.map.find(mapping =>
+          typeof mapping.id === "string"
+            ? mapping.id === fromUniformCase(id)
+            : equalsSkillishIdGroup(mapping.id, id),
+        )?.ap_value ?? config.Fixed.default
       )
     default:
       return assertExhaustive(config)
@@ -301,6 +304,7 @@ const getDerivedSkillishSelectOptions = <E extends SkillishEntityName, ID>(
   category: GenericSkillsSelectOptionCategoryCategory<ID> & {
     skill_applications?: SkillApplicationOrUse[] | undefined
     skill_uses?: SkillApplicationOrUse[] | undefined
+    ap_value?: SelectOptionsAdventurePointsValue<Skill_ID> | undefined
   },
   options: {
     bindingCost?: SelectOptionsBindingCostValue<SkillishIdentifier | CombatTechniqueIdentifier>
@@ -310,7 +314,8 @@ const getDerivedSkillishSelectOptions = <E extends SkillishEntityName, ID>(
   parentSrc: PublicationRefs,
 ) => {
   const { prerequisites } = category
-  const { bindingCost, ap_value } = options
+  const { bindingCost } = options
+  const ap_value = category.ap_value ?? options.ap_value
 
   const instances = database.getAllInstanceContainersOfEntity(entity)
   const filteredInstances = filter === undefined ? instances : instances.filter(filter)
