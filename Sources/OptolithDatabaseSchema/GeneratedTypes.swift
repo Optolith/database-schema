@@ -11115,6 +11115,68 @@ public enum RequirableSelectOptionIdentifier: Decodable, Equatable, Sendable {
 
   case region(Region.ID)
 
+  case ammunition(Ammunition.ID)
+
+  case animalCare(AnimalCare.ID)
+
+  case armor(Armor.ID)
+
+  case armorAccessory(ArmorAccessory.ID)
+
+  case bandageOrRemedy(BandageOrRemedy.ID)
+
+  case book(Book.ID)
+
+  case ceremonialItem(CeremonialItem.ID)
+
+  case clothes(Clothes.ID)
+
+  case container(Container.ID)
+
+  case elixir(Elixir.ID)
+
+  case herbalAid(HerbalAid.ID)
+
+  case illuminationLightSource(IlluminationLightSource.ID)
+
+  case illuminationRefillOrSupply(IlluminationRefillOrSupply.ID)
+
+  case item(Item.ID)
+
+  case jewelry(Jewelry.ID)
+
+  case laboratory(Laboratory.ID)
+
+  case liebesspielzeug(Liebesspielzeug.ID)
+
+  case luxuryGood(LuxuryGood.ID)
+
+  case magicalArtifact(MagicalArtifact.ID)
+
+  case musicalInstrument(MusicalInstrument.ID)
+
+  case orienteeringAid(OrienteeringAid.ID)
+
+  case ropeOrChain(RopeOrChain.ID)
+
+  case specialAmmunition(SpecialAmmunition.ID)
+
+  case stationery(Stationery.ID)
+
+  case talisman(Talisman.ID)
+
+  case thievesTool(ThievesTool.ID)
+
+  case toolOfTheTrade(ToolOfTheTrade.ID)
+
+  case travelGearOrTool(TravelGearOrTool.ID)
+
+  case vehicle(Vehicle.ID)
+
+  case weapon(Weapon.ID)
+
+  case weaponAccessory(WeaponAccessory.ID)
+
   private enum CodingKeys: String, CodingKey {
     case tag = "kind"
     case general = "General"
@@ -11139,6 +11201,37 @@ public enum RequirableSelectOptionIdentifier: Decodable, Equatable, Sendable {
     case arcaneDancerTradition = "ArcaneDancerTradition"
     case element = "Element"
     case region = "Region"
+    case ammunition = "Ammunition"
+    case animalCare = "AnimalCare"
+    case armor = "Armor"
+    case armorAccessory = "ArmorAccessory"
+    case bandageOrRemedy = "BandageOrRemedy"
+    case book = "Book"
+    case ceremonialItem = "CeremonialItem"
+    case clothes = "Clothes"
+    case container = "Container"
+    case elixir = "Elixir"
+    case herbalAid = "HerbalAid"
+    case illuminationLightSource = "IlluminationLightSource"
+    case illuminationRefillOrSupply = "IlluminationRefillOrSupply"
+    case item = "Item"
+    case jewelry = "Jewelry"
+    case laboratory = "Laboratory"
+    case liebesspielzeug = "Liebesspielzeug"
+    case luxuryGood = "LuxuryGood"
+    case magicalArtifact = "MagicalArtifact"
+    case musicalInstrument = "MusicalInstrument"
+    case orienteeringAid = "OrienteeringAid"
+    case ropeOrChain = "RopeOrChain"
+    case specialAmmunition = "SpecialAmmunition"
+    case stationery = "Stationery"
+    case talisman = "Talisman"
+    case thievesTool = "ThievesTool"
+    case toolOfTheTrade = "ToolOfTheTrade"
+    case travelGearOrTool = "TravelGearOrTool"
+    case vehicle = "Vehicle"
+    case weapon = "Weapon"
+    case weaponAccessory = "WeaponAccessory"
   }
 
   private enum Discriminator: String, Decodable {
@@ -11164,6 +11257,37 @@ public enum RequirableSelectOptionIdentifier: Decodable, Equatable, Sendable {
     case arcaneDancerTradition = "ArcaneDancerTradition"
     case element = "Element"
     case region = "Region"
+    case ammunition = "Ammunition"
+    case animalCare = "AnimalCare"
+    case armor = "Armor"
+    case armorAccessory = "ArmorAccessory"
+    case bandageOrRemedy = "BandageOrRemedy"
+    case book = "Book"
+    case ceremonialItem = "CeremonialItem"
+    case clothes = "Clothes"
+    case container = "Container"
+    case elixir = "Elixir"
+    case herbalAid = "HerbalAid"
+    case illuminationLightSource = "IlluminationLightSource"
+    case illuminationRefillOrSupply = "IlluminationRefillOrSupply"
+    case item = "Item"
+    case jewelry = "Jewelry"
+    case laboratory = "Laboratory"
+    case liebesspielzeug = "Liebesspielzeug"
+    case luxuryGood = "LuxuryGood"
+    case magicalArtifact = "MagicalArtifact"
+    case musicalInstrument = "MusicalInstrument"
+    case orienteeringAid = "OrienteeringAid"
+    case ropeOrChain = "RopeOrChain"
+    case specialAmmunition = "SpecialAmmunition"
+    case stationery = "Stationery"
+    case talisman = "Talisman"
+    case thievesTool = "ThievesTool"
+    case toolOfTheTrade = "ToolOfTheTrade"
+    case travelGearOrTool = "TravelGearOrTool"
+    case vehicle = "Vehicle"
+    case weapon = "Weapon"
+    case weaponAccessory = "WeaponAccessory"
   }
 
   public init(from decoder: Decoder) throws {
@@ -11214,6 +11338,68 @@ public enum RequirableSelectOptionIdentifier: Decodable, Equatable, Sendable {
       self = .element(try container.decode(Element.ID.self, forKey: .element))
     case .region:
       self = .region(try container.decode(Region.ID.self, forKey: .region))
+    case .ammunition:
+      self = .ammunition(try container.decode(Ammunition.ID.self, forKey: .ammunition))
+    case .animalCare:
+      self = .animalCare(try container.decode(AnimalCare.ID.self, forKey: .animalCare))
+    case .armor:
+      self = .armor(try container.decode(Armor.ID.self, forKey: .armor))
+    case .armorAccessory:
+      self = .armorAccessory(try container.decode(ArmorAccessory.ID.self, forKey: .armorAccessory))
+    case .bandageOrRemedy:
+      self = .bandageOrRemedy(try container.decode(BandageOrRemedy.ID.self, forKey: .bandageOrRemedy))
+    case .book:
+      self = .book(try container.decode(Book.ID.self, forKey: .book))
+    case .ceremonialItem:
+      self = .ceremonialItem(try container.decode(CeremonialItem.ID.self, forKey: .ceremonialItem))
+    case .clothes:
+      self = .clothes(try container.decode(Clothes.ID.self, forKey: .clothes))
+    case .container:
+      self = .container(try container.decode(Container.ID.self, forKey: .container))
+    case .elixir:
+      self = .elixir(try container.decode(Elixir.ID.self, forKey: .elixir))
+    case .herbalAid:
+      self = .herbalAid(try container.decode(HerbalAid.ID.self, forKey: .herbalAid))
+    case .illuminationLightSource:
+      self = .illuminationLightSource(try container.decode(IlluminationLightSource.ID.self, forKey: .illuminationLightSource))
+    case .illuminationRefillOrSupply:
+      self = .illuminationRefillOrSupply(try container.decode(IlluminationRefillOrSupply.ID.self, forKey: .illuminationRefillOrSupply))
+    case .item:
+      self = .item(try container.decode(Item.ID.self, forKey: .item))
+    case .jewelry:
+      self = .jewelry(try container.decode(Jewelry.ID.self, forKey: .jewelry))
+    case .laboratory:
+      self = .laboratory(try container.decode(Laboratory.ID.self, forKey: .laboratory))
+    case .liebesspielzeug:
+      self = .liebesspielzeug(try container.decode(Liebesspielzeug.ID.self, forKey: .liebesspielzeug))
+    case .luxuryGood:
+      self = .luxuryGood(try container.decode(LuxuryGood.ID.self, forKey: .luxuryGood))
+    case .magicalArtifact:
+      self = .magicalArtifact(try container.decode(MagicalArtifact.ID.self, forKey: .magicalArtifact))
+    case .musicalInstrument:
+      self = .musicalInstrument(try container.decode(MusicalInstrument.ID.self, forKey: .musicalInstrument))
+    case .orienteeringAid:
+      self = .orienteeringAid(try container.decode(OrienteeringAid.ID.self, forKey: .orienteeringAid))
+    case .ropeOrChain:
+      self = .ropeOrChain(try container.decode(RopeOrChain.ID.self, forKey: .ropeOrChain))
+    case .specialAmmunition:
+      self = .specialAmmunition(try container.decode(SpecialAmmunition.ID.self, forKey: .specialAmmunition))
+    case .stationery:
+      self = .stationery(try container.decode(Stationery.ID.self, forKey: .stationery))
+    case .talisman:
+      self = .talisman(try container.decode(Talisman.ID.self, forKey: .talisman))
+    case .thievesTool:
+      self = .thievesTool(try container.decode(ThievesTool.ID.self, forKey: .thievesTool))
+    case .toolOfTheTrade:
+      self = .toolOfTheTrade(try container.decode(ToolOfTheTrade.ID.self, forKey: .toolOfTheTrade))
+    case .travelGearOrTool:
+      self = .travelGearOrTool(try container.decode(TravelGearOrTool.ID.self, forKey: .travelGearOrTool))
+    case .vehicle:
+      self = .vehicle(try container.decode(Vehicle.ID.self, forKey: .vehicle))
+    case .weapon:
+      self = .weapon(try container.decode(Weapon.ID.self, forKey: .weapon))
+    case .weaponAccessory:
+      self = .weaponAccessory(try container.decode(WeaponAccessory.ID.self, forKey: .weaponAccessory))
     }
   }
 }
@@ -40519,6 +40705,68 @@ public enum CommonnessSelectOptionIdentifier: Decodable, Equatable, Sendable {
 
   case region(Region.ID)
 
+  case ammunition(Ammunition.ID)
+
+  case animalCare(AnimalCare.ID)
+
+  case armor(Armor.ID)
+
+  case armorAccessory(ArmorAccessory.ID)
+
+  case bandageOrRemedy(BandageOrRemedy.ID)
+
+  case book(Book.ID)
+
+  case ceremonialItem(CeremonialItem.ID)
+
+  case clothes(Clothes.ID)
+
+  case container(Container.ID)
+
+  case elixir(Elixir.ID)
+
+  case herbalAid(HerbalAid.ID)
+
+  case illuminationLightSource(IlluminationLightSource.ID)
+
+  case illuminationRefillOrSupply(IlluminationRefillOrSupply.ID)
+
+  case item(Item.ID)
+
+  case jewelry(Jewelry.ID)
+
+  case laboratory(Laboratory.ID)
+
+  case liebesspielzeug(Liebesspielzeug.ID)
+
+  case luxuryGood(LuxuryGood.ID)
+
+  case magicalArtifact(MagicalArtifact.ID)
+
+  case musicalInstrument(MusicalInstrument.ID)
+
+  case orienteeringAid(OrienteeringAid.ID)
+
+  case ropeOrChain(RopeOrChain.ID)
+
+  case specialAmmunition(SpecialAmmunition.ID)
+
+  case stationery(Stationery.ID)
+
+  case talisman(Talisman.ID)
+
+  case thievesTool(ThievesTool.ID)
+
+  case toolOfTheTrade(ToolOfTheTrade.ID)
+
+  case travelGearOrTool(TravelGearOrTool.ID)
+
+  case vehicle(Vehicle.ID)
+
+  case weapon(Weapon.ID)
+
+  case weaponAccessory(WeaponAccessory.ID)
+
   private enum CodingKeys: String, CodingKey {
     case tag = "kind"
     case general = "General"
@@ -40543,6 +40791,37 @@ public enum CommonnessSelectOptionIdentifier: Decodable, Equatable, Sendable {
     case arcaneDancerTradition = "ArcaneDancerTradition"
     case element = "Element"
     case region = "Region"
+    case ammunition = "Ammunition"
+    case animalCare = "AnimalCare"
+    case armor = "Armor"
+    case armorAccessory = "ArmorAccessory"
+    case bandageOrRemedy = "BandageOrRemedy"
+    case book = "Book"
+    case ceremonialItem = "CeremonialItem"
+    case clothes = "Clothes"
+    case container = "Container"
+    case elixir = "Elixir"
+    case herbalAid = "HerbalAid"
+    case illuminationLightSource = "IlluminationLightSource"
+    case illuminationRefillOrSupply = "IlluminationRefillOrSupply"
+    case item = "Item"
+    case jewelry = "Jewelry"
+    case laboratory = "Laboratory"
+    case liebesspielzeug = "Liebesspielzeug"
+    case luxuryGood = "LuxuryGood"
+    case magicalArtifact = "MagicalArtifact"
+    case musicalInstrument = "MusicalInstrument"
+    case orienteeringAid = "OrienteeringAid"
+    case ropeOrChain = "RopeOrChain"
+    case specialAmmunition = "SpecialAmmunition"
+    case stationery = "Stationery"
+    case talisman = "Talisman"
+    case thievesTool = "ThievesTool"
+    case toolOfTheTrade = "ToolOfTheTrade"
+    case travelGearOrTool = "TravelGearOrTool"
+    case vehicle = "Vehicle"
+    case weapon = "Weapon"
+    case weaponAccessory = "WeaponAccessory"
   }
 
   private enum Discriminator: String, Decodable {
@@ -40568,6 +40847,37 @@ public enum CommonnessSelectOptionIdentifier: Decodable, Equatable, Sendable {
     case arcaneDancerTradition = "ArcaneDancerTradition"
     case element = "Element"
     case region = "Region"
+    case ammunition = "Ammunition"
+    case animalCare = "AnimalCare"
+    case armor = "Armor"
+    case armorAccessory = "ArmorAccessory"
+    case bandageOrRemedy = "BandageOrRemedy"
+    case book = "Book"
+    case ceremonialItem = "CeremonialItem"
+    case clothes = "Clothes"
+    case container = "Container"
+    case elixir = "Elixir"
+    case herbalAid = "HerbalAid"
+    case illuminationLightSource = "IlluminationLightSource"
+    case illuminationRefillOrSupply = "IlluminationRefillOrSupply"
+    case item = "Item"
+    case jewelry = "Jewelry"
+    case laboratory = "Laboratory"
+    case liebesspielzeug = "Liebesspielzeug"
+    case luxuryGood = "LuxuryGood"
+    case magicalArtifact = "MagicalArtifact"
+    case musicalInstrument = "MusicalInstrument"
+    case orienteeringAid = "OrienteeringAid"
+    case ropeOrChain = "RopeOrChain"
+    case specialAmmunition = "SpecialAmmunition"
+    case stationery = "Stationery"
+    case talisman = "Talisman"
+    case thievesTool = "ThievesTool"
+    case toolOfTheTrade = "ToolOfTheTrade"
+    case travelGearOrTool = "TravelGearOrTool"
+    case vehicle = "Vehicle"
+    case weapon = "Weapon"
+    case weaponAccessory = "WeaponAccessory"
   }
 
   public init(from decoder: Decoder) throws {
@@ -40618,6 +40928,68 @@ public enum CommonnessSelectOptionIdentifier: Decodable, Equatable, Sendable {
       self = .element(try container.decode(Element.ID.self, forKey: .element))
     case .region:
       self = .region(try container.decode(Region.ID.self, forKey: .region))
+    case .ammunition:
+      self = .ammunition(try container.decode(Ammunition.ID.self, forKey: .ammunition))
+    case .animalCare:
+      self = .animalCare(try container.decode(AnimalCare.ID.self, forKey: .animalCare))
+    case .armor:
+      self = .armor(try container.decode(Armor.ID.self, forKey: .armor))
+    case .armorAccessory:
+      self = .armorAccessory(try container.decode(ArmorAccessory.ID.self, forKey: .armorAccessory))
+    case .bandageOrRemedy:
+      self = .bandageOrRemedy(try container.decode(BandageOrRemedy.ID.self, forKey: .bandageOrRemedy))
+    case .book:
+      self = .book(try container.decode(Book.ID.self, forKey: .book))
+    case .ceremonialItem:
+      self = .ceremonialItem(try container.decode(CeremonialItem.ID.self, forKey: .ceremonialItem))
+    case .clothes:
+      self = .clothes(try container.decode(Clothes.ID.self, forKey: .clothes))
+    case .container:
+      self = .container(try container.decode(Container.ID.self, forKey: .container))
+    case .elixir:
+      self = .elixir(try container.decode(Elixir.ID.self, forKey: .elixir))
+    case .herbalAid:
+      self = .herbalAid(try container.decode(HerbalAid.ID.self, forKey: .herbalAid))
+    case .illuminationLightSource:
+      self = .illuminationLightSource(try container.decode(IlluminationLightSource.ID.self, forKey: .illuminationLightSource))
+    case .illuminationRefillOrSupply:
+      self = .illuminationRefillOrSupply(try container.decode(IlluminationRefillOrSupply.ID.self, forKey: .illuminationRefillOrSupply))
+    case .item:
+      self = .item(try container.decode(Item.ID.self, forKey: .item))
+    case .jewelry:
+      self = .jewelry(try container.decode(Jewelry.ID.self, forKey: .jewelry))
+    case .laboratory:
+      self = .laboratory(try container.decode(Laboratory.ID.self, forKey: .laboratory))
+    case .liebesspielzeug:
+      self = .liebesspielzeug(try container.decode(Liebesspielzeug.ID.self, forKey: .liebesspielzeug))
+    case .luxuryGood:
+      self = .luxuryGood(try container.decode(LuxuryGood.ID.self, forKey: .luxuryGood))
+    case .magicalArtifact:
+      self = .magicalArtifact(try container.decode(MagicalArtifact.ID.self, forKey: .magicalArtifact))
+    case .musicalInstrument:
+      self = .musicalInstrument(try container.decode(MusicalInstrument.ID.self, forKey: .musicalInstrument))
+    case .orienteeringAid:
+      self = .orienteeringAid(try container.decode(OrienteeringAid.ID.self, forKey: .orienteeringAid))
+    case .ropeOrChain:
+      self = .ropeOrChain(try container.decode(RopeOrChain.ID.self, forKey: .ropeOrChain))
+    case .specialAmmunition:
+      self = .specialAmmunition(try container.decode(SpecialAmmunition.ID.self, forKey: .specialAmmunition))
+    case .stationery:
+      self = .stationery(try container.decode(Stationery.ID.self, forKey: .stationery))
+    case .talisman:
+      self = .talisman(try container.decode(Talisman.ID.self, forKey: .talisman))
+    case .thievesTool:
+      self = .thievesTool(try container.decode(ThievesTool.ID.self, forKey: .thievesTool))
+    case .toolOfTheTrade:
+      self = .toolOfTheTrade(try container.decode(ToolOfTheTrade.ID.self, forKey: .toolOfTheTrade))
+    case .travelGearOrTool:
+      self = .travelGearOrTool(try container.decode(TravelGearOrTool.ID.self, forKey: .travelGearOrTool))
+    case .vehicle:
+      self = .vehicle(try container.decode(Vehicle.ID.self, forKey: .vehicle))
+    case .weapon:
+      self = .weapon(try container.decode(Weapon.ID.self, forKey: .weapon))
+    case .weaponAccessory:
+      self = .weaponAccessory(try container.decode(WeaponAccessory.ID.self, forKey: .weaponAccessory))
     }
   }
 }
@@ -41695,6 +42067,5506 @@ public struct RegionTranslation: Decodable, Equatable, Sendable, NameableTransla
 
   public init(name: String) {
       self.name = name
+  }
+}
+
+public struct AnimalCare: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
+
+  /// The name of the entity in the database schema.
+  public static let name = "AnimalCare"
+
+  /// The plural name of the entity in the database schema.
+  public static let namePlural = "AnimalCare"
+
+  public typealias ID = UUID
+
+  public let id: ID
+
+  /// Values depending on whether the animal care is feed.
+  public let type: AnimalCareType
+
+  /// The complexity of crafting the item.
+  public let complexity: Complexity?
+
+  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
+  public let prerequisites: EquipmentPrerequisites?
+
+  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
+  public let src: PublicationRefs
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<AnimalCareTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case type = "type"
+    case complexity = "complexity"
+    case prerequisites = "prerequisites"
+    case src = "src"
+    case translations = "translations"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+
+    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
+    let explicitId = if let databaseInstanceIdKey {
+      decoder.userInfo[databaseInstanceIdKey] as? String
+    } else {
+      String?.none
+    }
+    let derivedId = decoder.codingPath.last?.stringValue
+
+    guard let id = explicitId ?? derivedId else {
+      throw DatabaseInstanceIdDecodingError.missingIdentifierString
+    }
+    guard let uuid = UUID(uuidString: id) else {
+      throw DatabaseInstanceIdDecodingError.invalidUUID
+    }
+
+    self.id = uuid
+    self.type = try container.decode(AnimalCareType.self, forKey: .type)
+    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
+    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
+    self.src = try container.decode(PublicationRefs.self, forKey: .src)
+    self.translations = try container.decode(LocaleMap<AnimalCareTranslation>.self, forKey: .translations)
+  }
+
+  public init(id: ID, type: AnimalCareType, complexity: Complexity? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<AnimalCareTranslation>) {
+      self.id = id
+      self.type = type
+      self.complexity = complexity
+      self.prerequisites = prerequisites
+      self.src = src
+      self.translations = translations
+  }
+}
+
+public struct AnimalCareTranslation: Decodable, Equatable, Sendable, NameableTranslation {
+
+  /// The item’s name.
+  public let name: String
+
+  /// An auxiliary name or label of the item, if available.
+  public let secondaryName: String?
+
+  /// Note text.
+  public let note: String?
+
+  /// Special rules text.
+  public let rules: String?
+
+  public let errata: Errata?
+
+  private enum CodingKeys: String, CodingKey {
+    case name = "name"
+    case secondaryName = "secondary_name"
+    case note = "note"
+    case rules = "rules"
+    case errata = "errata"
+  }
+
+  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
+      self.name = name
+      self.secondaryName = secondaryName
+      self.note = note
+      self.rules = rules
+      self.errata = errata
+  }
+}
+
+/// Values depending on whether the animal care is feed.
+public enum AnimalCareType: Decodable, Equatable, Sendable {
+
+  case general(GeneralAnimalCare)
+
+  case feed(AnimalFeed)
+
+  private enum CodingKeys: String, CodingKey {
+    case tag = "kind"
+    case general = "General"
+    case feed = "Feed"
+  }
+
+  private enum Discriminator: String, Decodable {
+    case general = "General"
+    case feed = "Feed"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+    let tag = try container.decode(Discriminator.self, forKey: .tag)
+    switch tag {
+    case .general:
+      self = .general(try container.decode(GeneralAnimalCare.self, forKey: .general))
+    case .feed:
+      self = .feed(try container.decode(AnimalFeed.self, forKey: .feed))
+    }
+  }
+}
+
+public struct GeneralAnimalCare: Decodable, Equatable, Sendable {
+
+  /// The cost in silverthalers.
+  public let cost: Cost
+
+  /// The weight in kg.
+  public let weight: Weight?
+
+  private enum CodingKeys: String, CodingKey {
+    case cost = "cost"
+    case weight = "weight"
+  }
+
+  public init(cost: Cost, weight: Weight? = nil) {
+      self.cost = cost
+      self.weight = weight
+  }
+}
+
+public struct AnimalFeed: Decodable, Equatable, Sendable {
+
+  /// The cost in silverthalers.
+  public let cost: AnimalFeedCost
+
+  private enum CodingKeys: String, CodingKey {
+    case cost = "cost"
+  }
+
+  public init(cost: AnimalFeedCost) {
+      self.cost = cost
+  }
+}
+
+public enum AnimalFeedCost: Decodable, Equatable, Sendable {
+
+  case perWeek(FixedCost)
+
+  private enum CodingKeys: String, CodingKey {
+    case tag = "kind"
+    case perWeek = "PerWeek"
+  }
+
+  private enum Discriminator: String, Decodable {
+    case perWeek = "PerWeek"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+    let tag = try container.decode(Discriminator.self, forKey: .tag)
+    switch tag {
+    case .perWeek:
+      self = .perWeek(try container.decode(FixedCost.self, forKey: .perWeek))
+    }
+  }
+}
+
+public struct Armor: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithArmorComplexity, NameableTranslatable {
+
+  /// The name of the entity in the database schema.
+  public static let name = "Armor"
+
+  /// The plural name of the entity in the database schema.
+  public static let namePlural = "Armor"
+
+  public typealias ID = UUID
+
+  public let id: ID
+
+  /// The cost in silverthalers.
+  public let cost: Cost
+
+  /// The weight in kg.
+  public let weight: Weight?
+
+  /// The complexity of crafting the item.
+  public let complexity: ArmorComplexity?
+
+  /// The PRO value.
+  public let protection: Protection
+
+  /// The ENC value.
+  public let encumbrance: Encumbrance
+
+  /// Does the armor have additional penalties (MOV -1, INI -1)?
+  public let hasAdditionalPenalties: HasAdditionalPenalties
+
+  /// The armor type.
+  public let armorType: ArmorType
+
+  /// Specify if armor is only available for a specific hit zone.
+  public let hitZone: HitZone?
+
+  /// Define if during character creation this weapon can only be bought by a specific subset of characters.
+  public let restrictedTo: RestrictedTo?
+
+  /// The armor is a known item, which implies some additional values.
+  public let knownItemSpecifics: KnownItemSpecifics?
+
+  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
+  public let prerequisites: EquipmentPrerequisites?
+
+  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
+  public let src: PublicationRefs
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<ArmorTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case cost = "cost"
+    case weight = "weight"
+    case complexity = "complexity"
+    case protection = "protection"
+    case encumbrance = "encumbrance"
+    case hasAdditionalPenalties = "has_additional_penalties"
+    case armorType = "armorType"
+    case hitZone = "hit_zone"
+    case restrictedTo = "restrictedTo"
+    case knownItemSpecifics = "knownItemSpecifics"
+    case prerequisites = "prerequisites"
+    case src = "src"
+    case translations = "translations"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+
+    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
+    let explicitId = if let databaseInstanceIdKey {
+      decoder.userInfo[databaseInstanceIdKey] as? String
+    } else {
+      String?.none
+    }
+    let derivedId = decoder.codingPath.last?.stringValue
+
+    guard let id = explicitId ?? derivedId else {
+      throw DatabaseInstanceIdDecodingError.missingIdentifierString
+    }
+    guard let uuid = UUID(uuidString: id) else {
+      throw DatabaseInstanceIdDecodingError.invalidUUID
+    }
+
+    self.id = uuid
+    self.cost = try container.decode(Cost.self, forKey: .cost)
+    self.weight = try container.decodeIfPresent(Weight.self, forKey: .weight)
+    self.complexity = try container.decodeIfPresent(ArmorComplexity.self, forKey: .complexity)
+    self.protection = try container.decode(Protection.self, forKey: .protection)
+    self.encumbrance = try container.decode(Encumbrance.self, forKey: .encumbrance)
+    self.hasAdditionalPenalties = try container.decode(HasAdditionalPenalties.self, forKey: .hasAdditionalPenalties)
+    self.armorType = try container.decode(ArmorType.self, forKey: .armorType)
+    self.hitZone = try container.decodeIfPresent(HitZone.self, forKey: .hitZone)
+    self.restrictedTo = try container.decodeIfPresent(RestrictedTo.self, forKey: .restrictedTo)
+    self.knownItemSpecifics = try container.decodeIfPresent(KnownItemSpecifics.self, forKey: .knownItemSpecifics)
+    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
+    self.src = try container.decode(PublicationRefs.self, forKey: .src)
+    self.translations = try container.decode(LocaleMap<ArmorTranslation>.self, forKey: .translations)
+  }
+
+  public init(id: ID, cost: Cost, weight: Weight? = nil, complexity: ArmorComplexity? = nil, protection: Protection, encumbrance: Encumbrance, hasAdditionalPenalties: HasAdditionalPenalties, armorType: ArmorType, hitZone: HitZone? = nil, restrictedTo: RestrictedTo? = nil, knownItemSpecifics: KnownItemSpecifics? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<ArmorTranslation>) {
+      self.id = id
+      self.cost = cost
+      self.weight = weight
+      self.complexity = complexity
+      self.protection = protection
+      self.encumbrance = encumbrance
+      self.hasAdditionalPenalties = hasAdditionalPenalties
+      self.armorType = armorType
+      self.hitZone = hitZone
+      self.restrictedTo = restrictedTo
+      self.knownItemSpecifics = knownItemSpecifics
+      self.prerequisites = prerequisites
+      self.src = src
+      self.translations = translations
+  }
+}
+
+public struct ArmorTranslation: Decodable, Equatable, Sendable, NameableTranslation {
+
+  /// The item’s name.
+  public let name: String
+
+  /// An auxiliary name or label of the item, if available.
+  public let secondaryName: String?
+
+  /// Note text.
+  public let note: String?
+
+  /// Special rules text.
+  public let rules: String?
+
+  /// The armor advantage text.
+  public let advantage: String?
+
+  /// The armor disadvantage text.
+  public let disadvantage: String?
+
+  /// The weapon is a known item, which implies some additional values.
+  public let knownItemSpecifics: KnownItemSpecificsTranslation?
+
+  public let errata: Errata?
+
+  private enum CodingKeys: String, CodingKey {
+    case name = "name"
+    case secondaryName = "secondary_name"
+    case note = "note"
+    case rules = "rules"
+    case advantage = "advantage"
+    case disadvantage = "disadvantage"
+    case knownItemSpecifics = "knownItemSpecifics"
+    case errata = "errata"
+  }
+
+  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, advantage: String? = nil, disadvantage: String? = nil, knownItemSpecifics: KnownItemSpecificsTranslation? = nil, errata: Errata? = nil) {
+      self.name = name
+      self.secondaryName = secondaryName
+      self.note = note
+      self.rules = rules
+      self.advantage = advantage
+      self.disadvantage = disadvantage
+      self.knownItemSpecifics = knownItemSpecifics
+      self.errata = errata
+  }
+}
+
+/// The complexity of crafting the armor.
+public enum ArmorComplexity: Decodable, Equatable, Sendable {
+
+  case primitive
+
+  case simple
+
+  case complex(ComplexComplexity)
+
+  case various
+
+  private enum CodingKeys: String, CodingKey {
+    case tag = "kind"
+    case primitive = "Primitive"
+    case simple = "Simple"
+    case complex = "Complex"
+    case various = "Various"
+  }
+
+  private enum Discriminator: String, Decodable {
+    case primitive = "Primitive"
+    case simple = "Simple"
+    case complex = "Complex"
+    case various = "Various"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+    let tag = try container.decode(Discriminator.self, forKey: .tag)
+    switch tag {
+    case .primitive:
+      self = .primitive
+    case .simple:
+      self = .simple
+    case .complex:
+      self = .complex(try container.decode(ComplexComplexity.self, forKey: .complex))
+    case .various:
+      self = .various
+    }
+  }
+}
+
+/// The PRO value.
+public typealias Protection = Int
+
+/// The ENC value.
+public typealias Encumbrance = Int
+
+/// Does the armor have additional penalties (MOV -1, INI -1)?
+public enum HasAdditionalPenalties: Decodable, Equatable, Sendable {
+
+  case standard(Bool)
+
+  case custom(CustomHasAdditionalPenalties)
+
+  private enum CodingKeys: String, CodingKey {
+    case tag = "kind"
+    case standard = "Standard"
+    case custom = "Custom"
+  }
+
+  private enum Discriminator: String, Decodable {
+    case standard = "Standard"
+    case custom = "Custom"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+    let tag = try container.decode(Discriminator.self, forKey: .tag)
+    switch tag {
+    case .standard:
+      self = .standard(try container.decode(Bool.self, forKey: .standard))
+    case .custom:
+      self = .custom(try container.decode(CustomHasAdditionalPenalties.self, forKey: .custom))
+    }
+  }
+}
+
+public typealias CustomHasAdditionalPenalties = [DerivedCharacteristic.ID: CustomAdditionalPenalty]
+
+public struct CustomAdditionalPenalty: Decodable, Equatable, Sendable {
+
+  /// The value of the additional penalty.
+  public let value: Int
+
+  private enum CodingKeys: String, CodingKey {
+    case value = "value"
+  }
+
+  public init(value: Int) {
+      self.value = value
+  }
+}
+
+/// The armor type.
+public enum ArmorType: Decodable, Equatable, Sendable {
+
+  case standard(StandardArmorType)
+
+  case standardVariant(StandardVariantArmorType)
+
+  case variant(VariantArmorType)
+
+  private enum CodingKeys: String, CodingKey {
+    case tag = "kind"
+    case standard = "Standard"
+    case standardVariant = "StandardVariant"
+    case variant = "Variant"
+  }
+
+  private enum Discriminator: String, Decodable {
+    case standard = "Standard"
+    case standardVariant = "StandardVariant"
+    case variant = "Variant"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+    let tag = try container.decode(Discriminator.self, forKey: .tag)
+    switch tag {
+    case .standard:
+      self = .standard(try container.decode(StandardArmorType.self, forKey: .standard))
+    case .standardVariant:
+      self = .standardVariant(try container.decode(StandardVariantArmorType.self, forKey: .standardVariant))
+    case .variant:
+      self = .variant(try container.decode(VariantArmorType.self, forKey: .variant))
+    }
+  }
+}
+
+/// A standard armor.
+public struct StandardArmorType: Decodable, Equatable, Sendable, Translatable {
+
+  /// An armor type can have a *sturdiness rating*. The higher the rating, the more durable the armor. Rolling higher than this rating during a sturdiness check means the armor receives one level of the new condition *Wear*.
+  public let sturdinessRating: Int
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<StandardArmorTypeTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case sturdinessRating = "sturdinessRating"
+    case translations = "translations"
+  }
+
+  public init(sturdinessRating: Int, translations: LocaleMap<StandardArmorTypeTranslation>) {
+      self.sturdinessRating = sturdinessRating
+      self.translations = translations
+  }
+}
+
+public struct StandardArmorTypeTranslation: Decodable, Equatable, Sendable {
+
+  /// The name of this armor when referenced as the base of a variant in a note.
+  public let nameInNote: String
+
+  private enum CodingKeys: String, CodingKey {
+    case nameInNote = "nameInNote"
+  }
+
+  public init(nameInNote: String) {
+      self.nameInNote = nameInNote
+  }
+}
+
+/// The armor is a variant of a standard armor but still defines its own sturdiness rating and thus its own armor type.
+public struct StandardVariantArmorType: Decodable, Equatable, Sendable, Translatable {
+
+  /// The standard armor this armor is a variant of.
+  public let variantOf: Armor.ID
+
+  /// An armor type can have a *sturdiness rating*. The higher the rating, the more durable the armor. Rolling higher than this rating during a sturdiness check means the armor receives one level of the new condition *Wear*.
+  public let sturdinessRating: Int
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<StandardVariantArmorTypeTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case variantOf = "variantOf"
+    case sturdinessRating = "sturdinessRating"
+    case translations = "translations"
+  }
+
+  public init(variantOf: Armor.ID, sturdinessRating: Int, translations: LocaleMap<StandardVariantArmorTypeTranslation>) {
+      self.variantOf = variantOf
+      self.sturdinessRating = sturdinessRating
+      self.translations = translations
+  }
+}
+
+public struct StandardVariantArmorTypeTranslation: Decodable, Equatable, Sendable {
+
+  /// The name of this armor when referenced as being a variant of another armor in a note.
+  public let nameInNote: String
+
+  private enum CodingKeys: String, CodingKey {
+    case nameInNote = "nameInNote"
+  }
+
+  public init(nameInNote: String) {
+      self.nameInNote = nameInNote
+  }
+}
+
+/// The armor is a variant of a standard armor but also defines its own .
+public struct VariantArmorType: Decodable, Equatable, Sendable, Translatable {
+
+  /// The standard armor this armor is a variant of.
+  public let variantOf: Armor.ID
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<VariantArmorTypeTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case variantOf = "variantOf"
+    case translations = "translations"
+  }
+
+  public init(variantOf: Armor.ID, translations: LocaleMap<VariantArmorTypeTranslation>) {
+      self.variantOf = variantOf
+      self.translations = translations
+  }
+}
+
+public struct VariantArmorTypeTranslation: Decodable, Equatable, Sendable {
+
+  /// The name of this armor when referenced as being a variant of another armor in a note.
+  public let nameInNote: String
+
+  private enum CodingKeys: String, CodingKey {
+    case nameInNote = "nameInNote"
+  }
+
+  public init(nameInNote: String) {
+      self.nameInNote = nameInNote
+  }
+}
+
+/// Specify if armor is only available for a specific hit zone.
+public enum HitZone: Decodable, Equatable, Sendable {
+
+  case head(HeadHitZone)
+
+  case torso
+
+  case arms
+
+  case legs
+
+  private enum CodingKeys: String, CodingKey {
+    case tag = "kind"
+    case head = "Head"
+    case torso = "Torso"
+    case arms = "Arms"
+    case legs = "Legs"
+  }
+
+  private enum Discriminator: String, Decodable {
+    case head = "Head"
+    case torso = "Torso"
+    case arms = "Arms"
+    case legs = "Legs"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+    let tag = try container.decode(Discriminator.self, forKey: .tag)
+    switch tag {
+    case .head:
+      self = .head(try container.decode(HeadHitZone.self, forKey: .head))
+    case .torso:
+      self = .torso
+    case .arms:
+      self = .arms
+    case .legs:
+      self = .legs
+    }
+  }
+}
+
+public struct HeadHitZone: Decodable, Equatable, Sendable {
+
+  /// In some cases, multiple armors for the same hit zone can be combined. They're listed at the item that can be combined with others.
+  public let combinationPossibilities: HeadHitZoneCombinationPossibilities?
+
+  private enum CodingKeys: String, CodingKey {
+    case combinationPossibilities = "combination_possibilities"
+  }
+
+  public init(combinationPossibilities: HeadHitZoneCombinationPossibilities? = nil) {
+      self.combinationPossibilities = combinationPossibilities
+  }
+}
+
+public struct HeadHitZoneCombinationPossibilities: Decodable, Equatable, Sendable {
+
+  /// A list of armors that can be combined with this armor.
+  public let armors: [Armor.ID]
+
+  /// The PRO value that is added to the PRO value of the other armor instead of adding the normale PRO value.
+  public let protection: Int?
+
+  private enum CodingKeys: String, CodingKey {
+    case armors = "armors"
+    case protection = "protection"
+  }
+
+  public init(armors: [Armor.ID], protection: Int? = nil) {
+      self.armors = armors
+      self.protection = protection
+  }
+}
+
+public struct ArmorAccessory: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
+
+  /// The name of the entity in the database schema.
+  public static let name = "ArmorAccessory"
+
+  /// The plural name of the entity in the database schema.
+  public static let namePlural = "ArmorAccessories"
+
+  public typealias ID = UUID
+
+  public let id: ID
+
+  /// The cost in silverthalers.
+  public let cost: Cost
+
+  /// The weight in kg.
+  public let weight: Weight?
+
+  /// The complexity of crafting the item.
+  public let complexity: Complexity?
+
+  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
+  public let structurePoints: StructurePoints?
+
+  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
+  public let combatUse: CombatUse?
+
+  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
+  public let prerequisites: EquipmentPrerequisites?
+
+  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
+  public let src: PublicationRefs
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<ArmorAccessoryTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case cost = "cost"
+    case weight = "weight"
+    case complexity = "complexity"
+    case structurePoints = "structure_points"
+    case combatUse = "combat_use"
+    case prerequisites = "prerequisites"
+    case src = "src"
+    case translations = "translations"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+
+    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
+    let explicitId = if let databaseInstanceIdKey {
+      decoder.userInfo[databaseInstanceIdKey] as? String
+    } else {
+      String?.none
+    }
+    let derivedId = decoder.codingPath.last?.stringValue
+
+    guard let id = explicitId ?? derivedId else {
+      throw DatabaseInstanceIdDecodingError.missingIdentifierString
+    }
+    guard let uuid = UUID(uuidString: id) else {
+      throw DatabaseInstanceIdDecodingError.invalidUUID
+    }
+
+    self.id = uuid
+    self.cost = try container.decode(Cost.self, forKey: .cost)
+    self.weight = try container.decodeIfPresent(Weight.self, forKey: .weight)
+    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
+    self.structurePoints = try container.decodeIfPresent(StructurePoints.self, forKey: .structurePoints)
+    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
+    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
+    self.src = try container.decode(PublicationRefs.self, forKey: .src)
+    self.translations = try container.decode(LocaleMap<ArmorAccessoryTranslation>.self, forKey: .translations)
+  }
+
+  public init(id: ID, cost: Cost, weight: Weight? = nil, complexity: Complexity? = nil, structurePoints: StructurePoints? = nil, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<ArmorAccessoryTranslation>) {
+      self.id = id
+      self.cost = cost
+      self.weight = weight
+      self.complexity = complexity
+      self.structurePoints = structurePoints
+      self.combatUse = combatUse
+      self.prerequisites = prerequisites
+      self.src = src
+      self.translations = translations
+  }
+}
+
+public struct ArmorAccessoryTranslation: Decodable, Equatable, Sendable, NameableTranslation {
+
+  /// The item’s name.
+  public let name: String
+
+  /// An auxiliary name or label of the item, if available.
+  public let secondaryName: String?
+
+  /// Note text.
+  public let note: String?
+
+  /// Special rules text.
+  public let rules: String?
+
+  public let errata: Errata?
+
+  private enum CodingKeys: String, CodingKey {
+    case name = "name"
+    case secondaryName = "secondary_name"
+    case note = "note"
+    case rules = "rules"
+    case errata = "errata"
+  }
+
+  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
+      self.name = name
+      self.secondaryName = secondaryName
+      self.note = note
+      self.rules = rules
+      self.errata = errata
+  }
+}
+
+/// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
+public enum CombatUse: Decodable, Equatable, Sendable {
+
+  case weapon(ImprovisedWeapon)
+
+  case armor(SecondaryArmor)
+
+  private enum CodingKeys: String, CodingKey {
+    case tag = "kind"
+    case weapon = "Weapon"
+    case armor = "Armor"
+  }
+
+  private enum Discriminator: String, Decodable {
+    case weapon = "Weapon"
+    case armor = "Armor"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+    let tag = try container.decode(Discriminator.self, forKey: .tag)
+    switch tag {
+    case .weapon:
+      self = .weapon(try container.decode(ImprovisedWeapon.self, forKey: .weapon))
+    case .armor:
+      self = .armor(try container.decode(SecondaryArmor.self, forKey: .armor))
+    }
+  }
+}
+
+public struct ImprovisedWeapon: Decodable, Equatable, Sendable {
+
+  /// A list of stat blocks for each close combat technique this weapon can be used with.
+  public let meleeUses: [CloseCombatTechnique.ID: ImprovisedMeleeWeaponUse]?
+
+  /// A list of stat blocks for each ranged combat technique this weapon can be used with.
+  public let rangedUses: [RangedCombatTechnique.ID: ImprovisedRangedWeaponUse]?
+
+  /// Define if during character creation this weapon can only be bought by a specific subset of characters.
+  public let restrictedTo: RestrictedTo?
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<ImprovisedWeaponTranslation>?
+
+  private enum CodingKeys: String, CodingKey {
+    case meleeUses = "melee_uses"
+    case rangedUses = "ranged_uses"
+    case restrictedTo = "restrictedTo"
+    case translations = "translations"
+  }
+
+  public init(meleeUses: [CloseCombatTechnique.ID: ImprovisedMeleeWeaponUse]? = nil, rangedUses: [RangedCombatTechnique.ID: ImprovisedRangedWeaponUse]? = nil, restrictedTo: RestrictedTo? = nil, translations: LocaleMap<ImprovisedWeaponTranslation>? = nil) {
+      self.meleeUses = meleeUses
+      self.rangedUses = rangedUses
+      self.restrictedTo = restrictedTo
+      self.translations = translations
+  }
+}
+
+public typealias ImprovisedMeleeWeaponUse = MeleeWeapon
+
+public typealias ImprovisedRangedWeaponUse = RangedWeapon
+
+public struct ImprovisedWeaponTranslation: Decodable, Equatable, Sendable {
+
+  /// The weapon advantage text.
+  public let advantage: String?
+
+  /// The weapon disadvantage text.
+  public let disadvantage: String?
+
+  private enum CodingKeys: String, CodingKey {
+    case advantage = "advantage"
+    case disadvantage = "disadvantage"
+  }
+
+  public init(advantage: String? = nil, disadvantage: String? = nil) {
+      self.advantage = advantage
+      self.disadvantage = disadvantage
+  }
+}
+
+public struct SecondaryArmor: Decodable, Equatable, Sendable {
+
+  /// The PRO value.
+  public let protection: Protection
+
+  /// The ENC value.
+  public let encumbrance: Encumbrance
+
+  /// Does the armor have additional penalties (MOV -1, INI -1)?
+  public let hasAdditionalPenalties: HasAdditionalPenalties
+
+  /// The armor type.
+  public let armorType: ArmorType
+
+  /// Specify if armor is only available for a specific hit zone.
+  public let hitZone: HitZone?
+
+  /// Define if during character creation this armor can only be bought by a specific subset of characters.
+  public let restrictedTo: RestrictedTo?
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<SecondaryArmorTranslation>?
+
+  private enum CodingKeys: String, CodingKey {
+    case protection = "protection"
+    case encumbrance = "encumbrance"
+    case hasAdditionalPenalties = "has_additional_penalties"
+    case armorType = "armorType"
+    case hitZone = "hit_zone"
+    case restrictedTo = "restrictedTo"
+    case translations = "translations"
+  }
+
+  public init(protection: Protection, encumbrance: Encumbrance, hasAdditionalPenalties: HasAdditionalPenalties, armorType: ArmorType, hitZone: HitZone? = nil, restrictedTo: RestrictedTo? = nil, translations: LocaleMap<SecondaryArmorTranslation>? = nil) {
+      self.protection = protection
+      self.encumbrance = encumbrance
+      self.hasAdditionalPenalties = hasAdditionalPenalties
+      self.armorType = armorType
+      self.hitZone = hitZone
+      self.restrictedTo = restrictedTo
+      self.translations = translations
+  }
+}
+
+public struct SecondaryArmorTranslation: Decodable, Equatable, Sendable {
+
+  /// The armor advantage text.
+  public let advantage: String?
+
+  /// The armor disadvantage text.
+  public let disadvantage: String?
+
+  private enum CodingKeys: String, CodingKey {
+    case advantage = "advantage"
+    case disadvantage = "disadvantage"
+  }
+
+  public init(advantage: String? = nil, disadvantage: String? = nil) {
+      self.advantage = advantage
+      self.disadvantage = disadvantage
+  }
+}
+
+public struct BandageOrRemedy: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
+
+  /// The name of the entity in the database schema.
+  public static let name = "BandageOrRemedy"
+
+  /// The plural name of the entity in the database schema.
+  public static let namePlural = "BandagesAndRemedies"
+
+  public typealias ID = UUID
+
+  public let id: ID
+
+  /// The cost in silverthalers.
+  public let cost: Cost
+
+  /// The weight in kg.
+  public let weight: Weight
+
+  /// The complexity of crafting the item.
+  public let complexity: Complexity?
+
+  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
+  public let structurePoints: StructurePoints?
+
+  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
+  public let combatUse: CombatUse?
+
+  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
+  public let prerequisites: EquipmentPrerequisites?
+
+  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
+  public let src: PublicationRefs
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<BandageOrRemedyTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case cost = "cost"
+    case weight = "weight"
+    case complexity = "complexity"
+    case structurePoints = "structure_points"
+    case combatUse = "combat_use"
+    case prerequisites = "prerequisites"
+    case src = "src"
+    case translations = "translations"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+
+    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
+    let explicitId = if let databaseInstanceIdKey {
+      decoder.userInfo[databaseInstanceIdKey] as? String
+    } else {
+      String?.none
+    }
+    let derivedId = decoder.codingPath.last?.stringValue
+
+    guard let id = explicitId ?? derivedId else {
+      throw DatabaseInstanceIdDecodingError.missingIdentifierString
+    }
+    guard let uuid = UUID(uuidString: id) else {
+      throw DatabaseInstanceIdDecodingError.invalidUUID
+    }
+
+    self.id = uuid
+    self.cost = try container.decode(Cost.self, forKey: .cost)
+    self.weight = try container.decode(Weight.self, forKey: .weight)
+    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
+    self.structurePoints = try container.decodeIfPresent(StructurePoints.self, forKey: .structurePoints)
+    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
+    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
+    self.src = try container.decode(PublicationRefs.self, forKey: .src)
+    self.translations = try container.decode(LocaleMap<BandageOrRemedyTranslation>.self, forKey: .translations)
+  }
+
+  public init(id: ID, cost: Cost, weight: Weight, complexity: Complexity? = nil, structurePoints: StructurePoints? = nil, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<BandageOrRemedyTranslation>) {
+      self.id = id
+      self.cost = cost
+      self.weight = weight
+      self.complexity = complexity
+      self.structurePoints = structurePoints
+      self.combatUse = combatUse
+      self.prerequisites = prerequisites
+      self.src = src
+      self.translations = translations
+  }
+}
+
+public struct BandageOrRemedyTranslation: Decodable, Equatable, Sendable, NameableTranslation {
+
+  /// The item’s name.
+  public let name: String
+
+  /// An auxiliary name or label of the item, if available.
+  public let secondaryName: String?
+
+  /// Note text.
+  public let note: String?
+
+  /// Special rules text.
+  public let rules: String?
+
+  public let errata: Errata?
+
+  private enum CodingKeys: String, CodingKey {
+    case name = "name"
+    case secondaryName = "secondary_name"
+    case note = "note"
+    case rules = "rules"
+    case errata = "errata"
+  }
+
+  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
+      self.name = name
+      self.secondaryName = secondaryName
+      self.note = note
+      self.rules = rules
+      self.errata = errata
+  }
+}
+
+public struct Book: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
+
+  /// The name of the entity in the database schema.
+  public static let name = "Book"
+
+  /// The plural name of the entity in the database schema.
+  public static let namePlural = "Books"
+
+  public typealias ID = UUID
+
+  public let id: ID
+
+  /// The type of book.
+  public let types: [BookType]
+
+  /// The language(s) and script(s) the book is written in.
+  public let languageAndScript: BookPrerequisites?
+
+  /// The cost in silverthalers.
+  public let cost: BookCost
+
+  /// The weight in kg.
+  public let weight: Weight?
+
+  /// The complexity of crafting the item.
+  public let complexity: Complexity?
+
+  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
+  public let structurePoints: StructurePoints?
+
+  /// The quality of the book’s content.
+  public let contentQuality: BookContentQuality?
+
+  /// Skills and abilities you can learn by reading the book, as well as any other rules and effects concerning the book.
+  public let rules: BookRules?
+
+  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
+  public let prerequisites: EquipmentPrerequisites?
+
+  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
+  public let src: PublicationRefs
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<BookTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case types = "types"
+    case languageAndScript = "languageAndScript"
+    case cost = "cost"
+    case weight = "weight"
+    case complexity = "complexity"
+    case structurePoints = "structure_points"
+    case contentQuality = "contentQuality"
+    case rules = "rules"
+    case prerequisites = "prerequisites"
+    case src = "src"
+    case translations = "translations"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+
+    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
+    let explicitId = if let databaseInstanceIdKey {
+      decoder.userInfo[databaseInstanceIdKey] as? String
+    } else {
+      String?.none
+    }
+    let derivedId = decoder.codingPath.last?.stringValue
+
+    guard let id = explicitId ?? derivedId else {
+      throw DatabaseInstanceIdDecodingError.missingIdentifierString
+    }
+    guard let uuid = UUID(uuidString: id) else {
+      throw DatabaseInstanceIdDecodingError.invalidUUID
+    }
+
+    self.id = uuid
+    self.types = try container.decode([BookType].self, forKey: .types)
+    self.languageAndScript = try container.decodeIfPresent(BookPrerequisites.self, forKey: .languageAndScript)
+    self.cost = try container.decode(BookCost.self, forKey: .cost)
+    self.weight = try container.decodeIfPresent(Weight.self, forKey: .weight)
+    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
+    self.structurePoints = try container.decodeIfPresent(StructurePoints.self, forKey: .structurePoints)
+    self.contentQuality = try container.decodeIfPresent(BookContentQuality.self, forKey: .contentQuality)
+    self.rules = try container.decodeIfPresent(BookRules.self, forKey: .rules)
+    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
+    self.src = try container.decode(PublicationRefs.self, forKey: .src)
+    self.translations = try container.decode(LocaleMap<BookTranslation>.self, forKey: .translations)
+  }
+
+  public init(id: ID, types: [BookType], languageAndScript: BookPrerequisites? = nil, cost: BookCost, weight: Weight? = nil, complexity: Complexity? = nil, structurePoints: StructurePoints? = nil, contentQuality: BookContentQuality? = nil, rules: BookRules? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<BookTranslation>) {
+      self.id = id
+      self.types = types
+      self.languageAndScript = languageAndScript
+      self.cost = cost
+      self.weight = weight
+      self.complexity = complexity
+      self.structurePoints = structurePoints
+      self.contentQuality = contentQuality
+      self.rules = rules
+      self.prerequisites = prerequisites
+      self.src = src
+      self.translations = translations
+  }
+}
+
+public struct BookTranslation: Decodable, Equatable, Sendable, NameableTranslation {
+
+  /// The item’s name.
+  public let name: String
+
+  /// An auxiliary name or label of the item, if available.
+  public let secondaryName: String?
+
+  /// The language(s) and script(s) the book is written in.
+  public let languageAndScript: String?
+
+  /// Note text.
+  public let note: String?
+
+  /// The legality of the item, if specified.
+  public let legality: String?
+
+  /// The availability of the item, if specified.
+  public let availability: String?
+
+  /// Special properties or features of the item.
+  public let special: String?
+
+  public let errata: Errata?
+
+  private enum CodingKeys: String, CodingKey {
+    case name = "name"
+    case secondaryName = "secondary_name"
+    case languageAndScript = "languageAndScript"
+    case note = "note"
+    case legality = "legality"
+    case availability = "availability"
+    case special = "special"
+    case errata = "errata"
+  }
+
+  public init(name: String, secondaryName: String? = nil, languageAndScript: String? = nil, note: String? = nil, legality: String? = nil, availability: String? = nil, special: String? = nil, errata: Errata? = nil) {
+      self.name = name
+      self.secondaryName = secondaryName
+      self.languageAndScript = languageAndScript
+      self.note = note
+      self.legality = legality
+      self.availability = availability
+      self.special = special
+      self.errata = errata
+  }
+}
+
+/// The type of book.
+public enum BookType: Decodable, Equatable, Sendable {
+
+  /// A mundane book without special rules.
+  case mundane(MundaneBookType)
+
+  /// A magical book.
+  case magical
+
+  /// A religious book.
+  case religious
+
+  private enum CodingKeys: String, CodingKey {
+    case tag = "kind"
+    case mundane = "Mundane"
+    case magical = "Magical"
+    case religious = "Religious"
+  }
+
+  private enum Discriminator: String, Decodable {
+    case mundane = "Mundane"
+    case magical = "Magical"
+    case religious = "Religious"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+    let tag = try container.decode(Discriminator.self, forKey: .tag)
+    switch tag {
+    case .mundane:
+      self = .mundane(try container.decode(MundaneBookType.self, forKey: .mundane))
+    case .magical:
+      self = .magical
+    case .religious:
+      self = .religious
+    }
+  }
+}
+
+/// The type of mundane book, i.e. the type of writing it contains.
+public enum MundaneBookType: Decodable, Equatable, Sendable {
+
+  /// A romance novel.
+  case romanceNovel
+
+  /// A piece of poetry.
+  case poetry
+
+  /// A political pamphlet.
+  case politicalPamphlet
+
+  /// A crime story.
+  case crimeStory
+
+  /// A fairy tale.
+  case fairyTale
+
+  /// A novel.
+  case novel
+
+  /// A professional publication about a specific topic, represented by a (knowledge) skill.
+  case professionalPublication(Skill.ID)
+
+  private enum CodingKeys: String, CodingKey {
+    case tag = "kind"
+    case romanceNovel = "RomanceNovel"
+    case poetry = "Poetry"
+    case politicalPamphlet = "PoliticalPamphlet"
+    case crimeStory = "CrimeStory"
+    case fairyTale = "FairyTale"
+    case novel = "Novel"
+    case professionalPublication = "ProfessionalPublication"
+  }
+
+  private enum Discriminator: String, Decodable {
+    case romanceNovel = "RomanceNovel"
+    case poetry = "Poetry"
+    case politicalPamphlet = "PoliticalPamphlet"
+    case crimeStory = "CrimeStory"
+    case fairyTale = "FairyTale"
+    case novel = "Novel"
+    case professionalPublication = "ProfessionalPublication"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+    let tag = try container.decode(Discriminator.self, forKey: .tag)
+    switch tag {
+    case .romanceNovel:
+      self = .romanceNovel
+    case .poetry:
+      self = .poetry
+    case .politicalPamphlet:
+      self = .politicalPamphlet
+    case .crimeStory:
+      self = .crimeStory
+    case .fairyTale:
+      self = .fairyTale
+    case .novel:
+      self = .novel
+    case .professionalPublication:
+      self = .professionalPublication(try container.decode(Skill.ID.self, forKey: .professionalPublication))
+    }
+  }
+}
+
+public typealias BookPrerequisites = PlainPrerequisites<BookPrerequisiteGroup>
+
+public enum BookPrerequisiteGroup: Decodable, Equatable, Sendable {
+
+  case language(LanguagePrerequisite)
+
+  case script(ScriptPrerequisite)
+
+  private enum CodingKeys: String, CodingKey {
+    case tag = "kind"
+    case language = "Language"
+    case script = "Script"
+  }
+
+  private enum Discriminator: String, Decodable {
+    case language = "Language"
+    case script = "Script"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+    let tag = try container.decode(Discriminator.self, forKey: .tag)
+    switch tag {
+    case .language:
+      self = .language(try container.decode(LanguagePrerequisite.self, forKey: .language))
+    case .script:
+      self = .script(try container.decode(ScriptPrerequisite.self, forKey: .script))
+    }
+  }
+}
+
+public struct LanguagePrerequisite: Decodable, Equatable, Sendable {
+
+  /// The language’s identifier.
+  public let id: Language.ID
+
+  /// The required minimum level of the language.
+  public let level: Int
+
+  private enum CodingKeys: String, CodingKey {
+    case id = "id"
+    case level = "level"
+  }
+
+  public init(id: Language.ID, level: Int) {
+      self.id = id
+      self.level = level
+  }
+}
+
+public struct ScriptPrerequisite: Decodable, Equatable, Sendable {
+
+  /// The script’s identifier.
+  public let id: Script.ID
+
+  private enum CodingKeys: String, CodingKey {
+    case id = "id"
+  }
+
+  public init(id: Script.ID) {
+      self.id = id
+  }
+}
+
+/// The cost of the book, which may be a single value or multiple values that are defined by specific editions or other defining factors of the book.
+public enum BookCost: Decodable, Equatable, Sendable {
+
+  /// The book only has a single cost description.
+  case single(BookCostVariant)
+
+  /// The book’s cost varies by edition or other factors.
+  case multiple([BookCostVariant])
+
+  private enum CodingKeys: String, CodingKey {
+    case tag = "kind"
+    case single = "Single"
+    case multiple = "Multiple"
+  }
+
+  private enum Discriminator: String, Decodable {
+    case single = "Single"
+    case multiple = "Multiple"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+    let tag = try container.decode(Discriminator.self, forKey: .tag)
+    switch tag {
+    case .single:
+      self = .single(try container.decode(BookCostVariant.self, forKey: .single))
+    case .multiple:
+      self = .multiple(try container.decode([BookCostVariant].self, forKey: .multiple))
+    }
+  }
+}
+
+/// A variant for the book’s cost.
+public enum BookCostVariant: Decodable, Equatable, Sendable {
+
+  /// A definite cost value.
+  case definite(DefiniteBookCostVariant)
+
+  /// An indefinite cost value.
+  case indefinite(IndefiniteBookCostVariant)
+
+  private enum CodingKeys: String, CodingKey {
+    case tag = "kind"
+    case definite = "Definite"
+    case indefinite = "Indefinite"
+  }
+
+  private enum Discriminator: String, Decodable {
+    case definite = "Definite"
+    case indefinite = "Indefinite"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+    let tag = try container.decode(Discriminator.self, forKey: .tag)
+    switch tag {
+    case .definite:
+      self = .definite(try container.decode(DefiniteBookCostVariant.self, forKey: .definite))
+    case .indefinite:
+      self = .indefinite(try container.decode(IndefiniteBookCostVariant.self, forKey: .indefinite))
+    }
+  }
+}
+
+/// A definite cost value for the book, such as a specific cost or cost range.
+public struct DefiniteBookCostVariant: Decodable, Equatable, Sendable {
+
+  /// The cost in silverthalers.
+  public let cost: Cost
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<DefiniteBookCostVariantTranslation>?
+
+  private enum CodingKeys: String, CodingKey {
+    case cost = "cost"
+    case translations = "translations"
+  }
+
+  public init(cost: Cost, translations: LocaleMap<DefiniteBookCostVariantTranslation>? = nil) {
+      self.cost = cost
+      self.translations = translations
+  }
+}
+
+public struct DefiniteBookCostVariantTranslation: Decodable, Equatable, Sendable {
+
+  /// The label for the cost variant, e.g. “Original script”.
+  public let label: String?
+
+  private enum CodingKeys: String, CodingKey {
+    case label = "label"
+  }
+
+  public init(label: String? = nil) {
+      self.label = label
+  }
+}
+
+/// An indefinite cost value for the book, which means it is impossible to narrow the range of the cost value by any numbers.
+public struct IndefiniteBookCostVariant: Decodable, Equatable, Sendable, Translatable {
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<IndefiniteBookCostVariantTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case translations = "translations"
+  }
+
+  public init(translations: LocaleMap<IndefiniteBookCostVariantTranslation>) {
+      self.translations = translations
+  }
+}
+
+public struct IndefiniteBookCostVariantTranslation: Decodable, Equatable, Sendable {
+
+  /// The label for the cost variant, e.g. “Original script”.
+  public let label: String?
+
+  /// The description of the cost variant, e.g. “less”.
+  public let description: String
+
+  private enum CodingKeys: String, CodingKey {
+    case label = "label"
+    case description = "description"
+  }
+
+  public init(label: String? = nil, description: String) {
+      self.label = label
+      self.description = description
+  }
+}
+
+/// The quality of the book’s content.
+public enum BookContentQuality: Decodable, Equatable, Sendable {
+
+  case modest
+
+  case average
+
+  case demanding(Int)
+
+  private enum CodingKeys: String, CodingKey {
+    case tag = "kind"
+    case modest = "Modest"
+    case average = "Average"
+    case demanding = "Demanding"
+  }
+
+  private enum Discriminator: String, Decodable {
+    case modest = "Modest"
+    case average = "Average"
+    case demanding = "Demanding"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+    let tag = try container.decode(Discriminator.self, forKey: .tag)
+    switch tag {
+    case .modest:
+      self = .modest
+    case .average:
+      self = .average
+    case .demanding:
+      self = .demanding(try container.decode(Int.self, forKey: .demanding))
+    }
+  }
+}
+
+/// Skills and abilities you can learn by reading the book, as well as any other rules and effects concerning the book.
+public enum BookRules: Decodable, Equatable, Sendable {
+
+  case plain(PlainBookRules)
+
+  case entertainment
+
+  case byEdition(BookRulesByEdition)
+
+  private enum CodingKeys: String, CodingKey {
+    case tag = "kind"
+    case plain = "Plain"
+    case entertainment = "Entertainment"
+    case byEdition = "ByEdition"
+  }
+
+  private enum Discriminator: String, Decodable {
+    case plain = "Plain"
+    case entertainment = "Entertainment"
+    case byEdition = "ByEdition"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+    let tag = try container.decode(Discriminator.self, forKey: .tag)
+    switch tag {
+    case .plain:
+      self = .plain(try container.decode(PlainBookRules.self, forKey: .plain))
+    case .entertainment:
+      self = .entertainment
+    case .byEdition:
+      self = .byEdition(try container.decode(BookRulesByEdition.self, forKey: .byEdition))
+    }
+  }
+}
+
+/// The book’s rules without any special effects or conditions.
+public struct PlainBookRules: Decodable, Equatable, Sendable, Translatable {
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<PlainBookRulesTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case translations = "translations"
+  }
+
+  public init(translations: LocaleMap<PlainBookRulesTranslation>) {
+      self.translations = translations
+  }
+}
+
+public struct PlainBookRulesTranslation: Decodable, Equatable, Sendable {
+
+  /// The (main) rules text.
+  public let text: String
+
+  /// Rules for reconstructing certain skills or abilities from the book.
+  public let reconstruction: String?
+
+  /// References to skills and abilities that, while mentioned in the book, cannot be learned from this book alone.
+  public let references: String?
+
+  /// Additional rules text that comes after all other rules.
+  public let textAfter: String?
+
+  private enum CodingKeys: String, CodingKey {
+    case text = "text"
+    case reconstruction = "reconstruction"
+    case references = "references"
+    case textAfter = "textAfter"
+  }
+
+  public init(text: String, reconstruction: String? = nil, references: String? = nil, textAfter: String? = nil) {
+      self.text = text
+      self.reconstruction = reconstruction
+      self.references = references
+      self.textAfter = textAfter
+  }
+}
+
+/// The book’s rules with differences between each edition and more differentiation between types of rules.
+public struct BookRulesByEdition: Decodable, Equatable, Sendable {
+
+  public let editions: [BookRulesOfEdition]
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<BookRulesByEditionTranslation>?
+
+  private enum CodingKeys: String, CodingKey {
+    case editions = "editions"
+    case translations = "translations"
+  }
+
+  public init(editions: [BookRulesOfEdition], translations: LocaleMap<BookRulesByEditionTranslation>? = nil) {
+      self.editions = editions
+      self.translations = translations
+  }
+}
+
+public struct BookRulesByEditionTranslation: Decodable, Equatable, Sendable {
+
+  /// Additional rules text that comes after all other rules.
+  public let textAfter: String?
+
+  private enum CodingKeys: String, CodingKey {
+    case textAfter = "textAfter"
+  }
+
+  public init(textAfter: String? = nil) {
+      self.textAfter = textAfter
+  }
+}
+
+public struct BookRulesOfEdition: Decodable, Equatable, Sendable, Translatable {
+
+  /// The language(s) and script(s) the book is written in.
+  public let languageAndScript: BookPrerequisites?
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<BookRulesOfEditionTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case languageAndScript = "languageAndScript"
+    case translations = "translations"
+  }
+
+  public init(languageAndScript: BookPrerequisites? = nil, translations: LocaleMap<BookRulesOfEditionTranslation>) {
+      self.languageAndScript = languageAndScript
+      self.translations = translations
+  }
+}
+
+public struct BookRulesOfEditionTranslation: Decodable, Equatable, Sendable {
+
+  /// The edition(s) the rules apply to.
+  public let label: String
+
+  /// The language(s) and script(s) the book is written in.
+  public let languageAndScript: String?
+
+  /// The rules text.
+  public let text: String
+
+  /// Rules for reconstructing certain skills or abilities from the book.
+  public let reconstruction: String?
+
+  /// References to skills and abilities that, while mentioned in the book, cannot be learned from this book alone.
+  public let references: String?
+
+  private enum CodingKeys: String, CodingKey {
+    case label = "label"
+    case languageAndScript = "languageAndScript"
+    case text = "text"
+    case reconstruction = "reconstruction"
+    case references = "references"
+  }
+
+  public init(label: String, languageAndScript: String? = nil, text: String, reconstruction: String? = nil, references: String? = nil) {
+      self.label = label
+      self.languageAndScript = languageAndScript
+      self.text = text
+      self.reconstruction = reconstruction
+      self.references = references
+  }
+}
+
+public struct CeremonialItem: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
+
+  /// The name of the entity in the database schema.
+  public static let name = "CeremonialItem"
+
+  /// The plural name of the entity in the database schema.
+  public static let namePlural = "CeremonialItems"
+
+  public typealias ID = UUID
+
+  public let id: ID
+
+  /// The cost in silverthalers.
+  public let cost: Cost
+
+  /// The weight in kg.
+  public let weight: Weight
+
+  /// The complexity of crafting the item.
+  public let complexity: Complexity?
+
+  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
+  public let structurePoints: StructurePoints?
+
+  /// The deity associated with the equipment item.
+  public let associatedTradition: RestrictedToBlessedTraditionsScope
+
+  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
+  public let combatUse: CombatUse?
+
+  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
+  public let prerequisites: EquipmentPrerequisites?
+
+  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
+  public let src: PublicationRefs
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<CeremonialItemTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case cost = "cost"
+    case weight = "weight"
+    case complexity = "complexity"
+    case structurePoints = "structure_points"
+    case associatedTradition = "associated_tradition"
+    case combatUse = "combat_use"
+    case prerequisites = "prerequisites"
+    case src = "src"
+    case translations = "translations"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+
+    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
+    let explicitId = if let databaseInstanceIdKey {
+      decoder.userInfo[databaseInstanceIdKey] as? String
+    } else {
+      String?.none
+    }
+    let derivedId = decoder.codingPath.last?.stringValue
+
+    guard let id = explicitId ?? derivedId else {
+      throw DatabaseInstanceIdDecodingError.missingIdentifierString
+    }
+    guard let uuid = UUID(uuidString: id) else {
+      throw DatabaseInstanceIdDecodingError.invalidUUID
+    }
+
+    self.id = uuid
+    self.cost = try container.decode(Cost.self, forKey: .cost)
+    self.weight = try container.decode(Weight.self, forKey: .weight)
+    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
+    self.structurePoints = try container.decodeIfPresent(StructurePoints.self, forKey: .structurePoints)
+    self.associatedTradition = try container.decode(RestrictedToBlessedTraditionsScope.self, forKey: .associatedTradition)
+    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
+    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
+    self.src = try container.decode(PublicationRefs.self, forKey: .src)
+    self.translations = try container.decode(LocaleMap<CeremonialItemTranslation>.self, forKey: .translations)
+  }
+
+  public init(id: ID, cost: Cost, weight: Weight, complexity: Complexity? = nil, structurePoints: StructurePoints? = nil, associatedTradition: RestrictedToBlessedTraditionsScope, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<CeremonialItemTranslation>) {
+      self.id = id
+      self.cost = cost
+      self.weight = weight
+      self.complexity = complexity
+      self.structurePoints = structurePoints
+      self.associatedTradition = associatedTradition
+      self.combatUse = combatUse
+      self.prerequisites = prerequisites
+      self.src = src
+      self.translations = translations
+  }
+}
+
+public struct CeremonialItemTranslation: Decodable, Equatable, Sendable, NameableTranslation {
+
+  /// The item’s name.
+  public let name: String
+
+  /// An auxiliary name or label of the item, if available.
+  public let secondaryName: String?
+
+  /// Note text.
+  public let note: String?
+
+  /// Special rules text.
+  public let rules: String?
+
+  public let errata: Errata?
+
+  private enum CodingKeys: String, CodingKey {
+    case name = "name"
+    case secondaryName = "secondary_name"
+    case note = "note"
+    case rules = "rules"
+    case errata = "errata"
+  }
+
+  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
+      self.name = name
+      self.secondaryName = secondaryName
+      self.note = note
+      self.rules = rules
+      self.errata = errata
+  }
+}
+
+public struct Clothes: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
+
+  /// The name of the entity in the database schema.
+  public static let name = "Clothes"
+
+  /// The plural name of the entity in the database schema.
+  public static let namePlural = "Clothes"
+
+  public typealias ID = UUID
+
+  public let id: ID
+
+  /// The cost in silverthalers.
+  public let cost: Cost
+
+  /// The weight in kg.
+  public let weight: Weight
+
+  /// The complexity of crafting the item.
+  public let complexity: Complexity?
+
+  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
+  public let structurePoints: StructurePoints?
+
+  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
+  public let combatUse: CombatUse?
+
+  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
+  public let prerequisites: EquipmentPrerequisites?
+
+  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
+  public let src: PublicationRefs
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<ClothesTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case cost = "cost"
+    case weight = "weight"
+    case complexity = "complexity"
+    case structurePoints = "structure_points"
+    case combatUse = "combat_use"
+    case prerequisites = "prerequisites"
+    case src = "src"
+    case translations = "translations"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+
+    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
+    let explicitId = if let databaseInstanceIdKey {
+      decoder.userInfo[databaseInstanceIdKey] as? String
+    } else {
+      String?.none
+    }
+    let derivedId = decoder.codingPath.last?.stringValue
+
+    guard let id = explicitId ?? derivedId else {
+      throw DatabaseInstanceIdDecodingError.missingIdentifierString
+    }
+    guard let uuid = UUID(uuidString: id) else {
+      throw DatabaseInstanceIdDecodingError.invalidUUID
+    }
+
+    self.id = uuid
+    self.cost = try container.decode(Cost.self, forKey: .cost)
+    self.weight = try container.decode(Weight.self, forKey: .weight)
+    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
+    self.structurePoints = try container.decodeIfPresent(StructurePoints.self, forKey: .structurePoints)
+    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
+    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
+    self.src = try container.decode(PublicationRefs.self, forKey: .src)
+    self.translations = try container.decode(LocaleMap<ClothesTranslation>.self, forKey: .translations)
+  }
+
+  public init(id: ID, cost: Cost, weight: Weight, complexity: Complexity? = nil, structurePoints: StructurePoints? = nil, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<ClothesTranslation>) {
+      self.id = id
+      self.cost = cost
+      self.weight = weight
+      self.complexity = complexity
+      self.structurePoints = structurePoints
+      self.combatUse = combatUse
+      self.prerequisites = prerequisites
+      self.src = src
+      self.translations = translations
+  }
+}
+
+public struct ClothesTranslation: Decodable, Equatable, Sendable, NameableTranslation {
+
+  /// The item’s name.
+  public let name: String
+
+  /// An auxiliary name or label of the item, if available.
+  public let secondaryName: String?
+
+  /// Note text.
+  public let note: String?
+
+  /// Special rules text.
+  public let rules: String?
+
+  public let errata: Errata?
+
+  private enum CodingKeys: String, CodingKey {
+    case name = "name"
+    case secondaryName = "secondary_name"
+    case note = "note"
+    case rules = "rules"
+    case errata = "errata"
+  }
+
+  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
+      self.name = name
+      self.secondaryName = secondaryName
+      self.note = note
+      self.rules = rules
+      self.errata = errata
+  }
+}
+
+public struct Container: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
+
+  /// The name of the entity in the database schema.
+  public static let name = "Container"
+
+  /// The plural name of the entity in the database schema.
+  public static let namePlural = "Containers"
+
+  public typealias ID = UUID
+
+  public let id: ID
+
+  /// The cost in silverthalers.
+  public let cost: Cost
+
+  /// The weight in kg.
+  public let weight: Weight
+
+  /// The complexity of crafting the item.
+  public let complexity: Complexity?
+
+  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
+  public let structurePoints: StructurePoints?
+
+  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
+  public let combatUse: CombatUse?
+
+  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
+  public let prerequisites: EquipmentPrerequisites?
+
+  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
+  public let src: PublicationRefs
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<ContainerTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case cost = "cost"
+    case weight = "weight"
+    case complexity = "complexity"
+    case structurePoints = "structure_points"
+    case combatUse = "combat_use"
+    case prerequisites = "prerequisites"
+    case src = "src"
+    case translations = "translations"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+
+    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
+    let explicitId = if let databaseInstanceIdKey {
+      decoder.userInfo[databaseInstanceIdKey] as? String
+    } else {
+      String?.none
+    }
+    let derivedId = decoder.codingPath.last?.stringValue
+
+    guard let id = explicitId ?? derivedId else {
+      throw DatabaseInstanceIdDecodingError.missingIdentifierString
+    }
+    guard let uuid = UUID(uuidString: id) else {
+      throw DatabaseInstanceIdDecodingError.invalidUUID
+    }
+
+    self.id = uuid
+    self.cost = try container.decode(Cost.self, forKey: .cost)
+    self.weight = try container.decode(Weight.self, forKey: .weight)
+    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
+    self.structurePoints = try container.decodeIfPresent(StructurePoints.self, forKey: .structurePoints)
+    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
+    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
+    self.src = try container.decode(PublicationRefs.self, forKey: .src)
+    self.translations = try container.decode(LocaleMap<ContainerTranslation>.self, forKey: .translations)
+  }
+
+  public init(id: ID, cost: Cost, weight: Weight, complexity: Complexity? = nil, structurePoints: StructurePoints? = nil, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<ContainerTranslation>) {
+      self.id = id
+      self.cost = cost
+      self.weight = weight
+      self.complexity = complexity
+      self.structurePoints = structurePoints
+      self.combatUse = combatUse
+      self.prerequisites = prerequisites
+      self.src = src
+      self.translations = translations
+  }
+}
+
+public struct ContainerTranslation: Decodable, Equatable, Sendable, NameableTranslation {
+
+  /// The item’s name.
+  public let name: String
+
+  /// An auxiliary name or label of the item, if available.
+  public let secondaryName: String?
+
+  /// Note text.
+  public let note: String?
+
+  /// Special rules text.
+  public let rules: String?
+
+  public let errata: Errata?
+
+  private enum CodingKeys: String, CodingKey {
+    case name = "name"
+    case secondaryName = "secondary_name"
+    case note = "note"
+    case rules = "rules"
+    case errata = "errata"
+  }
+
+  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
+      self.name = name
+      self.secondaryName = secondaryName
+      self.note = note
+      self.rules = rules
+      self.errata = errata
+  }
+}
+
+public struct Elixir: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, NameableTranslatable {
+
+  /// The name of the entity in the database schema.
+  public static let name = "Elixir"
+
+  /// The plural name of the entity in the database schema.
+  public static let namePlural = "Elixirs"
+
+  public typealias ID = UUID
+
+  public let id: ID
+
+  /// Effect type(s) of an alchemical poison.
+  public let effectTypes: [EffectType]?
+
+  /// The raw (ingredients) value per level, in silverthalers.
+  public let value: Int?
+
+  /// The cost per ingredient level in silverthalers.
+  public let costPerIngredientLevel: Int
+
+  /// The laboratory level needed to brew the elixir.
+  public let laboratory: LaboratoryLevel
+
+  /// The brewing difficulty, which represents the challenge of creating an elixir.
+  public let brewingDifficulty: Int
+
+  /// AP value and prerequisites of the elixir recipe’s trade secret.
+  public let tradeSecret: RecipeTradeSecret?
+
+  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
+  public let prerequisites: EquipmentPrerequisites?
+
+  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
+  public let src: PublicationRefs
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<ElixirTranslationTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case effectTypes = "effect_types"
+    case value = "value"
+    case costPerIngredientLevel = "cost_per_ingredient_level"
+    case laboratory = "laboratory"
+    case brewingDifficulty = "brewing_difficulty"
+    case tradeSecret = "trade_secret"
+    case prerequisites = "prerequisites"
+    case src = "src"
+    case translations = "translations"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+
+    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
+    let explicitId = if let databaseInstanceIdKey {
+      decoder.userInfo[databaseInstanceIdKey] as? String
+    } else {
+      String?.none
+    }
+    let derivedId = decoder.codingPath.last?.stringValue
+
+    guard let id = explicitId ?? derivedId else {
+      throw DatabaseInstanceIdDecodingError.missingIdentifierString
+    }
+    guard let uuid = UUID(uuidString: id) else {
+      throw DatabaseInstanceIdDecodingError.invalidUUID
+    }
+
+    self.id = uuid
+    self.effectTypes = try container.decodeIfPresent([EffectType].self, forKey: .effectTypes)
+    self.value = try container.decodeIfPresent(Int.self, forKey: .value)
+    self.costPerIngredientLevel = try container.decode(Int.self, forKey: .costPerIngredientLevel)
+    self.laboratory = try container.decode(LaboratoryLevel.self, forKey: .laboratory)
+    self.brewingDifficulty = try container.decode(Int.self, forKey: .brewingDifficulty)
+    self.tradeSecret = try container.decodeIfPresent(RecipeTradeSecret.self, forKey: .tradeSecret)
+    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
+    self.src = try container.decode(PublicationRefs.self, forKey: .src)
+    self.translations = try container.decode(LocaleMap<ElixirTranslationTranslation>.self, forKey: .translations)
+  }
+
+  public init(id: ID, effectTypes: [EffectType]? = nil, value: Int? = nil, costPerIngredientLevel: Int, laboratory: LaboratoryLevel, brewingDifficulty: Int, tradeSecret: RecipeTradeSecret? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<ElixirTranslationTranslation>) {
+      self.id = id
+      self.effectTypes = effectTypes
+      self.value = value
+      self.costPerIngredientLevel = costPerIngredientLevel
+      self.laboratory = laboratory
+      self.brewingDifficulty = brewingDifficulty
+      self.tradeSecret = tradeSecret
+      self.prerequisites = prerequisites
+      self.src = src
+      self.translations = translations
+  }
+}
+
+public struct ElixirTranslationTranslation: Decodable, Equatable, Sendable, NameableTranslation {
+
+  /// The item’s name.
+  public let name: String
+
+  /// The recipe’s description.
+  public let description: String?
+
+  /// Special information about the elixir.
+  public let special: String?
+
+  /// A list of alternative names.
+  public let alternativeNames: [AlternativeName]?
+
+  /// A list of typical ingredients.
+  public let typicalIngredients: [String]
+
+  /// Prerequsites for the brewing process, if any.
+  public let brewingProcessPrerequisites: String?
+
+  /// The effect description may be either a plain text or a text that is divided by a list of effects for each quality level.
+  public let qualityLevels: ElixirEffect
+
+  public let errata: Errata?
+
+  private enum CodingKeys: String, CodingKey {
+    case name = "name"
+    case description = "description"
+    case special = "special"
+    case alternativeNames = "alternative_names"
+    case typicalIngredients = "typical_ingredients"
+    case brewingProcessPrerequisites = "brewing_process_prerequisites"
+    case qualityLevels = "quality_levels"
+    case errata = "errata"
+  }
+
+  public init(name: String, description: String? = nil, special: String? = nil, alternativeNames: [AlternativeName]? = nil, typicalIngredients: [String], brewingProcessPrerequisites: String? = nil, qualityLevels: ElixirEffect, errata: Errata? = nil) {
+      self.name = name
+      self.description = description
+      self.special = special
+      self.alternativeNames = alternativeNames
+      self.typicalIngredients = typicalIngredients
+      self.brewingProcessPrerequisites = brewingProcessPrerequisites
+      self.qualityLevels = qualityLevels
+      self.errata = errata
+  }
+}
+
+/// The effect description may be either a plain text or a text that is divided by a list of effects for each quality level.
+public enum ElixirEffect: Decodable, Equatable, Sendable {
+
+  case plain(ElixirPlainEffect)
+
+  case forEachQualityLevel(ElixirEffectForEachQualityLevel)
+
+  private enum CodingKeys: String, CodingKey {
+    case tag = "kind"
+    case plain = "Plain"
+    case forEachQualityLevel = "ForEachQualityLevel"
+  }
+
+  private enum Discriminator: String, Decodable {
+    case plain = "Plain"
+    case forEachQualityLevel = "ForEachQualityLevel"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+    let tag = try container.decode(Discriminator.self, forKey: .tag)
+    switch tag {
+    case .plain:
+      self = .plain(try container.decode(ElixirPlainEffect.self, forKey: .plain))
+    case .forEachQualityLevel:
+      self = .forEachQualityLevel(try container.decode(ElixirEffectForEachQualityLevel.self, forKey: .forEachQualityLevel))
+    }
+  }
+}
+
+public struct ElixirPlainEffect: Decodable, Equatable, Sendable {
+
+  /// The effect description.
+  public let text: String
+
+  private enum CodingKeys: String, CodingKey {
+    case text = "text"
+  }
+
+  public init(text: String) {
+      self.text = text
+  }
+}
+
+public struct ElixirEffectForEachQualityLevel: Decodable, Equatable, Sendable {
+
+  /// The list of effects for each quality level. The first element represents QL 1, the second element QL 2, and so on.
+  public let qualityLevels: [6 of String]
+
+  private enum CodingKeys: String, CodingKey {
+    case qualityLevels = "qualityLevels"
+  }
+
+  public init(qualityLevels: [6 of String]) {
+      self.qualityLevels = qualityLevels
+  }
+}
+
+public struct HerbalAid: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, NameableTranslatable {
+
+  /// The name of the entity in the database schema.
+  public static let name = "HerbalAid"
+
+  /// The plural name of the entity in the database schema.
+  public static let namePlural = "HerbalAids"
+
+  public typealias ID = UUID
+
+  public let id: ID
+
+  /// The plant types this aid belongs to.
+  public let types: [EffectType]
+
+  /// The difficulty for this aid to craft.
+  public let craftingDifficulty: Int?
+
+  /// AP value and prerequisites of the herbal aid�s trade secret.
+  public let tradeSecret: RecipeTradeSecret?
+
+  /// The armor or weapon this herbal aid represents.
+  public let combatUse: HerbalAidCombatUse?
+
+  /// How long this herbal aid lasts.
+  public let longevity: HerbalPreservationLongevity?
+
+  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
+  public let src: PublicationRefs
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<HerbalAidTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case types = "types"
+    case craftingDifficulty = "crafting_difficulty"
+    case tradeSecret = "trade_secret"
+    case combatUse = "combatUse"
+    case longevity = "longevity"
+    case src = "src"
+    case translations = "translations"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+
+    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
+    let explicitId = if let databaseInstanceIdKey {
+      decoder.userInfo[databaseInstanceIdKey] as? String
+    } else {
+      String?.none
+    }
+    let derivedId = decoder.codingPath.last?.stringValue
+
+    guard let id = explicitId ?? derivedId else {
+      throw DatabaseInstanceIdDecodingError.missingIdentifierString
+    }
+    guard let uuid = UUID(uuidString: id) else {
+      throw DatabaseInstanceIdDecodingError.invalidUUID
+    }
+
+    self.id = uuid
+    self.types = try container.decode([EffectType].self, forKey: .types)
+    self.craftingDifficulty = try container.decodeIfPresent(Int.self, forKey: .craftingDifficulty)
+    self.tradeSecret = try container.decodeIfPresent(RecipeTradeSecret.self, forKey: .tradeSecret)
+    self.combatUse = try container.decodeIfPresent(HerbalAidCombatUse.self, forKey: .combatUse)
+    self.longevity = try container.decodeIfPresent(HerbalPreservationLongevity.self, forKey: .longevity)
+    self.src = try container.decode(PublicationRefs.self, forKey: .src)
+    self.translations = try container.decode(LocaleMap<HerbalAidTranslation>.self, forKey: .translations)
+  }
+
+  public init(id: ID, types: [EffectType], craftingDifficulty: Int? = nil, tradeSecret: RecipeTradeSecret? = nil, combatUse: HerbalAidCombatUse? = nil, longevity: HerbalPreservationLongevity? = nil, src: PublicationRefs, translations: LocaleMap<HerbalAidTranslation>) {
+      self.id = id
+      self.types = types
+      self.craftingDifficulty = craftingDifficulty
+      self.tradeSecret = tradeSecret
+      self.combatUse = combatUse
+      self.longevity = longevity
+      self.src = src
+      self.translations = translations
+  }
+}
+
+public struct HerbalAidTranslation: Decodable, Equatable, Sendable, NameableTranslation {
+
+  /// The herbal aid's name.
+  public let name: String
+
+  /// The herbal aid's description.
+  public let description: String?
+
+  /// The ingredients used to craft this herbal aid.
+  public let ingredients: [String]
+
+  /// The typical tools used to craft this.
+  public let typicalTools: [String]?
+
+  private enum CodingKeys: String, CodingKey {
+    case name = "name"
+    case description = "description"
+    case ingredients = "ingredients"
+    case typicalTools = "typical_tools"
+  }
+
+  public init(name: String, description: String? = nil, ingredients: [String], typicalTools: [String]? = nil) {
+      self.name = name
+      self.description = description
+      self.ingredients = ingredients
+      self.typicalTools = typicalTools
+  }
+}
+
+public enum HerbalAidCombatUse: Decodable, Equatable, Sendable, Hashable {
+
+  case weapon(Weapon.ID)
+
+  case armor(Armor.ID)
+
+  private enum CodingKeys: String, CodingKey {
+    case tag = "kind"
+    case weapon = "Weapon"
+    case armor = "Armor"
+  }
+
+  private enum Discriminator: String, Decodable {
+    case weapon = "Weapon"
+    case armor = "Armor"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+    let tag = try container.decode(Discriminator.self, forKey: .tag)
+    switch tag {
+    case .weapon:
+      self = .weapon(try container.decode(Weapon.ID.self, forKey: .weapon))
+    case .armor:
+      self = .armor(try container.decode(Armor.ID.self, forKey: .armor))
+    }
+  }
+
+  /// An iterable of all referenced entities.
+  public static let allEntities: [(any Entity.Type, @Sendable (UUID) -> HerbalAidCombatUse)] = [
+    (Weapon.self, HerbalAidCombatUse.weapon),
+    (Armor.self, HerbalAidCombatUse.armor),
+  ]
+}
+
+public enum HerbalPreservationLongevity: Decodable, Equatable, Sendable {
+
+  case expression(ExpressionBasedHerbalPreservationLongevity)
+
+  case indefinite(IndefiniteHerbalPreservationLongevity)
+
+  private enum CodingKeys: String, CodingKey {
+    case tag = "kind"
+    case expression = "Expression"
+    case indefinite = "Indefinite"
+  }
+
+  private enum Discriminator: String, Decodable {
+    case expression = "Expression"
+    case indefinite = "Indefinite"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+    let tag = try container.decode(Discriminator.self, forKey: .tag)
+    switch tag {
+    case .expression:
+      self = .expression(try container.decode(ExpressionBasedHerbalPreservationLongevity.self, forKey: .expression))
+    case .indefinite:
+      self = .indefinite(try container.decode(IndefiniteHerbalPreservationLongevity.self, forKey: .indefinite))
+    }
+  }
+}
+
+public struct ExpressionBasedHerbalPreservationLongevity: Decodable, Equatable, Sendable {
+
+  /// An expression that evaluates to the duration.
+  public let value: HerbalPreservationLongevityExpression
+
+  /// The duration unit.
+  public let unit: DurationUnit
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<ExpressionHerbalPreservationLongevityTranslation>?
+
+  private enum CodingKeys: String, CodingKey {
+    case value = "value"
+    case unit = "unit"
+    case translations = "translations"
+  }
+
+  public init(value: HerbalPreservationLongevityExpression, unit: DurationUnit, translations: LocaleMap<ExpressionHerbalPreservationLongevityTranslation>? = nil) {
+      self.value = value
+      self.unit = unit
+      self.translations = translations
+  }
+}
+
+public struct ExpressionHerbalPreservationLongevityTranslation: Decodable, Equatable, Sendable {
+
+  /// A replacement string.
+  public let replacement: ResponsiveTextReplace
+
+  private enum CodingKeys: String, CodingKey {
+    case replacement = "replacement"
+  }
+
+  public init(replacement: ResponsiveTextReplace) {
+      self.replacement = replacement
+  }
+}
+
+public typealias HerbalPreservationLongevityExpression = MathOperation<HerbalPreservationLongevityValue>
+
+public enum HerbalPreservationLongevityValue: Decodable, Equatable, Sendable {
+
+  case constant(Int)
+
+  case dice(Dice)
+
+  private enum CodingKeys: String, CodingKey {
+    case tag = "kind"
+    case constant = "Constant"
+    case dice = "Dice"
+  }
+
+  private enum Discriminator: String, Decodable {
+    case constant = "Constant"
+    case dice = "Dice"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+    let tag = try container.decode(Discriminator.self, forKey: .tag)
+    switch tag {
+    case .constant:
+      self = .constant(try container.decode(Int.self, forKey: .constant))
+    case .dice:
+      self = .dice(try container.decode(Dice.self, forKey: .dice))
+    }
+  }
+}
+
+public struct IndefiniteHerbalPreservationLongevity: Decodable, Equatable, Sendable, Translatable {
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<IndefiniteHerbalPreservationLongevityTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case translations = "translations"
+  }
+
+  public init(translations: LocaleMap<IndefiniteHerbalPreservationLongevityTranslation>) {
+      self.translations = translations
+  }
+}
+
+public struct IndefiniteHerbalPreservationLongevityTranslation: Decodable, Equatable, Sendable {
+
+  /// A text describing the duration.
+  public let text: ResponsiveText
+
+  private enum CodingKeys: String, CodingKey {
+    case text = "text"
+  }
+
+  public init(text: ResponsiveText) {
+      self.text = text
+  }
+}
+
+public struct IlluminationLightSource: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
+
+  /// The name of the entity in the database schema.
+  public static let name = "IlluminationLightSource"
+
+  /// The plural name of the entity in the database schema.
+  public static let namePlural = "IlluminationLightSources"
+
+  public typealias ID = UUID
+
+  public let id: ID
+
+  /// The cost in silverthalers.
+  public let cost: Cost
+
+  /// The weight in kg.
+  public let weight: Weight
+
+  /// The complexity of crafting the item.
+  public let complexity: Complexity?
+
+  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
+  public let structurePoints: StructurePoints
+
+  /// The burning time is the time how long the light source can be lit. After that time you have to use a new light source.
+  public let burningTime: BurningTime
+
+  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
+  public let combatUse: CombatUse?
+
+  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
+  public let prerequisites: EquipmentPrerequisites?
+
+  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
+  public let src: PublicationRefs
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<IlluminationLightSourceTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case cost = "cost"
+    case weight = "weight"
+    case complexity = "complexity"
+    case structurePoints = "structure_points"
+    case burningTime = "burning_time"
+    case combatUse = "combat_use"
+    case prerequisites = "prerequisites"
+    case src = "src"
+    case translations = "translations"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+
+    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
+    let explicitId = if let databaseInstanceIdKey {
+      decoder.userInfo[databaseInstanceIdKey] as? String
+    } else {
+      String?.none
+    }
+    let derivedId = decoder.codingPath.last?.stringValue
+
+    guard let id = explicitId ?? derivedId else {
+      throw DatabaseInstanceIdDecodingError.missingIdentifierString
+    }
+    guard let uuid = UUID(uuidString: id) else {
+      throw DatabaseInstanceIdDecodingError.invalidUUID
+    }
+
+    self.id = uuid
+    self.cost = try container.decode(Cost.self, forKey: .cost)
+    self.weight = try container.decode(Weight.self, forKey: .weight)
+    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
+    self.structurePoints = try container.decode(StructurePoints.self, forKey: .structurePoints)
+    self.burningTime = try container.decode(BurningTime.self, forKey: .burningTime)
+    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
+    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
+    self.src = try container.decode(PublicationRefs.self, forKey: .src)
+    self.translations = try container.decode(LocaleMap<IlluminationLightSourceTranslation>.self, forKey: .translations)
+  }
+
+  public init(id: ID, cost: Cost, weight: Weight, complexity: Complexity? = nil, structurePoints: StructurePoints, burningTime: BurningTime, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<IlluminationLightSourceTranslation>) {
+      self.id = id
+      self.cost = cost
+      self.weight = weight
+      self.complexity = complexity
+      self.structurePoints = structurePoints
+      self.burningTime = burningTime
+      self.combatUse = combatUse
+      self.prerequisites = prerequisites
+      self.src = src
+      self.translations = translations
+  }
+}
+
+public struct IlluminationLightSourceTranslation: Decodable, Equatable, Sendable, NameableTranslation {
+
+  /// The item’s name.
+  public let name: String
+
+  /// An auxiliary name or label of the item, if available.
+  public let secondaryName: String?
+
+  /// Note text.
+  public let note: String?
+
+  /// Special rules text.
+  public let rules: String?
+
+  public let errata: Errata?
+
+  private enum CodingKeys: String, CodingKey {
+    case name = "name"
+    case secondaryName = "secondary_name"
+    case note = "note"
+    case rules = "rules"
+    case errata = "errata"
+  }
+
+  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
+      self.name = name
+      self.secondaryName = secondaryName
+      self.note = note
+      self.rules = rules
+      self.errata = errata
+  }
+}
+
+public enum BurningTime: Decodable, Equatable, Sendable {
+
+  case unlimited
+
+  case limited(LimitedBurningTime)
+
+  private enum CodingKeys: String, CodingKey {
+    case tag = "kind"
+    case unlimited = "Unlimited"
+    case limited = "Limited"
+  }
+
+  private enum Discriminator: String, Decodable {
+    case unlimited = "Unlimited"
+    case limited = "Limited"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+    let tag = try container.decode(Discriminator.self, forKey: .tag)
+    switch tag {
+    case .unlimited:
+      self = .unlimited
+    case .limited:
+      self = .limited(try container.decode(LimitedBurningTime.self, forKey: .limited))
+    }
+  }
+}
+
+public struct LimitedBurningTime: Decodable, Equatable, Sendable {
+
+  /// The (unitless) time value.
+  public let value: Double
+
+  /// The time unit.
+  public let unit: LimitedBurningTimeUnit
+
+  private enum CodingKeys: String, CodingKey {
+    case value = "value"
+    case unit = "unit"
+  }
+
+  public init(value: Double, unit: LimitedBurningTimeUnit) {
+      self.value = value
+      self.unit = unit
+  }
+}
+
+public enum LimitedBurningTimeUnit: Decodable, Equatable, Sendable {
+
+  case hours
+
+  private enum CodingKeys: String, CodingKey {
+    case tag = "kind"
+    case hours = "Hours"
+  }
+
+  private enum Discriminator: String, Decodable {
+    case hours = "Hours"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+    let tag = try container.decode(Discriminator.self, forKey: .tag)
+    switch tag {
+    case .hours:
+      self = .hours
+    }
+  }
+}
+
+public struct IlluminationRefillOrSupply: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
+
+  /// The name of the entity in the database schema.
+  public static let name = "IlluminationRefillOrSupply"
+
+  /// The plural name of the entity in the database schema.
+  public static let namePlural = "IlluminationRefillsAndSupplies"
+
+  public typealias ID = UUID
+
+  public let id: ID
+
+  /// The cost in silverthalers.
+  public let cost: Cost
+
+  /// The weight in kg.
+  public let weight: Weight
+
+  /// The complexity of crafting the item.
+  public let complexity: Complexity?
+
+  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
+  public let structurePoints: StructurePoints?
+
+  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
+  public let combatUse: CombatUse?
+
+  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
+  public let prerequisites: EquipmentPrerequisites?
+
+  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
+  public let src: PublicationRefs
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<IlluminationRefillOrSupplyTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case cost = "cost"
+    case weight = "weight"
+    case complexity = "complexity"
+    case structurePoints = "structure_points"
+    case combatUse = "combat_use"
+    case prerequisites = "prerequisites"
+    case src = "src"
+    case translations = "translations"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+
+    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
+    let explicitId = if let databaseInstanceIdKey {
+      decoder.userInfo[databaseInstanceIdKey] as? String
+    } else {
+      String?.none
+    }
+    let derivedId = decoder.codingPath.last?.stringValue
+
+    guard let id = explicitId ?? derivedId else {
+      throw DatabaseInstanceIdDecodingError.missingIdentifierString
+    }
+    guard let uuid = UUID(uuidString: id) else {
+      throw DatabaseInstanceIdDecodingError.invalidUUID
+    }
+
+    self.id = uuid
+    self.cost = try container.decode(Cost.self, forKey: .cost)
+    self.weight = try container.decode(Weight.self, forKey: .weight)
+    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
+    self.structurePoints = try container.decodeIfPresent(StructurePoints.self, forKey: .structurePoints)
+    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
+    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
+    self.src = try container.decode(PublicationRefs.self, forKey: .src)
+    self.translations = try container.decode(LocaleMap<IlluminationRefillOrSupplyTranslation>.self, forKey: .translations)
+  }
+
+  public init(id: ID, cost: Cost, weight: Weight, complexity: Complexity? = nil, structurePoints: StructurePoints? = nil, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<IlluminationRefillOrSupplyTranslation>) {
+      self.id = id
+      self.cost = cost
+      self.weight = weight
+      self.complexity = complexity
+      self.structurePoints = structurePoints
+      self.combatUse = combatUse
+      self.prerequisites = prerequisites
+      self.src = src
+      self.translations = translations
+  }
+}
+
+public struct IlluminationRefillOrSupplyTranslation: Decodable, Equatable, Sendable, NameableTranslation {
+
+  /// The item’s name.
+  public let name: String
+
+  /// An auxiliary name or label of the item, if available.
+  public let secondaryName: String?
+
+  /// Note text.
+  public let note: String?
+
+  /// Special rules text.
+  public let rules: String?
+
+  public let errata: Errata?
+
+  private enum CodingKeys: String, CodingKey {
+    case name = "name"
+    case secondaryName = "secondary_name"
+    case note = "note"
+    case rules = "rules"
+    case errata = "errata"
+  }
+
+  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
+      self.name = name
+      self.secondaryName = secondaryName
+      self.note = note
+      self.rules = rules
+      self.errata = errata
+  }
+}
+
+public struct Item: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, NameableTranslatable {
+
+  /// The name of the entity in the database schema.
+  public static let name = "Item"
+
+  /// The plural name of the entity in the database schema.
+  public static let namePlural = "Items"
+
+  public typealias ID = UUID
+
+  public let id: ID
+
+  /// The categories this item belongs to.
+  public let categories: [EquipmentCategory.ID]
+
+  /// The cost in silverthalers.
+  public let cost: Cost
+
+  /// The weight in kg.
+  public let weight: Weight
+
+  /// The complexity of crafting the item.
+  public let complexity: Complexity?
+
+  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
+  public let structurePoints: StructurePoints
+
+  /// The burning time is the time how long the light source can be lit. After that time you have to use a new light source.
+  public let burningTime: BurningTime?
+
+  /// A list of stat blocks for each close combat technique this weapon can be used with.
+  public let meleeUses: [CloseCombatTechnique.ID: MeleeWeaponUse2]?
+
+  /// A list of stat blocks for each ranged combat technique this weapon can be used with.
+  public let rangedUses: [RangedCombatTechnique.ID: RangedWeaponUse2]?
+
+  /// Stats for this item being used as an armor.
+  public let armorUse: SecondaryArmor?
+
+  /// Define if during character creation this weapon can only be bought by a specific subset of characters.
+  public let restrictedTo: RestrictedTo?
+
+  /// The weapon is a known item, which implies some additional values.
+  public let knownItemSpecifics: KnownItemSpecifics?
+
+  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
+  public let prerequisites: EquipmentPrerequisites?
+
+  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
+  public let src: PublicationRefs
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<ItemTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case categories = "categories"
+    case cost = "cost"
+    case weight = "weight"
+    case complexity = "complexity"
+    case structurePoints = "structurePoints"
+    case burningTime = "burningTime"
+    case meleeUses = "meleeUses"
+    case rangedUses = "rangedUses"
+    case armorUse = "armorUse"
+    case restrictedTo = "restrictedTo"
+    case knownItemSpecifics = "knownItemSpecifics"
+    case prerequisites = "prerequisites"
+    case src = "src"
+    case translations = "translations"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+
+    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
+    let explicitId = if let databaseInstanceIdKey {
+      decoder.userInfo[databaseInstanceIdKey] as? String
+    } else {
+      String?.none
+    }
+    let derivedId = decoder.codingPath.last?.stringValue
+
+    guard let id = explicitId ?? derivedId else {
+      throw DatabaseInstanceIdDecodingError.missingIdentifierString
+    }
+    guard let uuid = UUID(uuidString: id) else {
+      throw DatabaseInstanceIdDecodingError.invalidUUID
+    }
+
+    self.id = uuid
+    self.categories = try container.decode([EquipmentCategory.ID].self, forKey: .categories)
+    self.cost = try container.decode(Cost.self, forKey: .cost)
+    self.weight = try container.decode(Weight.self, forKey: .weight)
+    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
+    self.structurePoints = try container.decode(StructurePoints.self, forKey: .structurePoints)
+    self.burningTime = try container.decodeIfPresent(BurningTime.self, forKey: .burningTime)
+    self.meleeUses = try container.decodeIfPresent([CloseCombatTechnique.ID: MeleeWeaponUse2].self, forKey: .meleeUses)
+    self.rangedUses = try container.decodeIfPresent([RangedCombatTechnique.ID: RangedWeaponUse2].self, forKey: .rangedUses)
+    self.armorUse = try container.decodeIfPresent(SecondaryArmor.self, forKey: .armorUse)
+    self.restrictedTo = try container.decodeIfPresent(RestrictedTo.self, forKey: .restrictedTo)
+    self.knownItemSpecifics = try container.decodeIfPresent(KnownItemSpecifics.self, forKey: .knownItemSpecifics)
+    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
+    self.src = try container.decode(PublicationRefs.self, forKey: .src)
+    self.translations = try container.decode(LocaleMap<ItemTranslation>.self, forKey: .translations)
+  }
+
+  public init(id: ID, categories: [EquipmentCategory.ID], cost: Cost, weight: Weight, complexity: Complexity? = nil, structurePoints: StructurePoints, burningTime: BurningTime? = nil, meleeUses: [CloseCombatTechnique.ID: MeleeWeaponUse2]? = nil, rangedUses: [RangedCombatTechnique.ID: RangedWeaponUse2]? = nil, armorUse: SecondaryArmor? = nil, restrictedTo: RestrictedTo? = nil, knownItemSpecifics: KnownItemSpecifics? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<ItemTranslation>) {
+      self.id = id
+      self.categories = categories
+      self.cost = cost
+      self.weight = weight
+      self.complexity = complexity
+      self.structurePoints = structurePoints
+      self.burningTime = burningTime
+      self.meleeUses = meleeUses
+      self.rangedUses = rangedUses
+      self.armorUse = armorUse
+      self.restrictedTo = restrictedTo
+      self.knownItemSpecifics = knownItemSpecifics
+      self.prerequisites = prerequisites
+      self.src = src
+      self.translations = translations
+  }
+}
+
+public typealias MeleeWeaponUse2 = MeleeWeapon
+
+public typealias RangedWeaponUse2 = RangedWeapon
+
+public struct ItemTranslation: Decodable, Equatable, Sendable, NameableTranslation {
+
+  /// The item’s name.
+  public let name: String
+
+  /// An auxiliary name or label of the item, if available.
+  public let secondaryName: String?
+
+  /// Note text.
+  public let note: String?
+
+  /// Special rules text.
+  public let rules: String?
+
+  /// The weapon advantage text.
+  public let advantage: String?
+
+  /// The weapon disadvantage text.
+  public let disadvantage: String?
+
+  /// The weapon is a known item, which implies some additional values.
+  public let knownItemSpecifics: KnownItemSpecificsTranslation?
+
+  public let errata: Errata?
+
+  private enum CodingKeys: String, CodingKey {
+    case name = "name"
+    case secondaryName = "secondaryName"
+    case note = "note"
+    case rules = "rules"
+    case advantage = "advantage"
+    case disadvantage = "disadvantage"
+    case knownItemSpecifics = "knownItemSpecifics"
+    case errata = "errata"
+  }
+
+  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, advantage: String? = nil, disadvantage: String? = nil, knownItemSpecifics: KnownItemSpecificsTranslation? = nil, errata: Errata? = nil) {
+      self.name = name
+      self.secondaryName = secondaryName
+      self.note = note
+      self.rules = rules
+      self.advantage = advantage
+      self.disadvantage = disadvantage
+      self.knownItemSpecifics = knownItemSpecifics
+      self.errata = errata
+  }
+}
+
+public struct EquipmentCategory: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, NameableTranslatable {
+
+  /// The name of the entity in the database schema.
+  public static let name = "EquipmentCategory"
+
+  /// The plural name of the entity in the database schema.
+  public static let namePlural = "EquipmentCategories"
+
+  public typealias ID = UUID
+
+  public let id: ID
+
+  /// The position of the category in the list. This has to be a unique value.
+  public let position: Int
+
+  /// The type of the equipment category.
+  public let type: EquipmentCategoryType
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<EquipmentCategoryTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case position = "position"
+    case type = "type"
+    case translations = "translations"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+
+    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
+    let explicitId = if let databaseInstanceIdKey {
+      decoder.userInfo[databaseInstanceIdKey] as? String
+    } else {
+      String?.none
+    }
+    let derivedId = decoder.codingPath.last?.stringValue
+
+    guard let id = explicitId ?? derivedId else {
+      throw DatabaseInstanceIdDecodingError.missingIdentifierString
+    }
+    guard let uuid = UUID(uuidString: id) else {
+      throw DatabaseInstanceIdDecodingError.invalidUUID
+    }
+
+    self.id = uuid
+    self.position = try container.decode(Int.self, forKey: .position)
+    self.type = try container.decode(EquipmentCategoryType.self, forKey: .type)
+    self.translations = try container.decode(LocaleMap<EquipmentCategoryTranslation>.self, forKey: .translations)
+  }
+
+  public init(id: ID, position: Int, type: EquipmentCategoryType, translations: LocaleMap<EquipmentCategoryTranslation>) {
+      self.id = id
+      self.position = position
+      self.type = type
+      self.translations = translations
+  }
+}
+
+public struct EquipmentCategoryTranslation: Decodable, Equatable, Sendable, NameableTranslation {
+
+  /// The equipment category’s name.
+  public let name: String
+
+  private enum CodingKeys: String, CodingKey {
+    case name = "name"
+  }
+
+  public init(name: String) {
+      self.name = name
+  }
+}
+
+public enum EquipmentCategoryType: Decodable, Equatable, Sendable {
+
+  /// Items that can be expressed using the generic Item entity.
+  case `default`(DefaultEquipmentCategoryTypeRules)
+
+  /// Items whose rules and/or values cannot be expressed using the generic Item entity.
+  case special(SpecialEquipmentCategoryEntity)
+
+  private enum CodingKeys: String, CodingKey {
+    case tag = "kind"
+    case `default` = "Default"
+    case special = "Special"
+  }
+
+  private enum Discriminator: String, Decodable {
+    case `default` = "Default"
+    case special = "Special"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+    let tag = try container.decode(Discriminator.self, forKey: .tag)
+    switch tag {
+    case .`default`:
+      self = .`default`(try container.decode(DefaultEquipmentCategoryTypeRules.self, forKey: .`default`))
+    case .special:
+      self = .special(try container.decode(SpecialEquipmentCategoryEntity.self, forKey: .special))
+    }
+  }
+}
+
+public struct DefaultEquipmentCategoryTypeRules: Decodable, Equatable, Sendable {
+
+  /// The combat values that are allowed for this category. If any combat value is allowed and used, advantages, disadvantages and known item specifics are also allowed to be defined for the item.
+  public let combatValues: AllowedCombatValues
+
+  /// Presence of restrictions to certain groups for items in this category.
+  public let restrictedTo: ValueRule
+
+  /// Presence of structure points to certain groups for items in this category.
+  public let structurePoints: ValueRule
+
+  /// Presence of weight to certain groups for items in this category.
+  public let weight: ValueRule
+
+  /// Presence of complexity to certain groups for items in this category.
+  public let complexity: ValueRule
+
+  /// Presence of burning time to certain groups for items in this category.
+  public let burningTime: ValueRule
+
+  private enum CodingKeys: String, CodingKey {
+    case combatValues = "combatValues"
+    case restrictedTo = "restrictedTo"
+    case structurePoints = "structurePoints"
+    case weight = "weight"
+    case complexity = "complexity"
+    case burningTime = "burningTime"
+  }
+
+  public init(combatValues: AllowedCombatValues, restrictedTo: ValueRule, structurePoints: ValueRule, weight: ValueRule, complexity: ValueRule, burningTime: ValueRule) {
+      self.combatValues = combatValues
+      self.restrictedTo = restrictedTo
+      self.structurePoints = structurePoints
+      self.weight = weight
+      self.complexity = complexity
+      self.burningTime = burningTime
+  }
+}
+
+/// The combat values that are allowed for this category. If any combat value is allowed and used, advantages, disadvantages and known item specifics are also allowed to be defined for the item.
+public struct AllowedCombatValues: Decodable, Equatable, Sendable {
+
+  /// Is the item allowed to be used as a weapon?
+  public let isWeaponAllowed: Bool
+
+  /// Is the item allowed to be used as an armor?
+  public let isArmorAllowed: Bool
+
+  private enum CodingKeys: String, CodingKey {
+    case isWeaponAllowed = "isWeaponAllowed"
+    case isArmorAllowed = "isArmorAllowed"
+  }
+
+  public init(isWeaponAllowed: Bool, isArmorAllowed: Bool) {
+      self.isWeaponAllowed = isWeaponAllowed
+      self.isArmorAllowed = isArmorAllowed
+  }
+}
+
+/// Defines if an instance MUST/CAN/MUST NOT define a value for this parameter. If multiple rules apply to the same parameter, the order of precedence is Required > Optional > Prohibited.
+public enum ValueRule: Decodable, Equatable, Sendable {
+
+  /// The parameter MUST be present in all instances the rule applies to.
+  case required
+
+  /// The parameter CAN be present in any instances the rule applies to.
+  case optional
+
+  /// The parameter MUST NOT be present in any instances the rule applies to.
+  case prohibited
+
+  private enum CodingKeys: String, CodingKey {
+    case tag = "kind"
+    case required = "Required"
+    case optional = "Optional"
+    case prohibited = "Prohibited"
+  }
+
+  private enum Discriminator: String, Decodable {
+    case required = "Required"
+    case optional = "Optional"
+    case prohibited = "Prohibited"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+    let tag = try container.decode(Discriminator.self, forKey: .tag)
+    switch tag {
+    case .required:
+      self = .required
+    case .optional:
+      self = .optional
+    case .prohibited:
+      self = .prohibited
+    }
+  }
+}
+
+public enum SpecialEquipmentCategoryEntity: Decodable, Equatable, Sendable {
+
+  case animalCare
+
+  case book
+
+  case elixir
+
+  case gemOrPreciousStone
+
+  case newspaper
+
+  case poison
+
+  case workingSupernaturalCreature
+
+  private enum CodingKeys: String, CodingKey {
+    case tag = "kind"
+    case animalCare = "AnimalCare"
+    case book = "Book"
+    case elixir = "Elixir"
+    case gemOrPreciousStone = "GemOrPreciousStone"
+    case newspaper = "Newspaper"
+    case poison = "Poison"
+    case workingSupernaturalCreature = "WorkingSupernaturalCreature"
+  }
+
+  private enum Discriminator: String, Decodable {
+    case animalCare = "AnimalCare"
+    case book = "Book"
+    case elixir = "Elixir"
+    case gemOrPreciousStone = "GemOrPreciousStone"
+    case newspaper = "Newspaper"
+    case poison = "Poison"
+    case workingSupernaturalCreature = "WorkingSupernaturalCreature"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+    let tag = try container.decode(Discriminator.self, forKey: .tag)
+    switch tag {
+    case .animalCare:
+      self = .animalCare
+    case .book:
+      self = .book
+    case .elixir:
+      self = .elixir
+    case .gemOrPreciousStone:
+      self = .gemOrPreciousStone
+    case .newspaper:
+      self = .newspaper
+    case .poison:
+      self = .poison
+    case .workingSupernaturalCreature:
+      self = .workingSupernaturalCreature
+    }
+  }
+}
+
+public struct Jewelry: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
+
+  /// The name of the entity in the database schema.
+  public static let name = "Jewelry"
+
+  /// The plural name of the entity in the database schema.
+  public static let namePlural = "Jewelries"
+
+  public typealias ID = UUID
+
+  public let id: ID
+
+  /// The cost in silverthalers.
+  public let cost: JewelryMaterialDifference<Double>
+
+  /// The weight in kg.
+  public let weight: JewelryMaterialDifference<Weight>
+
+  /// The complexity of crafting the item.
+  public let complexity: Complexity?
+
+  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
+  public let structurePoints: StructurePoints
+
+  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
+  public let prerequisites: EquipmentPrerequisites?
+
+  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
+  public let src: PublicationRefs
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<JewelryTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case cost = "cost"
+    case weight = "weight"
+    case complexity = "complexity"
+    case structurePoints = "structure_points"
+    case prerequisites = "prerequisites"
+    case src = "src"
+    case translations = "translations"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+
+    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
+    let explicitId = if let databaseInstanceIdKey {
+      decoder.userInfo[databaseInstanceIdKey] as? String
+    } else {
+      String?.none
+    }
+    let derivedId = decoder.codingPath.last?.stringValue
+
+    guard let id = explicitId ?? derivedId else {
+      throw DatabaseInstanceIdDecodingError.missingIdentifierString
+    }
+    guard let uuid = UUID(uuidString: id) else {
+      throw DatabaseInstanceIdDecodingError.invalidUUID
+    }
+
+    self.id = uuid
+    self.cost = try container.decode(JewelryMaterialDifference<Double>.self, forKey: .cost)
+    self.weight = try container.decode(JewelryMaterialDifference<Weight>.self, forKey: .weight)
+    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
+    self.structurePoints = try container.decode(StructurePoints.self, forKey: .structurePoints)
+    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
+    self.src = try container.decode(PublicationRefs.self, forKey: .src)
+    self.translations = try container.decode(LocaleMap<JewelryTranslation>.self, forKey: .translations)
+  }
+
+  public init(id: ID, cost: JewelryMaterialDifference<Double>, weight: JewelryMaterialDifference<Weight>, complexity: Complexity? = nil, structurePoints: StructurePoints, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<JewelryTranslation>) {
+      self.id = id
+      self.cost = cost
+      self.weight = weight
+      self.complexity = complexity
+      self.structurePoints = structurePoints
+      self.prerequisites = prerequisites
+      self.src = src
+      self.translations = translations
+  }
+}
+
+public struct JewelryTranslation: Decodable, Equatable, Sendable, NameableTranslation {
+
+  /// The item’s name.
+  public let name: String
+
+  /// An auxiliary name or label of the item, if available.
+  public let secondaryName: String?
+
+  /// Note text.
+  public let note: String?
+
+  /// Special rules text.
+  public let rules: String?
+
+  public let errata: Errata?
+
+  private enum CodingKeys: String, CodingKey {
+    case name = "name"
+    case secondaryName = "secondary_name"
+    case note = "note"
+    case rules = "rules"
+    case errata = "errata"
+  }
+
+  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
+      self.name = name
+      self.secondaryName = secondaryName
+      self.note = note
+      self.rules = rules
+      self.errata = errata
+  }
+}
+
+/// Jewelry can have different values for a property based on the material.
+public struct JewelryMaterialDifference<T: Decodable & Equatable & Sendable>: Decodable, Equatable, Sendable {
+
+  public let bronze: T
+
+  public let silver: T
+
+  public let gold: T
+
+  private enum CodingKeys: String, CodingKey {
+    case bronze = "bronze"
+    case silver = "silver"
+    case gold = "gold"
+  }
+
+  public init(bronze: T, silver: T, gold: T) {
+      self.bronze = bronze
+      self.silver = silver
+      self.gold = gold
+  }
+}
+
+public struct Laboratory: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
+
+  /// The name of the entity in the database schema.
+  public static let name = "Laboratory"
+
+  /// The plural name of the entity in the database schema.
+  public static let namePlural = "Laboratories"
+
+  public typealias ID = UUID
+
+  public let id: ID
+
+  /// The cost in silverthalers.
+  public let cost: Cost
+
+  /// The weight in kg.
+  public let weight: Weight
+
+  /// The complexity of crafting the item.
+  public let complexity: Complexity?
+
+  /// The level of the laboratory.
+  public let level: Int
+
+  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
+  public let prerequisites: EquipmentPrerequisites?
+
+  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
+  public let src: PublicationRefs
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<LaboratoryTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case cost = "cost"
+    case weight = "weight"
+    case complexity = "complexity"
+    case level = "level"
+    case prerequisites = "prerequisites"
+    case src = "src"
+    case translations = "translations"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+
+    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
+    let explicitId = if let databaseInstanceIdKey {
+      decoder.userInfo[databaseInstanceIdKey] as? String
+    } else {
+      String?.none
+    }
+    let derivedId = decoder.codingPath.last?.stringValue
+
+    guard let id = explicitId ?? derivedId else {
+      throw DatabaseInstanceIdDecodingError.missingIdentifierString
+    }
+    guard let uuid = UUID(uuidString: id) else {
+      throw DatabaseInstanceIdDecodingError.invalidUUID
+    }
+
+    self.id = uuid
+    self.cost = try container.decode(Cost.self, forKey: .cost)
+    self.weight = try container.decode(Weight.self, forKey: .weight)
+    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
+    self.level = try container.decode(Int.self, forKey: .level)
+    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
+    self.src = try container.decode(PublicationRefs.self, forKey: .src)
+    self.translations = try container.decode(LocaleMap<LaboratoryTranslation>.self, forKey: .translations)
+  }
+
+  public init(id: ID, cost: Cost, weight: Weight, complexity: Complexity? = nil, level: Int, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<LaboratoryTranslation>) {
+      self.id = id
+      self.cost = cost
+      self.weight = weight
+      self.complexity = complexity
+      self.level = level
+      self.prerequisites = prerequisites
+      self.src = src
+      self.translations = translations
+  }
+}
+
+public struct LaboratoryTranslation: Decodable, Equatable, Sendable, NameableTranslation {
+
+  /// The item’s name.
+  public let name: String
+
+  /// An auxiliary name or label of the item, if available.
+  public let secondaryName: String?
+
+  /// Note text.
+  public let note: String?
+
+  /// Special rules text.
+  public let rules: String?
+
+  public let errata: Errata?
+
+  private enum CodingKeys: String, CodingKey {
+    case name = "name"
+    case secondaryName = "secondary_name"
+    case note = "note"
+    case rules = "rules"
+    case errata = "errata"
+  }
+
+  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
+      self.name = name
+      self.secondaryName = secondaryName
+      self.note = note
+      self.rules = rules
+      self.errata = errata
+  }
+}
+
+public struct Liebesspielzeug: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
+
+  /// The name of the entity in the database schema.
+  public static let name = "Liebesspielzeug"
+
+  /// The plural name of the entity in the database schema.
+  public static let namePlural = "Liebesspielzeug"
+
+  public typealias ID = UUID
+
+  public let id: ID
+
+  /// The cost in silverthalers.
+  public let cost: Cost
+
+  /// The weight in kg.
+  public let weight: Weight?
+
+  /// The complexity of crafting the item.
+  public let complexity: Complexity?
+
+  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
+  public let structurePoints: StructurePoints?
+
+  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
+  public let combatUse: CombatUse?
+
+  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
+  public let prerequisites: EquipmentPrerequisites?
+
+  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
+  public let src: PublicationRefs
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<LiebesspielzeugTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case cost = "cost"
+    case weight = "weight"
+    case complexity = "complexity"
+    case structurePoints = "structure_points"
+    case combatUse = "combat_use"
+    case prerequisites = "prerequisites"
+    case src = "src"
+    case translations = "translations"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+
+    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
+    let explicitId = if let databaseInstanceIdKey {
+      decoder.userInfo[databaseInstanceIdKey] as? String
+    } else {
+      String?.none
+    }
+    let derivedId = decoder.codingPath.last?.stringValue
+
+    guard let id = explicitId ?? derivedId else {
+      throw DatabaseInstanceIdDecodingError.missingIdentifierString
+    }
+    guard let uuid = UUID(uuidString: id) else {
+      throw DatabaseInstanceIdDecodingError.invalidUUID
+    }
+
+    self.id = uuid
+    self.cost = try container.decode(Cost.self, forKey: .cost)
+    self.weight = try container.decodeIfPresent(Weight.self, forKey: .weight)
+    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
+    self.structurePoints = try container.decodeIfPresent(StructurePoints.self, forKey: .structurePoints)
+    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
+    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
+    self.src = try container.decode(PublicationRefs.self, forKey: .src)
+    self.translations = try container.decode(LocaleMap<LiebesspielzeugTranslation>.self, forKey: .translations)
+  }
+
+  public init(id: ID, cost: Cost, weight: Weight? = nil, complexity: Complexity? = nil, structurePoints: StructurePoints? = nil, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<LiebesspielzeugTranslation>) {
+      self.id = id
+      self.cost = cost
+      self.weight = weight
+      self.complexity = complexity
+      self.structurePoints = structurePoints
+      self.combatUse = combatUse
+      self.prerequisites = prerequisites
+      self.src = src
+      self.translations = translations
+  }
+}
+
+public struct LiebesspielzeugTranslation: Decodable, Equatable, Sendable, NameableTranslation {
+
+  /// The item’s name.
+  public let name: String
+
+  /// An auxiliary name or label of the item, if available.
+  public let secondaryName: String?
+
+  /// Note text.
+  public let note: String?
+
+  /// Special rules text.
+  public let rules: String?
+
+  public let errata: Errata?
+
+  private enum CodingKeys: String, CodingKey {
+    case name = "name"
+    case secondaryName = "secondary_name"
+    case note = "note"
+    case rules = "rules"
+    case errata = "errata"
+  }
+
+  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
+      self.name = name
+      self.secondaryName = secondaryName
+      self.note = note
+      self.rules = rules
+      self.errata = errata
+  }
+}
+
+public struct LuxuryGood: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
+
+  /// The name of the entity in the database schema.
+  public static let name = "LuxuryGood"
+
+  /// The plural name of the entity in the database schema.
+  public static let namePlural = "LuxuryGoods"
+
+  public typealias ID = UUID
+
+  public let id: ID
+
+  /// The cost in silverthalers.
+  public let cost: Cost
+
+  /// The weight in kg.
+  public let weight: Weight
+
+  /// The complexity of crafting the item.
+  public let complexity: Complexity?
+
+  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
+  public let structurePoints: StructurePoints?
+
+  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
+  public let combatUse: CombatUse?
+
+  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
+  public let prerequisites: EquipmentPrerequisites?
+
+  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
+  public let src: PublicationRefs
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<LuxuryGoodTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case cost = "cost"
+    case weight = "weight"
+    case complexity = "complexity"
+    case structurePoints = "structure_points"
+    case combatUse = "combat_use"
+    case prerequisites = "prerequisites"
+    case src = "src"
+    case translations = "translations"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+
+    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
+    let explicitId = if let databaseInstanceIdKey {
+      decoder.userInfo[databaseInstanceIdKey] as? String
+    } else {
+      String?.none
+    }
+    let derivedId = decoder.codingPath.last?.stringValue
+
+    guard let id = explicitId ?? derivedId else {
+      throw DatabaseInstanceIdDecodingError.missingIdentifierString
+    }
+    guard let uuid = UUID(uuidString: id) else {
+      throw DatabaseInstanceIdDecodingError.invalidUUID
+    }
+
+    self.id = uuid
+    self.cost = try container.decode(Cost.self, forKey: .cost)
+    self.weight = try container.decode(Weight.self, forKey: .weight)
+    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
+    self.structurePoints = try container.decodeIfPresent(StructurePoints.self, forKey: .structurePoints)
+    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
+    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
+    self.src = try container.decode(PublicationRefs.self, forKey: .src)
+    self.translations = try container.decode(LocaleMap<LuxuryGoodTranslation>.self, forKey: .translations)
+  }
+
+  public init(id: ID, cost: Cost, weight: Weight, complexity: Complexity? = nil, structurePoints: StructurePoints? = nil, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<LuxuryGoodTranslation>) {
+      self.id = id
+      self.cost = cost
+      self.weight = weight
+      self.complexity = complexity
+      self.structurePoints = structurePoints
+      self.combatUse = combatUse
+      self.prerequisites = prerequisites
+      self.src = src
+      self.translations = translations
+  }
+}
+
+public struct LuxuryGoodTranslation: Decodable, Equatable, Sendable, NameableTranslation {
+
+  /// The item’s name.
+  public let name: String
+
+  /// An auxiliary name or label of the item, if available.
+  public let secondaryName: String?
+
+  /// Note text.
+  public let note: String?
+
+  /// Special rules text.
+  public let rules: String?
+
+  public let errata: Errata?
+
+  private enum CodingKeys: String, CodingKey {
+    case name = "name"
+    case secondaryName = "secondary_name"
+    case note = "note"
+    case rules = "rules"
+    case errata = "errata"
+  }
+
+  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
+      self.name = name
+      self.secondaryName = secondaryName
+      self.note = note
+      self.rules = rules
+      self.errata = errata
+  }
+}
+
+public struct MagicalArtifact: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
+
+  /// The name of the entity in the database schema.
+  public static let name = "MagicalArtifact"
+
+  /// The plural name of the entity in the database schema.
+  public static let namePlural = "MagicalArtifacts"
+
+  public typealias ID = UUID
+
+  public let id: ID
+
+  /// The cost in silverthalers.
+  public let cost: Cost
+
+  /// The weight in kg.
+  public let weight: Weight?
+
+  /// The complexity of crafting the item.
+  public let complexity: Complexity?
+
+  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
+  public let structurePoints: StructurePoints?
+
+  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
+  public let combatUse: CombatUse?
+
+  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
+  public let prerequisites: EquipmentPrerequisites?
+
+  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
+  public let src: PublicationRefs
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<MagicalArtifactTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case cost = "cost"
+    case weight = "weight"
+    case complexity = "complexity"
+    case structurePoints = "structure_points"
+    case combatUse = "combat_use"
+    case prerequisites = "prerequisites"
+    case src = "src"
+    case translations = "translations"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+
+    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
+    let explicitId = if let databaseInstanceIdKey {
+      decoder.userInfo[databaseInstanceIdKey] as? String
+    } else {
+      String?.none
+    }
+    let derivedId = decoder.codingPath.last?.stringValue
+
+    guard let id = explicitId ?? derivedId else {
+      throw DatabaseInstanceIdDecodingError.missingIdentifierString
+    }
+    guard let uuid = UUID(uuidString: id) else {
+      throw DatabaseInstanceIdDecodingError.invalidUUID
+    }
+
+    self.id = uuid
+    self.cost = try container.decode(Cost.self, forKey: .cost)
+    self.weight = try container.decodeIfPresent(Weight.self, forKey: .weight)
+    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
+    self.structurePoints = try container.decodeIfPresent(StructurePoints.self, forKey: .structurePoints)
+    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
+    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
+    self.src = try container.decode(PublicationRefs.self, forKey: .src)
+    self.translations = try container.decode(LocaleMap<MagicalArtifactTranslation>.self, forKey: .translations)
+  }
+
+  public init(id: ID, cost: Cost, weight: Weight? = nil, complexity: Complexity? = nil, structurePoints: StructurePoints? = nil, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<MagicalArtifactTranslation>) {
+      self.id = id
+      self.cost = cost
+      self.weight = weight
+      self.complexity = complexity
+      self.structurePoints = structurePoints
+      self.combatUse = combatUse
+      self.prerequisites = prerequisites
+      self.src = src
+      self.translations = translations
+  }
+}
+
+public struct MagicalArtifactTranslation: Decodable, Equatable, Sendable, NameableTranslation {
+
+  /// The item’s name.
+  public let name: String
+
+  /// An auxiliary name or label of the item, if available.
+  public let secondaryName: String?
+
+  /// Description text.
+  public let description: String?
+
+  /// A note.
+  public let note: String?
+
+  /// Rules text.
+  public let rules: String?
+
+  /// Effect text.
+  public let effect: String?
+
+  /// Cost text.
+  public let cost: String?
+
+  /// How to trigger the effect of the artifact.
+  public let trigger: String?
+
+  /// The type of artifact.
+  public let type: String?
+
+  public let errata: Errata?
+
+  private enum CodingKeys: String, CodingKey {
+    case name = "name"
+    case secondaryName = "secondary_name"
+    case description = "description"
+    case note = "note"
+    case rules = "rules"
+    case effect = "effect"
+    case cost = "cost"
+    case trigger = "trigger"
+    case type = "type"
+    case errata = "errata"
+  }
+
+  public init(name: String, secondaryName: String? = nil, description: String? = nil, note: String? = nil, rules: String? = nil, effect: String? = nil, cost: String? = nil, trigger: String? = nil, type: String? = nil, errata: Errata? = nil) {
+      self.name = name
+      self.secondaryName = secondaryName
+      self.description = description
+      self.note = note
+      self.rules = rules
+      self.effect = effect
+      self.cost = cost
+      self.trigger = trigger
+      self.type = type
+      self.errata = errata
+  }
+}
+
+public struct MusicalInstrument: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
+
+  /// The name of the entity in the database schema.
+  public static let name = "MusicalInstrument"
+
+  /// The plural name of the entity in the database schema.
+  public static let namePlural = "MusicalInstruments"
+
+  public typealias ID = UUID
+
+  public let id: ID
+
+  /// The cost in silverthalers.
+  public let cost: Cost
+
+  /// The weight in kg.
+  public let weight: Weight
+
+  /// The complexity of crafting the item.
+  public let complexity: Complexity?
+
+  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
+  public let structurePoints: StructurePoints?
+
+  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
+  public let combatUse: CombatUse?
+
+  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
+  public let prerequisites: EquipmentPrerequisites?
+
+  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
+  public let src: PublicationRefs
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<MusicalInstrumentTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case cost = "cost"
+    case weight = "weight"
+    case complexity = "complexity"
+    case structurePoints = "structure_points"
+    case combatUse = "combat_use"
+    case prerequisites = "prerequisites"
+    case src = "src"
+    case translations = "translations"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+
+    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
+    let explicitId = if let databaseInstanceIdKey {
+      decoder.userInfo[databaseInstanceIdKey] as? String
+    } else {
+      String?.none
+    }
+    let derivedId = decoder.codingPath.last?.stringValue
+
+    guard let id = explicitId ?? derivedId else {
+      throw DatabaseInstanceIdDecodingError.missingIdentifierString
+    }
+    guard let uuid = UUID(uuidString: id) else {
+      throw DatabaseInstanceIdDecodingError.invalidUUID
+    }
+
+    self.id = uuid
+    self.cost = try container.decode(Cost.self, forKey: .cost)
+    self.weight = try container.decode(Weight.self, forKey: .weight)
+    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
+    self.structurePoints = try container.decodeIfPresent(StructurePoints.self, forKey: .structurePoints)
+    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
+    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
+    self.src = try container.decode(PublicationRefs.self, forKey: .src)
+    self.translations = try container.decode(LocaleMap<MusicalInstrumentTranslation>.self, forKey: .translations)
+  }
+
+  public init(id: ID, cost: Cost, weight: Weight, complexity: Complexity? = nil, structurePoints: StructurePoints? = nil, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<MusicalInstrumentTranslation>) {
+      self.id = id
+      self.cost = cost
+      self.weight = weight
+      self.complexity = complexity
+      self.structurePoints = structurePoints
+      self.combatUse = combatUse
+      self.prerequisites = prerequisites
+      self.src = src
+      self.translations = translations
+  }
+}
+
+public struct MusicalInstrumentTranslation: Decodable, Equatable, Sendable, NameableTranslation {
+
+  /// The item’s name.
+  public let name: String
+
+  /// An auxiliary name or label of the item, if available.
+  public let secondaryName: String?
+
+  /// Note text.
+  public let note: String?
+
+  /// Special rules text.
+  public let rules: String?
+
+  public let errata: Errata?
+
+  private enum CodingKeys: String, CodingKey {
+    case name = "name"
+    case secondaryName = "secondary_name"
+    case note = "note"
+    case rules = "rules"
+    case errata = "errata"
+  }
+
+  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
+      self.name = name
+      self.secondaryName = secondaryName
+      self.note = note
+      self.rules = rules
+      self.errata = errata
+  }
+}
+
+public struct OrienteeringAid: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
+
+  /// The name of the entity in the database schema.
+  public static let name = "OrienteeringAid"
+
+  /// The plural name of the entity in the database schema.
+  public static let namePlural = "OrienteeringAids"
+
+  public typealias ID = UUID
+
+  public let id: ID
+
+  /// The cost in silverthalers.
+  public let cost: Cost
+
+  /// The weight in kg.
+  public let weight: Weight
+
+  /// The complexity of crafting the item.
+  public let complexity: Complexity?
+
+  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
+  public let structurePoints: StructurePoints
+
+  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
+  public let combatUse: CombatUse?
+
+  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
+  public let prerequisites: EquipmentPrerequisites?
+
+  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
+  public let src: PublicationRefs
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<OrienteeringAidTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case cost = "cost"
+    case weight = "weight"
+    case complexity = "complexity"
+    case structurePoints = "structure_points"
+    case combatUse = "combat_use"
+    case prerequisites = "prerequisites"
+    case src = "src"
+    case translations = "translations"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+
+    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
+    let explicitId = if let databaseInstanceIdKey {
+      decoder.userInfo[databaseInstanceIdKey] as? String
+    } else {
+      String?.none
+    }
+    let derivedId = decoder.codingPath.last?.stringValue
+
+    guard let id = explicitId ?? derivedId else {
+      throw DatabaseInstanceIdDecodingError.missingIdentifierString
+    }
+    guard let uuid = UUID(uuidString: id) else {
+      throw DatabaseInstanceIdDecodingError.invalidUUID
+    }
+
+    self.id = uuid
+    self.cost = try container.decode(Cost.self, forKey: .cost)
+    self.weight = try container.decode(Weight.self, forKey: .weight)
+    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
+    self.structurePoints = try container.decode(StructurePoints.self, forKey: .structurePoints)
+    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
+    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
+    self.src = try container.decode(PublicationRefs.self, forKey: .src)
+    self.translations = try container.decode(LocaleMap<OrienteeringAidTranslation>.self, forKey: .translations)
+  }
+
+  public init(id: ID, cost: Cost, weight: Weight, complexity: Complexity? = nil, structurePoints: StructurePoints, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<OrienteeringAidTranslation>) {
+      self.id = id
+      self.cost = cost
+      self.weight = weight
+      self.complexity = complexity
+      self.structurePoints = structurePoints
+      self.combatUse = combatUse
+      self.prerequisites = prerequisites
+      self.src = src
+      self.translations = translations
+  }
+}
+
+public struct OrienteeringAidTranslation: Decodable, Equatable, Sendable, NameableTranslation {
+
+  /// The item’s name.
+  public let name: String
+
+  /// An auxiliary name or label of the item, if available.
+  public let secondaryName: String?
+
+  /// Note text.
+  public let note: String?
+
+  /// Special rules text.
+  public let rules: String?
+
+  public let errata: Errata?
+
+  private enum CodingKeys: String, CodingKey {
+    case name = "name"
+    case secondaryName = "secondary_name"
+    case note = "note"
+    case rules = "rules"
+    case errata = "errata"
+  }
+
+  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
+      self.name = name
+      self.secondaryName = secondaryName
+      self.note = note
+      self.rules = rules
+      self.errata = errata
+  }
+}
+
+public struct RopeOrChain: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
+
+  /// The name of the entity in the database schema.
+  public static let name = "RopeOrChain"
+
+  /// The plural name of the entity in the database schema.
+  public static let namePlural = "RopesAndChains"
+
+  public typealias ID = UUID
+
+  public let id: ID
+
+  /// The cost in silverthalers.
+  public let cost: Cost
+
+  /// The weight in kg.
+  public let weight: Weight
+
+  /// The complexity of crafting the item.
+  public let complexity: Complexity?
+
+  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
+  public let structurePoints: StructurePoints
+
+  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
+  public let combatUse: CombatUse?
+
+  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
+  public let prerequisites: EquipmentPrerequisites?
+
+  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
+  public let src: PublicationRefs
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<RopeOrChainTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case cost = "cost"
+    case weight = "weight"
+    case complexity = "complexity"
+    case structurePoints = "structure_points"
+    case combatUse = "combat_use"
+    case prerequisites = "prerequisites"
+    case src = "src"
+    case translations = "translations"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+
+    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
+    let explicitId = if let databaseInstanceIdKey {
+      decoder.userInfo[databaseInstanceIdKey] as? String
+    } else {
+      String?.none
+    }
+    let derivedId = decoder.codingPath.last?.stringValue
+
+    guard let id = explicitId ?? derivedId else {
+      throw DatabaseInstanceIdDecodingError.missingIdentifierString
+    }
+    guard let uuid = UUID(uuidString: id) else {
+      throw DatabaseInstanceIdDecodingError.invalidUUID
+    }
+
+    self.id = uuid
+    self.cost = try container.decode(Cost.self, forKey: .cost)
+    self.weight = try container.decode(Weight.self, forKey: .weight)
+    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
+    self.structurePoints = try container.decode(StructurePoints.self, forKey: .structurePoints)
+    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
+    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
+    self.src = try container.decode(PublicationRefs.self, forKey: .src)
+    self.translations = try container.decode(LocaleMap<RopeOrChainTranslation>.self, forKey: .translations)
+  }
+
+  public init(id: ID, cost: Cost, weight: Weight, complexity: Complexity? = nil, structurePoints: StructurePoints, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<RopeOrChainTranslation>) {
+      self.id = id
+      self.cost = cost
+      self.weight = weight
+      self.complexity = complexity
+      self.structurePoints = structurePoints
+      self.combatUse = combatUse
+      self.prerequisites = prerequisites
+      self.src = src
+      self.translations = translations
+  }
+}
+
+public struct RopeOrChainTranslation: Decodable, Equatable, Sendable, NameableTranslation {
+
+  /// The item’s name.
+  public let name: String
+
+  /// An auxiliary name or label of the item, if available.
+  public let secondaryName: String?
+
+  /// Note text.
+  public let note: String?
+
+  /// Special rules text.
+  public let rules: String?
+
+  public let errata: Errata?
+
+  private enum CodingKeys: String, CodingKey {
+    case name = "name"
+    case secondaryName = "secondary_name"
+    case note = "note"
+    case rules = "rules"
+    case errata = "errata"
+  }
+
+  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
+      self.name = name
+      self.secondaryName = secondaryName
+      self.note = note
+      self.rules = rules
+      self.errata = errata
+  }
+}
+
+public struct SpecialAmmunition: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, NameableTranslatable {
+
+  /// The name of the entity in the database schema.
+  public static let name = "SpecialAmmunition"
+
+  /// The plural name of the entity in the database schema.
+  public static let namePlural = "SpecialAmmunition"
+
+  public typealias ID = UUID
+
+  public let id: ID
+
+  /// The base ammunition type that is affected by this specialization.
+  public let applicableTo: [Ammunition.ID]
+
+  /// The cost modifier for the base price of affected ammunition.
+  public let costModifier: Int
+
+  /// The complexity of crafting the item.
+  public let complexity: Complexity?
+
+  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
+  public let prerequisites: EquipmentPrerequisites?
+
+  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
+  public let src: PublicationRefs
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<SpecialAmmunitionTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case applicableTo = "applicableTo"
+    case costModifier = "costModifier"
+    case complexity = "complexity"
+    case prerequisites = "prerequisites"
+    case src = "src"
+    case translations = "translations"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+
+    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
+    let explicitId = if let databaseInstanceIdKey {
+      decoder.userInfo[databaseInstanceIdKey] as? String
+    } else {
+      String?.none
+    }
+    let derivedId = decoder.codingPath.last?.stringValue
+
+    guard let id = explicitId ?? derivedId else {
+      throw DatabaseInstanceIdDecodingError.missingIdentifierString
+    }
+    guard let uuid = UUID(uuidString: id) else {
+      throw DatabaseInstanceIdDecodingError.invalidUUID
+    }
+
+    self.id = uuid
+    self.applicableTo = try container.decode([Ammunition.ID].self, forKey: .applicableTo)
+    self.costModifier = try container.decode(Int.self, forKey: .costModifier)
+    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
+    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
+    self.src = try container.decode(PublicationRefs.self, forKey: .src)
+    self.translations = try container.decode(LocaleMap<SpecialAmmunitionTranslation>.self, forKey: .translations)
+  }
+
+  public init(id: ID, applicableTo: [Ammunition.ID], costModifier: Int, complexity: Complexity? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<SpecialAmmunitionTranslation>) {
+      self.id = id
+      self.applicableTo = applicableTo
+      self.costModifier = costModifier
+      self.complexity = complexity
+      self.prerequisites = prerequisites
+      self.src = src
+      self.translations = translations
+  }
+}
+
+public struct SpecialAmmunitionTranslation: Decodable, Equatable, Sendable, NameableTranslation {
+
+  /// The item’s name.
+  public let name: String
+
+  /// An auxiliary name or label of the item, if available.
+  public let secondaryName: String?
+
+  /// Note text.
+  public let note: String?
+
+  /// Special rules text.
+  public let rules: String?
+
+  public let errata: Errata?
+
+  private enum CodingKeys: String, CodingKey {
+    case name = "name"
+    case secondaryName = "secondary_name"
+    case note = "note"
+    case rules = "rules"
+    case errata = "errata"
+  }
+
+  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
+      self.name = name
+      self.secondaryName = secondaryName
+      self.note = note
+      self.rules = rules
+      self.errata = errata
+  }
+}
+
+public struct Stationery: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
+
+  /// The name of the entity in the database schema.
+  public static let name = "Stationery"
+
+  /// The plural name of the entity in the database schema.
+  public static let namePlural = "Stationery"
+
+  public typealias ID = UUID
+
+  public let id: ID
+
+  /// The cost in silverthalers.
+  public let cost: Cost
+
+  /// The weight in kg.
+  public let weight: Weight
+
+  /// The complexity of crafting the item.
+  public let complexity: Complexity?
+
+  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
+  public let structurePoints: StructurePoints
+
+  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
+  public let combatUse: CombatUse?
+
+  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
+  public let prerequisites: EquipmentPrerequisites?
+
+  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
+  public let src: PublicationRefs
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<StationeryTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case cost = "cost"
+    case weight = "weight"
+    case complexity = "complexity"
+    case structurePoints = "structure_points"
+    case combatUse = "combat_use"
+    case prerequisites = "prerequisites"
+    case src = "src"
+    case translations = "translations"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+
+    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
+    let explicitId = if let databaseInstanceIdKey {
+      decoder.userInfo[databaseInstanceIdKey] as? String
+    } else {
+      String?.none
+    }
+    let derivedId = decoder.codingPath.last?.stringValue
+
+    guard let id = explicitId ?? derivedId else {
+      throw DatabaseInstanceIdDecodingError.missingIdentifierString
+    }
+    guard let uuid = UUID(uuidString: id) else {
+      throw DatabaseInstanceIdDecodingError.invalidUUID
+    }
+
+    self.id = uuid
+    self.cost = try container.decode(Cost.self, forKey: .cost)
+    self.weight = try container.decode(Weight.self, forKey: .weight)
+    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
+    self.structurePoints = try container.decode(StructurePoints.self, forKey: .structurePoints)
+    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
+    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
+    self.src = try container.decode(PublicationRefs.self, forKey: .src)
+    self.translations = try container.decode(LocaleMap<StationeryTranslation>.self, forKey: .translations)
+  }
+
+  public init(id: ID, cost: Cost, weight: Weight, complexity: Complexity? = nil, structurePoints: StructurePoints, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<StationeryTranslation>) {
+      self.id = id
+      self.cost = cost
+      self.weight = weight
+      self.complexity = complexity
+      self.structurePoints = structurePoints
+      self.combatUse = combatUse
+      self.prerequisites = prerequisites
+      self.src = src
+      self.translations = translations
+  }
+}
+
+public struct StationeryTranslation: Decodable, Equatable, Sendable, NameableTranslation {
+
+  /// The item’s name.
+  public let name: String
+
+  /// An auxiliary name or label of the item, if available.
+  public let secondaryName: String?
+
+  /// Note text.
+  public let note: String?
+
+  /// Special rules text.
+  public let rules: String?
+
+  public let errata: Errata?
+
+  private enum CodingKeys: String, CodingKey {
+    case name = "name"
+    case secondaryName = "secondary_name"
+    case note = "note"
+    case rules = "rules"
+    case errata = "errata"
+  }
+
+  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
+      self.name = name
+      self.secondaryName = secondaryName
+      self.note = note
+      self.rules = rules
+      self.errata = errata
+  }
+}
+
+public struct Talisman: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, NameableTranslatable {
+
+  /// The name of the entity in the database schema.
+  public static let name = "Talisman"
+
+  /// The plural name of the entity in the database schema.
+  public static let namePlural = "Talismans"
+
+  public typealias ID = UUID
+
+  public let id: ID
+
+  /// The tradition(s) the talisman belongs to.
+  public let tradition: [BlessedTradition.ID]?
+
+  /// The talisman type, if any.
+  public let type: TalismanType?
+
+  /// The activation parameters.
+  public let activation: [TalismanActivation]?
+
+  /// The AP value for the required trade secret, if possible.
+  public let apValue: Int?
+
+  public let combatUse: TalismanCombatUse?
+
+  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
+  public let src: PublicationRefs
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<TalismanTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case tradition = "tradition"
+    case type = "type"
+    case activation = "activation"
+    case apValue = "ap_value"
+    case combatUse = "combatUse"
+    case src = "src"
+    case translations = "translations"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+
+    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
+    let explicitId = if let databaseInstanceIdKey {
+      decoder.userInfo[databaseInstanceIdKey] as? String
+    } else {
+      String?.none
+    }
+    let derivedId = decoder.codingPath.last?.stringValue
+
+    guard let id = explicitId ?? derivedId else {
+      throw DatabaseInstanceIdDecodingError.missingIdentifierString
+    }
+    guard let uuid = UUID(uuidString: id) else {
+      throw DatabaseInstanceIdDecodingError.invalidUUID
+    }
+
+    self.id = uuid
+    self.tradition = try container.decodeIfPresent([BlessedTradition.ID].self, forKey: .tradition)
+    self.type = try container.decodeIfPresent(TalismanType.self, forKey: .type)
+    self.activation = try container.decodeIfPresent([TalismanActivation].self, forKey: .activation)
+    self.apValue = try container.decodeIfPresent(Int.self, forKey: .apValue)
+    self.combatUse = try container.decodeIfPresent(TalismanCombatUse.self, forKey: .combatUse)
+    self.src = try container.decode(PublicationRefs.self, forKey: .src)
+    self.translations = try container.decode(LocaleMap<TalismanTranslation>.self, forKey: .translations)
+  }
+
+  public init(id: ID, tradition: [BlessedTradition.ID]? = nil, type: TalismanType? = nil, activation: [TalismanActivation]? = nil, apValue: Int? = nil, combatUse: TalismanCombatUse? = nil, src: PublicationRefs, translations: LocaleMap<TalismanTranslation>) {
+      self.id = id
+      self.tradition = tradition
+      self.type = type
+      self.activation = activation
+      self.apValue = apValue
+      self.combatUse = combatUse
+      self.src = src
+      self.translations = translations
+  }
+}
+
+public struct TalismanTranslation: Decodable, Equatable, Sendable, NameableTranslation {
+
+  /// The talisman’s name.
+  public let name: String
+
+  /// The effect description.
+  public let effect: String
+
+  public let errata: Errata?
+
+  private enum CodingKeys: String, CodingKey {
+    case name = "name"
+    case effect = "effect"
+    case errata = "errata"
+  }
+
+  public init(name: String, effect: String, errata: Errata? = nil) {
+      self.name = name
+      self.effect = effect
+      self.errata = errata
+  }
+}
+
+public enum TalismanType: Decodable, Equatable, Sendable {
+
+  case mainTalisman
+
+  case talisman
+
+  case minorTalisman
+
+  case regalia
+
+  case powerfulTalisman
+
+  private enum CodingKeys: String, CodingKey {
+    case tag = "kind"
+    case mainTalisman = "MainTalisman"
+    case talisman = "Talisman"
+    case minorTalisman = "MinorTalisman"
+    case regalia = "Regalia"
+    case powerfulTalisman = "PowerfulTalisman"
+  }
+
+  private enum Discriminator: String, Decodable {
+    case mainTalisman = "MainTalisman"
+    case talisman = "Talisman"
+    case minorTalisman = "MinorTalisman"
+    case regalia = "Regalia"
+    case powerfulTalisman = "PowerfulTalisman"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+    let tag = try container.decode(Discriminator.self, forKey: .tag)
+    switch tag {
+    case .mainTalisman:
+      self = .mainTalisman
+    case .talisman:
+      self = .talisman
+    case .minorTalisman:
+      self = .minorTalisman
+    case .regalia:
+      self = .regalia
+    case .powerfulTalisman:
+      self = .powerfulTalisman
+    }
+  }
+}
+
+public struct TalismanActivation: Decodable, Equatable, Sendable {
+
+  /// The cost to activate the talisman.
+  public let cost: TalismanActivationCost
+
+  /// The duration of how long the talisman will be active.
+  public let duration: TalismanActivationDuration
+
+  private enum CodingKeys: String, CodingKey {
+    case cost = "cost"
+    case duration = "duration"
+  }
+
+  public init(cost: TalismanActivationCost, duration: TalismanActivationDuration) {
+      self.cost = cost
+      self.duration = duration
+  }
+}
+
+public struct TalismanActivationCost: Decodable, Equatable, Sendable {
+
+  /// The (numeric) cost value.
+  public let value: Int
+
+  /// The unit in which to pay the cost.
+  public let unit: DerivedCharacteristic.ID
+
+  private enum CodingKeys: String, CodingKey {
+    case value = "value"
+    case unit = "unit"
+  }
+
+  public init(value: Int, unit: DerivedCharacteristic.ID) {
+      self.value = value
+      self.unit = unit
+  }
+}
+
+public struct TalismanActivationDuration: Decodable, Equatable, Sendable {
+
+  /// The (numeric) duration value.
+  public let value: TalismanActivationDurationExpression
+
+  /// The unit of the duration.
+  public let unit: DurationUnit
+
+  private enum CodingKeys: String, CodingKey {
+    case value = "value"
+    case unit = "unit"
+  }
+
+  public init(value: TalismanActivationDurationExpression, unit: DurationUnit) {
+      self.value = value
+      self.unit = unit
+  }
+}
+
+public typealias TalismanActivationDurationExpression = MathOperation<TalismanActivationDurationExpressionValue>
+
+public enum TalismanActivationDurationExpressionValue: Decodable, Equatable, Sendable {
+
+  case constant(Int)
+
+  case qualityLevels
+
+  private enum CodingKeys: String, CodingKey {
+    case tag = "kind"
+    case constant = "Constant"
+    case qualityLevels = "QualityLevels"
+  }
+
+  private enum Discriminator: String, Decodable {
+    case constant = "Constant"
+    case qualityLevels = "QualityLevels"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+    let tag = try container.decode(Discriminator.self, forKey: .tag)
+    switch tag {
+    case .constant:
+      self = .constant(try container.decode(Int.self, forKey: .constant))
+    case .qualityLevels:
+      self = .qualityLevels
+    }
+  }
+}
+
+public struct TalismanCombatUse: Decodable, Equatable, Sendable {
+
+  /// The weight in kg.
+  public let weight: Weight
+
+  /// A list of stat blocks for each close combat technique this talisman can be used with.
+  public let meleeUses: [CloseCombatTechnique.ID: MeleeTalismanUse]?
+
+  /// A list of stat blocks for each ranged combat technique this talisman can be used with.
+  public let rangedUses: [RangedCombatTechnique.ID: RangedTalismanUse]?
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<TalismanCombatUseTranslation>?
+
+  private enum CodingKeys: String, CodingKey {
+    case weight = "weight"
+    case meleeUses = "meleeUses"
+    case rangedUses = "rangedUses"
+    case translations = "translations"
+  }
+
+  public init(weight: Weight, meleeUses: [CloseCombatTechnique.ID: MeleeTalismanUse]? = nil, rangedUses: [RangedCombatTechnique.ID: RangedTalismanUse]? = nil, translations: LocaleMap<TalismanCombatUseTranslation>? = nil) {
+      self.weight = weight
+      self.meleeUses = meleeUses
+      self.rangedUses = rangedUses
+      self.translations = translations
+  }
+}
+
+public typealias MeleeTalismanUse = TalismanMeleeWeapon
+
+public typealias RangedTalismanUse = TalismanRangedWeapon
+
+public struct TalismanCombatUseTranslation: Decodable, Equatable, Sendable {
+
+  /// Note text.
+  public let note: String?
+
+  /// Special rules text.
+  public let rules: String?
+
+  /// The weapon advantage text.
+  public let advantage: String?
+
+  /// The weapon disadvantage text.
+  public let disadvantage: String?
+
+  private enum CodingKeys: String, CodingKey {
+    case note = "note"
+    case rules = "rules"
+    case advantage = "advantage"
+    case disadvantage = "disadvantage"
+  }
+
+  public init(note: String? = nil, rules: String? = nil, advantage: String? = nil, disadvantage: String? = nil) {
+      self.note = note
+      self.rules = rules
+      self.advantage = advantage
+      self.disadvantage = disadvantage
+  }
+}
+
+public typealias TalismanMeleeWeapon = GenMeleeWeapon<TalismanDamage>
+
+public typealias TalismanDamage = MathOperation<TalismanDamageOption>
+
+public enum TalismanDamageOption: Decodable, Equatable, Sendable {
+
+  case random(Dice)
+
+  case constant(Int)
+
+  case qualityLevels
+
+  private enum CodingKeys: String, CodingKey {
+    case tag = "kind"
+    case random = "Random"
+    case constant = "Constant"
+    case qualityLevels = "QualityLevels"
+  }
+
+  private enum Discriminator: String, Decodable {
+    case random = "Random"
+    case constant = "Constant"
+    case qualityLevels = "QualityLevels"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+    let tag = try container.decode(Discriminator.self, forKey: .tag)
+    switch tag {
+    case .random:
+      self = .random(try container.decode(Dice.self, forKey: .random))
+    case .constant:
+      self = .constant(try container.decode(Int.self, forKey: .constant))
+    case .qualityLevels:
+      self = .qualityLevels
+    }
+  }
+}
+
+public typealias TalismanRangedWeapon = GenRangedWeapon<TalismanDamage>
+
+public struct ThievesTool: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
+
+  /// The name of the entity in the database schema.
+  public static let name = "ThievesTool"
+
+  /// The plural name of the entity in the database schema.
+  public static let namePlural = "ThievesTools"
+
+  public typealias ID = UUID
+
+  public let id: ID
+
+  /// The cost in silverthalers.
+  public let cost: Cost
+
+  /// The weight in kg.
+  public let weight: Weight
+
+  /// The complexity of crafting the item.
+  public let complexity: Complexity?
+
+  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
+  public let structurePoints: StructurePoints
+
+  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
+  public let combatUse: CombatUse?
+
+  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
+  public let prerequisites: EquipmentPrerequisites?
+
+  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
+  public let src: PublicationRefs
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<ThievesToolTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case cost = "cost"
+    case weight = "weight"
+    case complexity = "complexity"
+    case structurePoints = "structure_points"
+    case combatUse = "combat_use"
+    case prerequisites = "prerequisites"
+    case src = "src"
+    case translations = "translations"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+
+    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
+    let explicitId = if let databaseInstanceIdKey {
+      decoder.userInfo[databaseInstanceIdKey] as? String
+    } else {
+      String?.none
+    }
+    let derivedId = decoder.codingPath.last?.stringValue
+
+    guard let id = explicitId ?? derivedId else {
+      throw DatabaseInstanceIdDecodingError.missingIdentifierString
+    }
+    guard let uuid = UUID(uuidString: id) else {
+      throw DatabaseInstanceIdDecodingError.invalidUUID
+    }
+
+    self.id = uuid
+    self.cost = try container.decode(Cost.self, forKey: .cost)
+    self.weight = try container.decode(Weight.self, forKey: .weight)
+    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
+    self.structurePoints = try container.decode(StructurePoints.self, forKey: .structurePoints)
+    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
+    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
+    self.src = try container.decode(PublicationRefs.self, forKey: .src)
+    self.translations = try container.decode(LocaleMap<ThievesToolTranslation>.self, forKey: .translations)
+  }
+
+  public init(id: ID, cost: Cost, weight: Weight, complexity: Complexity? = nil, structurePoints: StructurePoints, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<ThievesToolTranslation>) {
+      self.id = id
+      self.cost = cost
+      self.weight = weight
+      self.complexity = complexity
+      self.structurePoints = structurePoints
+      self.combatUse = combatUse
+      self.prerequisites = prerequisites
+      self.src = src
+      self.translations = translations
+  }
+}
+
+public struct ThievesToolTranslation: Decodable, Equatable, Sendable, NameableTranslation {
+
+  /// The item’s name.
+  public let name: String
+
+  /// An auxiliary name or label of the item, if available.
+  public let secondaryName: String?
+
+  /// Note text.
+  public let note: String?
+
+  /// Special rules text.
+  public let rules: String?
+
+  public let errata: Errata?
+
+  private enum CodingKeys: String, CodingKey {
+    case name = "name"
+    case secondaryName = "secondary_name"
+    case note = "note"
+    case rules = "rules"
+    case errata = "errata"
+  }
+
+  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
+      self.name = name
+      self.secondaryName = secondaryName
+      self.note = note
+      self.rules = rules
+      self.errata = errata
+  }
+}
+
+public struct ToolOfTheTrade: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
+
+  /// The name of the entity in the database schema.
+  public static let name = "ToolOfTheTrade"
+
+  /// The plural name of the entity in the database schema.
+  public static let namePlural = "ToolsOfTheTrade"
+
+  public typealias ID = UUID
+
+  public let id: ID
+
+  /// The cost in silverthalers.
+  public let cost: Cost
+
+  /// The weight in kg.
+  public let weight: Weight
+
+  /// The complexity of crafting the item.
+  public let complexity: Complexity?
+
+  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
+  public let structurePoints: StructurePoints
+
+  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
+  public let prerequisites: EquipmentPrerequisites?
+
+  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
+  public let src: PublicationRefs
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<ToolOfTheTradeTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case cost = "cost"
+    case weight = "weight"
+    case complexity = "complexity"
+    case structurePoints = "structure_points"
+    case prerequisites = "prerequisites"
+    case src = "src"
+    case translations = "translations"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+
+    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
+    let explicitId = if let databaseInstanceIdKey {
+      decoder.userInfo[databaseInstanceIdKey] as? String
+    } else {
+      String?.none
+    }
+    let derivedId = decoder.codingPath.last?.stringValue
+
+    guard let id = explicitId ?? derivedId else {
+      throw DatabaseInstanceIdDecodingError.missingIdentifierString
+    }
+    guard let uuid = UUID(uuidString: id) else {
+      throw DatabaseInstanceIdDecodingError.invalidUUID
+    }
+
+    self.id = uuid
+    self.cost = try container.decode(Cost.self, forKey: .cost)
+    self.weight = try container.decode(Weight.self, forKey: .weight)
+    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
+    self.structurePoints = try container.decode(StructurePoints.self, forKey: .structurePoints)
+    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
+    self.src = try container.decode(PublicationRefs.self, forKey: .src)
+    self.translations = try container.decode(LocaleMap<ToolOfTheTradeTranslation>.self, forKey: .translations)
+  }
+
+  public init(id: ID, cost: Cost, weight: Weight, complexity: Complexity? = nil, structurePoints: StructurePoints, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<ToolOfTheTradeTranslation>) {
+      self.id = id
+      self.cost = cost
+      self.weight = weight
+      self.complexity = complexity
+      self.structurePoints = structurePoints
+      self.prerequisites = prerequisites
+      self.src = src
+      self.translations = translations
+  }
+}
+
+public struct ToolOfTheTradeTranslation: Decodable, Equatable, Sendable, NameableTranslation {
+
+  /// The item’s name.
+  public let name: String
+
+  /// An auxiliary name or label of the item, if available.
+  public let secondaryName: String?
+
+  /// Note text.
+  public let note: String?
+
+  /// Special rules text.
+  public let rules: String?
+
+  public let errata: Errata?
+
+  private enum CodingKeys: String, CodingKey {
+    case name = "name"
+    case secondaryName = "secondary_name"
+    case note = "note"
+    case rules = "rules"
+    case errata = "errata"
+  }
+
+  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
+      self.name = name
+      self.secondaryName = secondaryName
+      self.note = note
+      self.rules = rules
+      self.errata = errata
+  }
+}
+
+public struct TravelGearOrTool: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
+
+  /// The name of the entity in the database schema.
+  public static let name = "TravelGearOrTool"
+
+  /// The plural name of the entity in the database schema.
+  public static let namePlural = "TravelGearAndTools"
+
+  public typealias ID = UUID
+
+  public let id: ID
+
+  /// The cost in silverthalers.
+  public let cost: Cost
+
+  /// The weight in kg.
+  public let weight: Weight
+
+  /// The complexity of crafting the item.
+  public let complexity: Complexity?
+
+  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
+  public let structurePoints: StructurePoints?
+
+  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
+  public let combatUse: CombatUse?
+
+  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
+  public let prerequisites: EquipmentPrerequisites?
+
+  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
+  public let src: PublicationRefs
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<TravelGearOrToolTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case cost = "cost"
+    case weight = "weight"
+    case complexity = "complexity"
+    case structurePoints = "structure_points"
+    case combatUse = "combat_use"
+    case prerequisites = "prerequisites"
+    case src = "src"
+    case translations = "translations"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+
+    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
+    let explicitId = if let databaseInstanceIdKey {
+      decoder.userInfo[databaseInstanceIdKey] as? String
+    } else {
+      String?.none
+    }
+    let derivedId = decoder.codingPath.last?.stringValue
+
+    guard let id = explicitId ?? derivedId else {
+      throw DatabaseInstanceIdDecodingError.missingIdentifierString
+    }
+    guard let uuid = UUID(uuidString: id) else {
+      throw DatabaseInstanceIdDecodingError.invalidUUID
+    }
+
+    self.id = uuid
+    self.cost = try container.decode(Cost.self, forKey: .cost)
+    self.weight = try container.decode(Weight.self, forKey: .weight)
+    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
+    self.structurePoints = try container.decodeIfPresent(StructurePoints.self, forKey: .structurePoints)
+    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
+    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
+    self.src = try container.decode(PublicationRefs.self, forKey: .src)
+    self.translations = try container.decode(LocaleMap<TravelGearOrToolTranslation>.self, forKey: .translations)
+  }
+
+  public init(id: ID, cost: Cost, weight: Weight, complexity: Complexity? = nil, structurePoints: StructurePoints? = nil, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<TravelGearOrToolTranslation>) {
+      self.id = id
+      self.cost = cost
+      self.weight = weight
+      self.complexity = complexity
+      self.structurePoints = structurePoints
+      self.combatUse = combatUse
+      self.prerequisites = prerequisites
+      self.src = src
+      self.translations = translations
+  }
+}
+
+public struct TravelGearOrToolTranslation: Decodable, Equatable, Sendable, NameableTranslation {
+
+  /// The item’s name.
+  public let name: String
+
+  /// An auxiliary name or label of the item, if available.
+  public let secondaryName: String?
+
+  /// Note text.
+  public let note: String?
+
+  /// Special rules text.
+  public let rules: String?
+
+  public let errata: Errata?
+
+  private enum CodingKeys: String, CodingKey {
+    case name = "name"
+    case secondaryName = "secondary_name"
+    case note = "note"
+    case rules = "rules"
+    case errata = "errata"
+  }
+
+  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
+      self.name = name
+      self.secondaryName = secondaryName
+      self.note = note
+      self.rules = rules
+      self.errata = errata
+  }
+}
+
+public struct Vehicle: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
+
+  /// The name of the entity in the database schema.
+  public static let name = "Vehicle"
+
+  /// The plural name of the entity in the database schema.
+  public static let namePlural = "Vehicles"
+
+  public typealias ID = UUID
+
+  public let id: ID
+
+  /// The cost in silverthalers.
+  public let cost: Cost
+
+  /// The weight in kg.
+  public let weight: Weight?
+
+  /// The complexity of crafting the item.
+  public let complexity: Complexity?
+
+  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
+  public let prerequisites: EquipmentPrerequisites?
+
+  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
+  public let src: PublicationRefs
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<VehicleTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case cost = "cost"
+    case weight = "weight"
+    case complexity = "complexity"
+    case prerequisites = "prerequisites"
+    case src = "src"
+    case translations = "translations"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+
+    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
+    let explicitId = if let databaseInstanceIdKey {
+      decoder.userInfo[databaseInstanceIdKey] as? String
+    } else {
+      String?.none
+    }
+    let derivedId = decoder.codingPath.last?.stringValue
+
+    guard let id = explicitId ?? derivedId else {
+      throw DatabaseInstanceIdDecodingError.missingIdentifierString
+    }
+    guard let uuid = UUID(uuidString: id) else {
+      throw DatabaseInstanceIdDecodingError.invalidUUID
+    }
+
+    self.id = uuid
+    self.cost = try container.decode(Cost.self, forKey: .cost)
+    self.weight = try container.decodeIfPresent(Weight.self, forKey: .weight)
+    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
+    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
+    self.src = try container.decode(PublicationRefs.self, forKey: .src)
+    self.translations = try container.decode(LocaleMap<VehicleTranslation>.self, forKey: .translations)
+  }
+
+  public init(id: ID, cost: Cost, weight: Weight? = nil, complexity: Complexity? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<VehicleTranslation>) {
+      self.id = id
+      self.cost = cost
+      self.weight = weight
+      self.complexity = complexity
+      self.prerequisites = prerequisites
+      self.src = src
+      self.translations = translations
+  }
+}
+
+public struct VehicleTranslation: Decodable, Equatable, Sendable, NameableTranslation {
+
+  /// The item’s name.
+  public let name: String
+
+  /// An auxiliary name or label of the item, if available.
+  public let secondaryName: String?
+
+  /// Note text.
+  public let note: String?
+
+  /// Special rules text.
+  public let rules: String?
+
+  public let errata: Errata?
+
+  private enum CodingKeys: String, CodingKey {
+    case name = "name"
+    case secondaryName = "secondary_name"
+    case note = "note"
+    case rules = "rules"
+    case errata = "errata"
+  }
+
+  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
+      self.name = name
+      self.secondaryName = secondaryName
+      self.note = note
+      self.rules = rules
+      self.errata = errata
+  }
+}
+
+public struct WeaponAccessory: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
+
+  /// The name of the entity in the database schema.
+  public static let name = "WeaponAccessory"
+
+  /// The plural name of the entity in the database schema.
+  public static let namePlural = "WeaponAccessories"
+
+  public typealias ID = UUID
+
+  public let id: ID
+
+  /// The cost in silverthalers.
+  public let cost: Cost
+
+  /// The weight in kg.
+  public let weight: Weight?
+
+  /// The complexity of crafting the item.
+  public let complexity: Complexity?
+
+  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
+  public let structurePoints: StructurePoints?
+
+  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
+  public let combatUse: CombatUse?
+
+  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
+  public let prerequisites: EquipmentPrerequisites?
+
+  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
+  public let src: PublicationRefs
+
+  /// All translations for the entry, identified by IETF language tag (BCP47).
+  public let translations: LocaleMap<WeaponAccessoryTranslation>
+
+  private enum CodingKeys: String, CodingKey {
+    case cost = "cost"
+    case weight = "weight"
+    case complexity = "complexity"
+    case structurePoints = "structure_points"
+    case combatUse = "combat_use"
+    case prerequisites = "prerequisites"
+    case src = "src"
+    case translations = "translations"
+  }
+
+  public init(from decoder: Decoder) throws {
+    let container = try decoder.container(keyedBy: CodingKeys.self)
+
+    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
+    let explicitId = if let databaseInstanceIdKey {
+      decoder.userInfo[databaseInstanceIdKey] as? String
+    } else {
+      String?.none
+    }
+    let derivedId = decoder.codingPath.last?.stringValue
+
+    guard let id = explicitId ?? derivedId else {
+      throw DatabaseInstanceIdDecodingError.missingIdentifierString
+    }
+    guard let uuid = UUID(uuidString: id) else {
+      throw DatabaseInstanceIdDecodingError.invalidUUID
+    }
+
+    self.id = uuid
+    self.cost = try container.decode(Cost.self, forKey: .cost)
+    self.weight = try container.decodeIfPresent(Weight.self, forKey: .weight)
+    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
+    self.structurePoints = try container.decodeIfPresent(StructurePoints.self, forKey: .structurePoints)
+    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
+    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
+    self.src = try container.decode(PublicationRefs.self, forKey: .src)
+    self.translations = try container.decode(LocaleMap<WeaponAccessoryTranslation>.self, forKey: .translations)
+  }
+
+  public init(id: ID, cost: Cost, weight: Weight? = nil, complexity: Complexity? = nil, structurePoints: StructurePoints? = nil, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<WeaponAccessoryTranslation>) {
+      self.id = id
+      self.cost = cost
+      self.weight = weight
+      self.complexity = complexity
+      self.structurePoints = structurePoints
+      self.combatUse = combatUse
+      self.prerequisites = prerequisites
+      self.src = src
+      self.translations = translations
+  }
+}
+
+public struct WeaponAccessoryTranslation: Decodable, Equatable, Sendable, NameableTranslation {
+
+  /// The item’s name.
+  public let name: String
+
+  /// An auxiliary name or label of the item, if available.
+  public let secondaryName: String?
+
+  /// Note text.
+  public let note: String?
+
+  /// Special rules text.
+  public let rules: String?
+
+  public let errata: Errata?
+
+  private enum CodingKeys: String, CodingKey {
+    case name = "name"
+    case secondaryName = "secondary_name"
+    case note = "note"
+    case rules = "rules"
+    case errata = "errata"
+  }
+
+  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
+      self.name = name
+      self.secondaryName = secondaryName
+      self.note = note
+      self.rules = rules
+      self.errata = errata
   }
 }
 
@@ -44627,196 +50499,6 @@ public struct AnimalTranslation: Decodable, Equatable, Sendable, NameableTransla
   }
 }
 
-public struct AnimalCare: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
-
-  /// The name of the entity in the database schema.
-  public static let name = "AnimalCare"
-
-  /// The plural name of the entity in the database schema.
-  public static let namePlural = "AnimalCare"
-
-  public typealias ID = UUID
-
-  public let id: ID
-
-  /// Values depending on whether the animal care is feed.
-  public let type: AnimalCareType
-
-  /// The complexity of crafting the item.
-  public let complexity: Complexity?
-
-  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
-  public let prerequisites: EquipmentPrerequisites?
-
-  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
-  public let src: PublicationRefs
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<AnimalCareTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case type = "type"
-    case complexity = "complexity"
-    case prerequisites = "prerequisites"
-    case src = "src"
-    case translations = "translations"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-
-    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
-    let explicitId = if let databaseInstanceIdKey {
-      decoder.userInfo[databaseInstanceIdKey] as? String
-    } else {
-      String?.none
-    }
-    let derivedId = decoder.codingPath.last?.stringValue
-
-    guard let id = explicitId ?? derivedId else {
-      throw DatabaseInstanceIdDecodingError.missingIdentifierString
-    }
-    guard let uuid = UUID(uuidString: id) else {
-      throw DatabaseInstanceIdDecodingError.invalidUUID
-    }
-
-    self.id = uuid
-    self.type = try container.decode(AnimalCareType.self, forKey: .type)
-    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
-    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
-    self.src = try container.decode(PublicationRefs.self, forKey: .src)
-    self.translations = try container.decode(LocaleMap<AnimalCareTranslation>.self, forKey: .translations)
-  }
-
-  public init(id: ID, type: AnimalCareType, complexity: Complexity? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<AnimalCareTranslation>) {
-      self.id = id
-      self.type = type
-      self.complexity = complexity
-      self.prerequisites = prerequisites
-      self.src = src
-      self.translations = translations
-  }
-}
-
-public struct AnimalCareTranslation: Decodable, Equatable, Sendable, NameableTranslation {
-
-  /// The item’s name.
-  public let name: String
-
-  /// An auxiliary name or label of the item, if available.
-  public let secondaryName: String?
-
-  /// Note text.
-  public let note: String?
-
-  /// Special rules text.
-  public let rules: String?
-
-  public let errata: Errata?
-
-  private enum CodingKeys: String, CodingKey {
-    case name = "name"
-    case secondaryName = "secondary_name"
-    case note = "note"
-    case rules = "rules"
-    case errata = "errata"
-  }
-
-  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
-      self.name = name
-      self.secondaryName = secondaryName
-      self.note = note
-      self.rules = rules
-      self.errata = errata
-  }
-}
-
-/// Values depending on whether the animal care is feed.
-public enum AnimalCareType: Decodable, Equatable, Sendable {
-
-  case general(GeneralAnimalCare)
-
-  case feed(AnimalFeed)
-
-  private enum CodingKeys: String, CodingKey {
-    case tag = "kind"
-    case general = "General"
-    case feed = "Feed"
-  }
-
-  private enum Discriminator: String, Decodable {
-    case general = "General"
-    case feed = "Feed"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-    let tag = try container.decode(Discriminator.self, forKey: .tag)
-    switch tag {
-    case .general:
-      self = .general(try container.decode(GeneralAnimalCare.self, forKey: .general))
-    case .feed:
-      self = .feed(try container.decode(AnimalFeed.self, forKey: .feed))
-    }
-  }
-}
-
-public struct GeneralAnimalCare: Decodable, Equatable, Sendable {
-
-  /// The cost in silverthalers.
-  public let cost: Cost
-
-  /// The weight in kg.
-  public let weight: Weight?
-
-  private enum CodingKeys: String, CodingKey {
-    case cost = "cost"
-    case weight = "weight"
-  }
-
-  public init(cost: Cost, weight: Weight? = nil) {
-      self.cost = cost
-      self.weight = weight
-  }
-}
-
-public struct AnimalFeed: Decodable, Equatable, Sendable {
-
-  /// The cost in silverthalers.
-  public let cost: AnimalFeedCost
-
-  private enum CodingKeys: String, CodingKey {
-    case cost = "cost"
-  }
-
-  public init(cost: AnimalFeedCost) {
-      self.cost = cost
-  }
-}
-
-public enum AnimalFeedCost: Decodable, Equatable, Sendable {
-
-  case perWeek(FixedCost)
-
-  private enum CodingKeys: String, CodingKey {
-    case tag = "kind"
-    case perWeek = "PerWeek"
-  }
-
-  private enum Discriminator: String, Decodable {
-    case perWeek = "PerWeek"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-    let tag = try container.decode(Discriminator.self, forKey: .tag)
-    switch tag {
-    case .perWeek:
-      self = .perWeek(try container.decode(FixedCost.self, forKey: .perWeek))
-    }
-  }
-}
-
 public struct AnimalDisease: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, NameableTranslatable {
 
   /// The name of the entity in the database schema.
@@ -45023,874 +50705,6 @@ public struct AnimalTypeTranslation: Decodable, Equatable, Sendable, NameableTra
   }
 }
 
-public struct Armor: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithArmorComplexity, NameableTranslatable {
-
-  /// The name of the entity in the database schema.
-  public static let name = "Armor"
-
-  /// The plural name of the entity in the database schema.
-  public static let namePlural = "Armor"
-
-  public typealias ID = UUID
-
-  public let id: ID
-
-  /// The cost in silverthalers.
-  public let cost: Cost
-
-  /// The weight in kg.
-  public let weight: Weight?
-
-  /// The complexity of crafting the item.
-  public let complexity: ArmorComplexity?
-
-  /// The PRO value.
-  public let protection: Protection
-
-  /// The ENC value.
-  public let encumbrance: Encumbrance
-
-  /// Does the armor have additional penalties (MOV -1, INI -1)?
-  public let hasAdditionalPenalties: HasAdditionalPenalties
-
-  /// The armor type.
-  public let armorType: ArmorType
-
-  /// Specify if armor is only available for a specific hit zone.
-  public let hitZone: HitZone?
-
-  /// Define if during character creation this weapon can only be bought by a specific subset of characters.
-  public let restrictedTo: RestrictedTo?
-
-  /// The armor is a known item, which implies some additional values.
-  public let knownItemSpecifics: KnownItemSpecifics?
-
-  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
-  public let prerequisites: EquipmentPrerequisites?
-
-  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
-  public let src: PublicationRefs
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<ArmorTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case cost = "cost"
-    case weight = "weight"
-    case complexity = "complexity"
-    case protection = "protection"
-    case encumbrance = "encumbrance"
-    case hasAdditionalPenalties = "has_additional_penalties"
-    case armorType = "armorType"
-    case hitZone = "hit_zone"
-    case restrictedTo = "restrictedTo"
-    case knownItemSpecifics = "knownItemSpecifics"
-    case prerequisites = "prerequisites"
-    case src = "src"
-    case translations = "translations"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-
-    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
-    let explicitId = if let databaseInstanceIdKey {
-      decoder.userInfo[databaseInstanceIdKey] as? String
-    } else {
-      String?.none
-    }
-    let derivedId = decoder.codingPath.last?.stringValue
-
-    guard let id = explicitId ?? derivedId else {
-      throw DatabaseInstanceIdDecodingError.missingIdentifierString
-    }
-    guard let uuid = UUID(uuidString: id) else {
-      throw DatabaseInstanceIdDecodingError.invalidUUID
-    }
-
-    self.id = uuid
-    self.cost = try container.decode(Cost.self, forKey: .cost)
-    self.weight = try container.decodeIfPresent(Weight.self, forKey: .weight)
-    self.complexity = try container.decodeIfPresent(ArmorComplexity.self, forKey: .complexity)
-    self.protection = try container.decode(Protection.self, forKey: .protection)
-    self.encumbrance = try container.decode(Encumbrance.self, forKey: .encumbrance)
-    self.hasAdditionalPenalties = try container.decode(HasAdditionalPenalties.self, forKey: .hasAdditionalPenalties)
-    self.armorType = try container.decode(ArmorType.self, forKey: .armorType)
-    self.hitZone = try container.decodeIfPresent(HitZone.self, forKey: .hitZone)
-    self.restrictedTo = try container.decodeIfPresent(RestrictedTo.self, forKey: .restrictedTo)
-    self.knownItemSpecifics = try container.decodeIfPresent(KnownItemSpecifics.self, forKey: .knownItemSpecifics)
-    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
-    self.src = try container.decode(PublicationRefs.self, forKey: .src)
-    self.translations = try container.decode(LocaleMap<ArmorTranslation>.self, forKey: .translations)
-  }
-
-  public init(id: ID, cost: Cost, weight: Weight? = nil, complexity: ArmorComplexity? = nil, protection: Protection, encumbrance: Encumbrance, hasAdditionalPenalties: HasAdditionalPenalties, armorType: ArmorType, hitZone: HitZone? = nil, restrictedTo: RestrictedTo? = nil, knownItemSpecifics: KnownItemSpecifics? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<ArmorTranslation>) {
-      self.id = id
-      self.cost = cost
-      self.weight = weight
-      self.complexity = complexity
-      self.protection = protection
-      self.encumbrance = encumbrance
-      self.hasAdditionalPenalties = hasAdditionalPenalties
-      self.armorType = armorType
-      self.hitZone = hitZone
-      self.restrictedTo = restrictedTo
-      self.knownItemSpecifics = knownItemSpecifics
-      self.prerequisites = prerequisites
-      self.src = src
-      self.translations = translations
-  }
-}
-
-public struct ArmorTranslation: Decodable, Equatable, Sendable, NameableTranslation {
-
-  /// The item’s name.
-  public let name: String
-
-  /// An auxiliary name or label of the item, if available.
-  public let secondaryName: String?
-
-  /// Note text.
-  public let note: String?
-
-  /// Special rules text.
-  public let rules: String?
-
-  /// The armor advantage text.
-  public let advantage: String?
-
-  /// The armor disadvantage text.
-  public let disadvantage: String?
-
-  /// The weapon is a known item, which implies some additional values.
-  public let knownItemSpecifics: KnownItemSpecificsTranslation?
-
-  public let errata: Errata?
-
-  private enum CodingKeys: String, CodingKey {
-    case name = "name"
-    case secondaryName = "secondary_name"
-    case note = "note"
-    case rules = "rules"
-    case advantage = "advantage"
-    case disadvantage = "disadvantage"
-    case knownItemSpecifics = "knownItemSpecifics"
-    case errata = "errata"
-  }
-
-  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, advantage: String? = nil, disadvantage: String? = nil, knownItemSpecifics: KnownItemSpecificsTranslation? = nil, errata: Errata? = nil) {
-      self.name = name
-      self.secondaryName = secondaryName
-      self.note = note
-      self.rules = rules
-      self.advantage = advantage
-      self.disadvantage = disadvantage
-      self.knownItemSpecifics = knownItemSpecifics
-      self.errata = errata
-  }
-}
-
-/// The complexity of crafting the armor.
-public enum ArmorComplexity: Decodable, Equatable, Sendable {
-
-  case primitive
-
-  case simple
-
-  case complex(ComplexComplexity)
-
-  case various
-
-  private enum CodingKeys: String, CodingKey {
-    case tag = "kind"
-    case primitive = "Primitive"
-    case simple = "Simple"
-    case complex = "Complex"
-    case various = "Various"
-  }
-
-  private enum Discriminator: String, Decodable {
-    case primitive = "Primitive"
-    case simple = "Simple"
-    case complex = "Complex"
-    case various = "Various"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-    let tag = try container.decode(Discriminator.self, forKey: .tag)
-    switch tag {
-    case .primitive:
-      self = .primitive
-    case .simple:
-      self = .simple
-    case .complex:
-      self = .complex(try container.decode(ComplexComplexity.self, forKey: .complex))
-    case .various:
-      self = .various
-    }
-  }
-}
-
-/// The PRO value.
-public typealias Protection = Int
-
-/// The ENC value.
-public typealias Encumbrance = Int
-
-/// Does the armor have additional penalties (MOV -1, INI -1)?
-public enum HasAdditionalPenalties: Decodable, Equatable, Sendable {
-
-  case standard(Bool)
-
-  case custom(CustomHasAdditionalPenalties)
-
-  private enum CodingKeys: String, CodingKey {
-    case tag = "kind"
-    case standard = "Standard"
-    case custom = "Custom"
-  }
-
-  private enum Discriminator: String, Decodable {
-    case standard = "Standard"
-    case custom = "Custom"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-    let tag = try container.decode(Discriminator.self, forKey: .tag)
-    switch tag {
-    case .standard:
-      self = .standard(try container.decode(Bool.self, forKey: .standard))
-    case .custom:
-      self = .custom(try container.decode(CustomHasAdditionalPenalties.self, forKey: .custom))
-    }
-  }
-}
-
-public typealias CustomHasAdditionalPenalties = [DerivedCharacteristic.ID: CustomAdditionalPenalty]
-
-public struct CustomAdditionalPenalty: Decodable, Equatable, Sendable {
-
-  /// The value of the additional penalty.
-  public let value: Int
-
-  private enum CodingKeys: String, CodingKey {
-    case value = "value"
-  }
-
-  public init(value: Int) {
-      self.value = value
-  }
-}
-
-/// The armor type.
-public enum ArmorType: Decodable, Equatable, Sendable {
-
-  case standard(StandardArmorType)
-
-  case standardVariant(StandardVariantArmorType)
-
-  case variant(VariantArmorType)
-
-  private enum CodingKeys: String, CodingKey {
-    case tag = "kind"
-    case standard = "Standard"
-    case standardVariant = "StandardVariant"
-    case variant = "Variant"
-  }
-
-  private enum Discriminator: String, Decodable {
-    case standard = "Standard"
-    case standardVariant = "StandardVariant"
-    case variant = "Variant"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-    let tag = try container.decode(Discriminator.self, forKey: .tag)
-    switch tag {
-    case .standard:
-      self = .standard(try container.decode(StandardArmorType.self, forKey: .standard))
-    case .standardVariant:
-      self = .standardVariant(try container.decode(StandardVariantArmorType.self, forKey: .standardVariant))
-    case .variant:
-      self = .variant(try container.decode(VariantArmorType.self, forKey: .variant))
-    }
-  }
-}
-
-/// A standard armor.
-public struct StandardArmorType: Decodable, Equatable, Sendable, Translatable {
-
-  /// An armor type can have a *sturdiness rating*. The higher the rating, the more durable the armor. Rolling higher than this rating during a sturdiness check means the armor receives one level of the new condition *Wear*.
-  public let sturdinessRating: Int
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<StandardArmorTypeTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case sturdinessRating = "sturdinessRating"
-    case translations = "translations"
-  }
-
-  public init(sturdinessRating: Int, translations: LocaleMap<StandardArmorTypeTranslation>) {
-      self.sturdinessRating = sturdinessRating
-      self.translations = translations
-  }
-}
-
-public struct StandardArmorTypeTranslation: Decodable, Equatable, Sendable {
-
-  /// The name of this armor when referenced as the base of a variant in a note.
-  public let nameInNote: String
-
-  private enum CodingKeys: String, CodingKey {
-    case nameInNote = "nameInNote"
-  }
-
-  public init(nameInNote: String) {
-      self.nameInNote = nameInNote
-  }
-}
-
-/// The armor is a variant of a standard armor but still defines its own sturdiness rating and thus its own armor type.
-public struct StandardVariantArmorType: Decodable, Equatable, Sendable, Translatable {
-
-  /// The standard armor this armor is a variant of.
-  public let variantOf: Armor.ID
-
-  /// An armor type can have a *sturdiness rating*. The higher the rating, the more durable the armor. Rolling higher than this rating during a sturdiness check means the armor receives one level of the new condition *Wear*.
-  public let sturdinessRating: Int
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<StandardVariantArmorTypeTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case variantOf = "variantOf"
-    case sturdinessRating = "sturdinessRating"
-    case translations = "translations"
-  }
-
-  public init(variantOf: Armor.ID, sturdinessRating: Int, translations: LocaleMap<StandardVariantArmorTypeTranslation>) {
-      self.variantOf = variantOf
-      self.sturdinessRating = sturdinessRating
-      self.translations = translations
-  }
-}
-
-public struct StandardVariantArmorTypeTranslation: Decodable, Equatable, Sendable {
-
-  /// The name of this armor when referenced as being a variant of another armor in a note.
-  public let nameInNote: String
-
-  private enum CodingKeys: String, CodingKey {
-    case nameInNote = "nameInNote"
-  }
-
-  public init(nameInNote: String) {
-      self.nameInNote = nameInNote
-  }
-}
-
-/// The armor is a variant of a standard armor but also defines its own .
-public struct VariantArmorType: Decodable, Equatable, Sendable, Translatable {
-
-  /// The standard armor this armor is a variant of.
-  public let variantOf: Armor.ID
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<VariantArmorTypeTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case variantOf = "variantOf"
-    case translations = "translations"
-  }
-
-  public init(variantOf: Armor.ID, translations: LocaleMap<VariantArmorTypeTranslation>) {
-      self.variantOf = variantOf
-      self.translations = translations
-  }
-}
-
-public struct VariantArmorTypeTranslation: Decodable, Equatable, Sendable {
-
-  /// The name of this armor when referenced as being a variant of another armor in a note.
-  public let nameInNote: String
-
-  private enum CodingKeys: String, CodingKey {
-    case nameInNote = "nameInNote"
-  }
-
-  public init(nameInNote: String) {
-      self.nameInNote = nameInNote
-  }
-}
-
-/// Specify if armor is only available for a specific hit zone.
-public enum HitZone: Decodable, Equatable, Sendable {
-
-  case head(HeadHitZone)
-
-  case torso
-
-  case arms
-
-  case legs
-
-  private enum CodingKeys: String, CodingKey {
-    case tag = "kind"
-    case head = "Head"
-    case torso = "Torso"
-    case arms = "Arms"
-    case legs = "Legs"
-  }
-
-  private enum Discriminator: String, Decodable {
-    case head = "Head"
-    case torso = "Torso"
-    case arms = "Arms"
-    case legs = "Legs"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-    let tag = try container.decode(Discriminator.self, forKey: .tag)
-    switch tag {
-    case .head:
-      self = .head(try container.decode(HeadHitZone.self, forKey: .head))
-    case .torso:
-      self = .torso
-    case .arms:
-      self = .arms
-    case .legs:
-      self = .legs
-    }
-  }
-}
-
-public struct HeadHitZone: Decodable, Equatable, Sendable {
-
-  /// In some cases, multiple armors for the same hit zone can be combined. They're listed at the item that can be combined with others.
-  public let combinationPossibilities: HeadHitZoneCombinationPossibilities?
-
-  private enum CodingKeys: String, CodingKey {
-    case combinationPossibilities = "combination_possibilities"
-  }
-
-  public init(combinationPossibilities: HeadHitZoneCombinationPossibilities? = nil) {
-      self.combinationPossibilities = combinationPossibilities
-  }
-}
-
-public struct HeadHitZoneCombinationPossibilities: Decodable, Equatable, Sendable {
-
-  /// A list of armors that can be combined with this armor.
-  public let armors: [Armor.ID]
-
-  /// The PRO value that is added to the PRO value of the other armor instead of adding the normale PRO value.
-  public let protection: Int?
-
-  private enum CodingKeys: String, CodingKey {
-    case armors = "armors"
-    case protection = "protection"
-  }
-
-  public init(armors: [Armor.ID], protection: Int? = nil) {
-      self.armors = armors
-      self.protection = protection
-  }
-}
-
-public struct ArmorAccessory: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
-
-  /// The name of the entity in the database schema.
-  public static let name = "ArmorAccessory"
-
-  /// The plural name of the entity in the database schema.
-  public static let namePlural = "ArmorAccessories"
-
-  public typealias ID = UUID
-
-  public let id: ID
-
-  /// The cost in silverthalers.
-  public let cost: Cost
-
-  /// The weight in kg.
-  public let weight: Weight?
-
-  /// The complexity of crafting the item.
-  public let complexity: Complexity?
-
-  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
-  public let structurePoints: StructurePoints?
-
-  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
-  public let combatUse: CombatUse?
-
-  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
-  public let prerequisites: EquipmentPrerequisites?
-
-  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
-  public let src: PublicationRefs
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<ArmorAccessoryTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case cost = "cost"
-    case weight = "weight"
-    case complexity = "complexity"
-    case structurePoints = "structure_points"
-    case combatUse = "combat_use"
-    case prerequisites = "prerequisites"
-    case src = "src"
-    case translations = "translations"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-
-    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
-    let explicitId = if let databaseInstanceIdKey {
-      decoder.userInfo[databaseInstanceIdKey] as? String
-    } else {
-      String?.none
-    }
-    let derivedId = decoder.codingPath.last?.stringValue
-
-    guard let id = explicitId ?? derivedId else {
-      throw DatabaseInstanceIdDecodingError.missingIdentifierString
-    }
-    guard let uuid = UUID(uuidString: id) else {
-      throw DatabaseInstanceIdDecodingError.invalidUUID
-    }
-
-    self.id = uuid
-    self.cost = try container.decode(Cost.self, forKey: .cost)
-    self.weight = try container.decodeIfPresent(Weight.self, forKey: .weight)
-    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
-    self.structurePoints = try container.decodeIfPresent(StructurePoints.self, forKey: .structurePoints)
-    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
-    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
-    self.src = try container.decode(PublicationRefs.self, forKey: .src)
-    self.translations = try container.decode(LocaleMap<ArmorAccessoryTranslation>.self, forKey: .translations)
-  }
-
-  public init(id: ID, cost: Cost, weight: Weight? = nil, complexity: Complexity? = nil, structurePoints: StructurePoints? = nil, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<ArmorAccessoryTranslation>) {
-      self.id = id
-      self.cost = cost
-      self.weight = weight
-      self.complexity = complexity
-      self.structurePoints = structurePoints
-      self.combatUse = combatUse
-      self.prerequisites = prerequisites
-      self.src = src
-      self.translations = translations
-  }
-}
-
-public struct ArmorAccessoryTranslation: Decodable, Equatable, Sendable, NameableTranslation {
-
-  /// The item’s name.
-  public let name: String
-
-  /// An auxiliary name or label of the item, if available.
-  public let secondaryName: String?
-
-  /// Note text.
-  public let note: String?
-
-  /// Special rules text.
-  public let rules: String?
-
-  public let errata: Errata?
-
-  private enum CodingKeys: String, CodingKey {
-    case name = "name"
-    case secondaryName = "secondary_name"
-    case note = "note"
-    case rules = "rules"
-    case errata = "errata"
-  }
-
-  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
-      self.name = name
-      self.secondaryName = secondaryName
-      self.note = note
-      self.rules = rules
-      self.errata = errata
-  }
-}
-
-/// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
-public enum CombatUse: Decodable, Equatable, Sendable {
-
-  case weapon(ImprovisedWeapon)
-
-  case armor(SecondaryArmor)
-
-  private enum CodingKeys: String, CodingKey {
-    case tag = "kind"
-    case weapon = "Weapon"
-    case armor = "Armor"
-  }
-
-  private enum Discriminator: String, Decodable {
-    case weapon = "Weapon"
-    case armor = "Armor"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-    let tag = try container.decode(Discriminator.self, forKey: .tag)
-    switch tag {
-    case .weapon:
-      self = .weapon(try container.decode(ImprovisedWeapon.self, forKey: .weapon))
-    case .armor:
-      self = .armor(try container.decode(SecondaryArmor.self, forKey: .armor))
-    }
-  }
-}
-
-public struct ImprovisedWeapon: Decodable, Equatable, Sendable {
-
-  /// A list of stat blocks for each close combat technique this weapon can be used with.
-  public let meleeUses: [CloseCombatTechnique.ID: ImprovisedMeleeWeaponUse]?
-
-  /// A list of stat blocks for each ranged combat technique this weapon can be used with.
-  public let rangedUses: [RangedCombatTechnique.ID: ImprovisedRangedWeaponUse]?
-
-  /// Define if during character creation this weapon can only be bought by a specific subset of characters.
-  public let restrictedTo: RestrictedTo?
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<ImprovisedWeaponTranslation>?
-
-  private enum CodingKeys: String, CodingKey {
-    case meleeUses = "melee_uses"
-    case rangedUses = "ranged_uses"
-    case restrictedTo = "restrictedTo"
-    case translations = "translations"
-  }
-
-  public init(meleeUses: [CloseCombatTechnique.ID: ImprovisedMeleeWeaponUse]? = nil, rangedUses: [RangedCombatTechnique.ID: ImprovisedRangedWeaponUse]? = nil, restrictedTo: RestrictedTo? = nil, translations: LocaleMap<ImprovisedWeaponTranslation>? = nil) {
-      self.meleeUses = meleeUses
-      self.rangedUses = rangedUses
-      self.restrictedTo = restrictedTo
-      self.translations = translations
-  }
-}
-
-public typealias ImprovisedMeleeWeaponUse = MeleeWeapon
-
-public typealias ImprovisedRangedWeaponUse = RangedWeapon
-
-public struct ImprovisedWeaponTranslation: Decodable, Equatable, Sendable {
-
-  /// The weapon advantage text.
-  public let advantage: String?
-
-  /// The weapon disadvantage text.
-  public let disadvantage: String?
-
-  private enum CodingKeys: String, CodingKey {
-    case advantage = "advantage"
-    case disadvantage = "disadvantage"
-  }
-
-  public init(advantage: String? = nil, disadvantage: String? = nil) {
-      self.advantage = advantage
-      self.disadvantage = disadvantage
-  }
-}
-
-public struct SecondaryArmor: Decodable, Equatable, Sendable {
-
-  /// The PRO value.
-  public let protection: Protection
-
-  /// The ENC value.
-  public let encumbrance: Encumbrance
-
-  /// Does the armor have additional penalties (MOV -1, INI -1)?
-  public let hasAdditionalPenalties: HasAdditionalPenalties
-
-  /// The armor type.
-  public let armorType: ArmorType
-
-  /// Specify if armor is only available for a specific hit zone.
-  public let hitZone: HitZone?
-
-  /// Define if during character creation this armor can only be bought by a specific subset of characters.
-  public let restrictedTo: RestrictedTo?
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<SecondaryArmorTranslation>?
-
-  private enum CodingKeys: String, CodingKey {
-    case protection = "protection"
-    case encumbrance = "encumbrance"
-    case hasAdditionalPenalties = "has_additional_penalties"
-    case armorType = "armorType"
-    case hitZone = "hit_zone"
-    case restrictedTo = "restrictedTo"
-    case translations = "translations"
-  }
-
-  public init(protection: Protection, encumbrance: Encumbrance, hasAdditionalPenalties: HasAdditionalPenalties, armorType: ArmorType, hitZone: HitZone? = nil, restrictedTo: RestrictedTo? = nil, translations: LocaleMap<SecondaryArmorTranslation>? = nil) {
-      self.protection = protection
-      self.encumbrance = encumbrance
-      self.hasAdditionalPenalties = hasAdditionalPenalties
-      self.armorType = armorType
-      self.hitZone = hitZone
-      self.restrictedTo = restrictedTo
-      self.translations = translations
-  }
-}
-
-public struct SecondaryArmorTranslation: Decodable, Equatable, Sendable {
-
-  /// The armor advantage text.
-  public let advantage: String?
-
-  /// The armor disadvantage text.
-  public let disadvantage: String?
-
-  private enum CodingKeys: String, CodingKey {
-    case advantage = "advantage"
-    case disadvantage = "disadvantage"
-  }
-
-  public init(advantage: String? = nil, disadvantage: String? = nil) {
-      self.advantage = advantage
-      self.disadvantage = disadvantage
-  }
-}
-
-public struct BandageOrRemedy: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
-
-  /// The name of the entity in the database schema.
-  public static let name = "BandageOrRemedy"
-
-  /// The plural name of the entity in the database schema.
-  public static let namePlural = "BandagesAndRemedies"
-
-  public typealias ID = UUID
-
-  public let id: ID
-
-  /// The cost in silverthalers.
-  public let cost: Cost
-
-  /// The weight in kg.
-  public let weight: Weight
-
-  /// The complexity of crafting the item.
-  public let complexity: Complexity?
-
-  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
-  public let structurePoints: StructurePoints?
-
-  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
-  public let combatUse: CombatUse?
-
-  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
-  public let prerequisites: EquipmentPrerequisites?
-
-  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
-  public let src: PublicationRefs
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<BandageOrRemedyTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case cost = "cost"
-    case weight = "weight"
-    case complexity = "complexity"
-    case structurePoints = "structure_points"
-    case combatUse = "combat_use"
-    case prerequisites = "prerequisites"
-    case src = "src"
-    case translations = "translations"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-
-    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
-    let explicitId = if let databaseInstanceIdKey {
-      decoder.userInfo[databaseInstanceIdKey] as? String
-    } else {
-      String?.none
-    }
-    let derivedId = decoder.codingPath.last?.stringValue
-
-    guard let id = explicitId ?? derivedId else {
-      throw DatabaseInstanceIdDecodingError.missingIdentifierString
-    }
-    guard let uuid = UUID(uuidString: id) else {
-      throw DatabaseInstanceIdDecodingError.invalidUUID
-    }
-
-    self.id = uuid
-    self.cost = try container.decode(Cost.self, forKey: .cost)
-    self.weight = try container.decode(Weight.self, forKey: .weight)
-    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
-    self.structurePoints = try container.decodeIfPresent(StructurePoints.self, forKey: .structurePoints)
-    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
-    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
-    self.src = try container.decode(PublicationRefs.self, forKey: .src)
-    self.translations = try container.decode(LocaleMap<BandageOrRemedyTranslation>.self, forKey: .translations)
-  }
-
-  public init(id: ID, cost: Cost, weight: Weight, complexity: Complexity? = nil, structurePoints: StructurePoints? = nil, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<BandageOrRemedyTranslation>) {
-      self.id = id
-      self.cost = cost
-      self.weight = weight
-      self.complexity = complexity
-      self.structurePoints = structurePoints
-      self.combatUse = combatUse
-      self.prerequisites = prerequisites
-      self.src = src
-      self.translations = translations
-  }
-}
-
-public struct BandageOrRemedyTranslation: Decodable, Equatable, Sendable, NameableTranslation {
-
-  /// The item’s name.
-  public let name: String
-
-  /// An auxiliary name or label of the item, if available.
-  public let secondaryName: String?
-
-  /// Note text.
-  public let note: String?
-
-  /// Special rules text.
-  public let rules: String?
-
-  public let errata: Errata?
-
-  private enum CodingKeys: String, CodingKey {
-    case name = "name"
-    case secondaryName = "secondary_name"
-    case note = "note"
-    case rules = "rules"
-    case errata = "errata"
-  }
-
-  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
-      self.name = name
-      self.secondaryName = secondaryName
-      self.note = note
-      self.rules = rules
-      self.errata = errata
-  }
-}
-
 public struct Biome: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, NameableTranslatable {
 
   /// The name of the entity in the database schema.
@@ -46094,915 +50908,6 @@ public struct BotanicRegionTranslation: Decodable, Equatable, Sendable, Nameable
   }
 }
 
-public struct Book: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
-
-  /// The name of the entity in the database schema.
-  public static let name = "Book"
-
-  /// The plural name of the entity in the database schema.
-  public static let namePlural = "Books"
-
-  public typealias ID = UUID
-
-  public let id: ID
-
-  /// The type of book.
-  public let types: [BookType]
-
-  /// The language(s) and script(s) the book is written in.
-  public let languageAndScript: BookPrerequisites?
-
-  /// The cost in silverthalers.
-  public let cost: BookCost
-
-  /// The weight in kg.
-  public let weight: Weight?
-
-  /// The complexity of crafting the item.
-  public let complexity: Complexity?
-
-  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
-  public let structurePoints: StructurePoints?
-
-  /// The quality of the book’s content.
-  public let contentQuality: BookContentQuality?
-
-  /// Skills and abilities you can learn by reading the book, as well as any other rules and effects concerning the book.
-  public let rules: BookRules?
-
-  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
-  public let prerequisites: EquipmentPrerequisites?
-
-  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
-  public let src: PublicationRefs
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<BookTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case types = "types"
-    case languageAndScript = "languageAndScript"
-    case cost = "cost"
-    case weight = "weight"
-    case complexity = "complexity"
-    case structurePoints = "structure_points"
-    case contentQuality = "contentQuality"
-    case rules = "rules"
-    case prerequisites = "prerequisites"
-    case src = "src"
-    case translations = "translations"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-
-    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
-    let explicitId = if let databaseInstanceIdKey {
-      decoder.userInfo[databaseInstanceIdKey] as? String
-    } else {
-      String?.none
-    }
-    let derivedId = decoder.codingPath.last?.stringValue
-
-    guard let id = explicitId ?? derivedId else {
-      throw DatabaseInstanceIdDecodingError.missingIdentifierString
-    }
-    guard let uuid = UUID(uuidString: id) else {
-      throw DatabaseInstanceIdDecodingError.invalidUUID
-    }
-
-    self.id = uuid
-    self.types = try container.decode([BookType].self, forKey: .types)
-    self.languageAndScript = try container.decodeIfPresent(BookPrerequisites.self, forKey: .languageAndScript)
-    self.cost = try container.decode(BookCost.self, forKey: .cost)
-    self.weight = try container.decodeIfPresent(Weight.self, forKey: .weight)
-    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
-    self.structurePoints = try container.decodeIfPresent(StructurePoints.self, forKey: .structurePoints)
-    self.contentQuality = try container.decodeIfPresent(BookContentQuality.self, forKey: .contentQuality)
-    self.rules = try container.decodeIfPresent(BookRules.self, forKey: .rules)
-    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
-    self.src = try container.decode(PublicationRefs.self, forKey: .src)
-    self.translations = try container.decode(LocaleMap<BookTranslation>.self, forKey: .translations)
-  }
-
-  public init(id: ID, types: [BookType], languageAndScript: BookPrerequisites? = nil, cost: BookCost, weight: Weight? = nil, complexity: Complexity? = nil, structurePoints: StructurePoints? = nil, contentQuality: BookContentQuality? = nil, rules: BookRules? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<BookTranslation>) {
-      self.id = id
-      self.types = types
-      self.languageAndScript = languageAndScript
-      self.cost = cost
-      self.weight = weight
-      self.complexity = complexity
-      self.structurePoints = structurePoints
-      self.contentQuality = contentQuality
-      self.rules = rules
-      self.prerequisites = prerequisites
-      self.src = src
-      self.translations = translations
-  }
-}
-
-public struct BookTranslation: Decodable, Equatable, Sendable, NameableTranslation {
-
-  /// The item’s name.
-  public let name: String
-
-  /// An auxiliary name or label of the item, if available.
-  public let secondaryName: String?
-
-  /// The language(s) and script(s) the book is written in.
-  public let languageAndScript: String?
-
-  /// Note text.
-  public let note: String?
-
-  /// The legality of the item, if specified.
-  public let legality: String?
-
-  /// The availability of the item, if specified.
-  public let availability: String?
-
-  /// Special properties or features of the item.
-  public let special: String?
-
-  public let errata: Errata?
-
-  private enum CodingKeys: String, CodingKey {
-    case name = "name"
-    case secondaryName = "secondary_name"
-    case languageAndScript = "languageAndScript"
-    case note = "note"
-    case legality = "legality"
-    case availability = "availability"
-    case special = "special"
-    case errata = "errata"
-  }
-
-  public init(name: String, secondaryName: String? = nil, languageAndScript: String? = nil, note: String? = nil, legality: String? = nil, availability: String? = nil, special: String? = nil, errata: Errata? = nil) {
-      self.name = name
-      self.secondaryName = secondaryName
-      self.languageAndScript = languageAndScript
-      self.note = note
-      self.legality = legality
-      self.availability = availability
-      self.special = special
-      self.errata = errata
-  }
-}
-
-/// The type of book.
-public enum BookType: Decodable, Equatable, Sendable {
-
-  /// A mundane book without special rules.
-  case mundane(MundaneBookType)
-
-  /// A magical book.
-  case magical
-
-  /// A religious book.
-  case religious
-
-  private enum CodingKeys: String, CodingKey {
-    case tag = "kind"
-    case mundane = "Mundane"
-    case magical = "Magical"
-    case religious = "Religious"
-  }
-
-  private enum Discriminator: String, Decodable {
-    case mundane = "Mundane"
-    case magical = "Magical"
-    case religious = "Religious"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-    let tag = try container.decode(Discriminator.self, forKey: .tag)
-    switch tag {
-    case .mundane:
-      self = .mundane(try container.decode(MundaneBookType.self, forKey: .mundane))
-    case .magical:
-      self = .magical
-    case .religious:
-      self = .religious
-    }
-  }
-}
-
-/// The type of mundane book, i.e. the type of writing it contains.
-public enum MundaneBookType: Decodable, Equatable, Sendable {
-
-  /// A romance novel.
-  case romanceNovel
-
-  /// A piece of poetry.
-  case poetry
-
-  /// A political pamphlet.
-  case politicalPamphlet
-
-  /// A crime story.
-  case crimeStory
-
-  /// A fairy tale.
-  case fairyTale
-
-  /// A novel.
-  case novel
-
-  /// A professional publication about a specific topic, represented by a (knowledge) skill.
-  case professionalPublication(Skill.ID)
-
-  private enum CodingKeys: String, CodingKey {
-    case tag = "kind"
-    case romanceNovel = "RomanceNovel"
-    case poetry = "Poetry"
-    case politicalPamphlet = "PoliticalPamphlet"
-    case crimeStory = "CrimeStory"
-    case fairyTale = "FairyTale"
-    case novel = "Novel"
-    case professionalPublication = "ProfessionalPublication"
-  }
-
-  private enum Discriminator: String, Decodable {
-    case romanceNovel = "RomanceNovel"
-    case poetry = "Poetry"
-    case politicalPamphlet = "PoliticalPamphlet"
-    case crimeStory = "CrimeStory"
-    case fairyTale = "FairyTale"
-    case novel = "Novel"
-    case professionalPublication = "ProfessionalPublication"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-    let tag = try container.decode(Discriminator.self, forKey: .tag)
-    switch tag {
-    case .romanceNovel:
-      self = .romanceNovel
-    case .poetry:
-      self = .poetry
-    case .politicalPamphlet:
-      self = .politicalPamphlet
-    case .crimeStory:
-      self = .crimeStory
-    case .fairyTale:
-      self = .fairyTale
-    case .novel:
-      self = .novel
-    case .professionalPublication:
-      self = .professionalPublication(try container.decode(Skill.ID.self, forKey: .professionalPublication))
-    }
-  }
-}
-
-public typealias BookPrerequisites = PlainPrerequisites<BookPrerequisiteGroup>
-
-public enum BookPrerequisiteGroup: Decodable, Equatable, Sendable {
-
-  case language(LanguagePrerequisite)
-
-  case script(ScriptPrerequisite)
-
-  private enum CodingKeys: String, CodingKey {
-    case tag = "kind"
-    case language = "Language"
-    case script = "Script"
-  }
-
-  private enum Discriminator: String, Decodable {
-    case language = "Language"
-    case script = "Script"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-    let tag = try container.decode(Discriminator.self, forKey: .tag)
-    switch tag {
-    case .language:
-      self = .language(try container.decode(LanguagePrerequisite.self, forKey: .language))
-    case .script:
-      self = .script(try container.decode(ScriptPrerequisite.self, forKey: .script))
-    }
-  }
-}
-
-public struct LanguagePrerequisite: Decodable, Equatable, Sendable {
-
-  /// The language’s identifier.
-  public let id: Language.ID
-
-  /// The required minimum level of the language.
-  public let level: Int
-
-  private enum CodingKeys: String, CodingKey {
-    case id = "id"
-    case level = "level"
-  }
-
-  public init(id: Language.ID, level: Int) {
-      self.id = id
-      self.level = level
-  }
-}
-
-public struct ScriptPrerequisite: Decodable, Equatable, Sendable {
-
-  /// The script’s identifier.
-  public let id: Script.ID
-
-  private enum CodingKeys: String, CodingKey {
-    case id = "id"
-  }
-
-  public init(id: Script.ID) {
-      self.id = id
-  }
-}
-
-/// The cost of the book, which may be a single value or multiple values that are defined by specific editions or other defining factors of the book.
-public enum BookCost: Decodable, Equatable, Sendable {
-
-  /// The book only has a single cost description.
-  case single(BookCostVariant)
-
-  /// The book’s cost varies by edition or other factors.
-  case multiple([BookCostVariant])
-
-  private enum CodingKeys: String, CodingKey {
-    case tag = "kind"
-    case single = "Single"
-    case multiple = "Multiple"
-  }
-
-  private enum Discriminator: String, Decodable {
-    case single = "Single"
-    case multiple = "Multiple"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-    let tag = try container.decode(Discriminator.self, forKey: .tag)
-    switch tag {
-    case .single:
-      self = .single(try container.decode(BookCostVariant.self, forKey: .single))
-    case .multiple:
-      self = .multiple(try container.decode([BookCostVariant].self, forKey: .multiple))
-    }
-  }
-}
-
-/// A variant for the book’s cost.
-public enum BookCostVariant: Decodable, Equatable, Sendable {
-
-  /// A definite cost value.
-  case definite(DefiniteBookCostVariant)
-
-  /// An indefinite cost value.
-  case indefinite(IndefiniteBookCostVariant)
-
-  private enum CodingKeys: String, CodingKey {
-    case tag = "kind"
-    case definite = "Definite"
-    case indefinite = "Indefinite"
-  }
-
-  private enum Discriminator: String, Decodable {
-    case definite = "Definite"
-    case indefinite = "Indefinite"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-    let tag = try container.decode(Discriminator.self, forKey: .tag)
-    switch tag {
-    case .definite:
-      self = .definite(try container.decode(DefiniteBookCostVariant.self, forKey: .definite))
-    case .indefinite:
-      self = .indefinite(try container.decode(IndefiniteBookCostVariant.self, forKey: .indefinite))
-    }
-  }
-}
-
-/// A definite cost value for the book, such as a specific cost or cost range.
-public struct DefiniteBookCostVariant: Decodable, Equatable, Sendable {
-
-  /// The cost in silverthalers.
-  public let cost: Cost
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<DefiniteBookCostVariantTranslation>?
-
-  private enum CodingKeys: String, CodingKey {
-    case cost = "cost"
-    case translations = "translations"
-  }
-
-  public init(cost: Cost, translations: LocaleMap<DefiniteBookCostVariantTranslation>? = nil) {
-      self.cost = cost
-      self.translations = translations
-  }
-}
-
-public struct DefiniteBookCostVariantTranslation: Decodable, Equatable, Sendable {
-
-  /// The label for the cost variant, e.g. “Original script”.
-  public let label: String?
-
-  private enum CodingKeys: String, CodingKey {
-    case label = "label"
-  }
-
-  public init(label: String? = nil) {
-      self.label = label
-  }
-}
-
-/// An indefinite cost value for the book, which means it is impossible to narrow the range of the cost value by any numbers.
-public struct IndefiniteBookCostVariant: Decodable, Equatable, Sendable, Translatable {
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<IndefiniteBookCostVariantTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case translations = "translations"
-  }
-
-  public init(translations: LocaleMap<IndefiniteBookCostVariantTranslation>) {
-      self.translations = translations
-  }
-}
-
-public struct IndefiniteBookCostVariantTranslation: Decodable, Equatable, Sendable {
-
-  /// The label for the cost variant, e.g. “Original script”.
-  public let label: String?
-
-  /// The description of the cost variant, e.g. “less”.
-  public let description: String
-
-  private enum CodingKeys: String, CodingKey {
-    case label = "label"
-    case description = "description"
-  }
-
-  public init(label: String? = nil, description: String) {
-      self.label = label
-      self.description = description
-  }
-}
-
-/// The quality of the book’s content.
-public enum BookContentQuality: Decodable, Equatable, Sendable {
-
-  case modest
-
-  case average
-
-  case demanding(Int)
-
-  private enum CodingKeys: String, CodingKey {
-    case tag = "kind"
-    case modest = "Modest"
-    case average = "Average"
-    case demanding = "Demanding"
-  }
-
-  private enum Discriminator: String, Decodable {
-    case modest = "Modest"
-    case average = "Average"
-    case demanding = "Demanding"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-    let tag = try container.decode(Discriminator.self, forKey: .tag)
-    switch tag {
-    case .modest:
-      self = .modest
-    case .average:
-      self = .average
-    case .demanding:
-      self = .demanding(try container.decode(Int.self, forKey: .demanding))
-    }
-  }
-}
-
-/// Skills and abilities you can learn by reading the book, as well as any other rules and effects concerning the book.
-public enum BookRules: Decodable, Equatable, Sendable {
-
-  case plain(PlainBookRules)
-
-  case entertainment
-
-  case byEdition(BookRulesByEdition)
-
-  private enum CodingKeys: String, CodingKey {
-    case tag = "kind"
-    case plain = "Plain"
-    case entertainment = "Entertainment"
-    case byEdition = "ByEdition"
-  }
-
-  private enum Discriminator: String, Decodable {
-    case plain = "Plain"
-    case entertainment = "Entertainment"
-    case byEdition = "ByEdition"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-    let tag = try container.decode(Discriminator.self, forKey: .tag)
-    switch tag {
-    case .plain:
-      self = .plain(try container.decode(PlainBookRules.self, forKey: .plain))
-    case .entertainment:
-      self = .entertainment
-    case .byEdition:
-      self = .byEdition(try container.decode(BookRulesByEdition.self, forKey: .byEdition))
-    }
-  }
-}
-
-/// The book’s rules without any special effects or conditions.
-public struct PlainBookRules: Decodable, Equatable, Sendable, Translatable {
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<PlainBookRulesTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case translations = "translations"
-  }
-
-  public init(translations: LocaleMap<PlainBookRulesTranslation>) {
-      self.translations = translations
-  }
-}
-
-public struct PlainBookRulesTranslation: Decodable, Equatable, Sendable {
-
-  /// The (main) rules text.
-  public let text: String
-
-  /// Rules for reconstructing certain skills or abilities from the book.
-  public let reconstruction: String?
-
-  /// References to skills and abilities that, while mentioned in the book, cannot be learned from this book alone.
-  public let references: String?
-
-  /// Additional rules text that comes after all other rules.
-  public let textAfter: String?
-
-  private enum CodingKeys: String, CodingKey {
-    case text = "text"
-    case reconstruction = "reconstruction"
-    case references = "references"
-    case textAfter = "textAfter"
-  }
-
-  public init(text: String, reconstruction: String? = nil, references: String? = nil, textAfter: String? = nil) {
-      self.text = text
-      self.reconstruction = reconstruction
-      self.references = references
-      self.textAfter = textAfter
-  }
-}
-
-/// The book’s rules with differences between each edition and more differentiation between types of rules.
-public struct BookRulesByEdition: Decodable, Equatable, Sendable {
-
-  public let editions: [BookRulesOfEdition]
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<BookRulesByEditionTranslation>?
-
-  private enum CodingKeys: String, CodingKey {
-    case editions = "editions"
-    case translations = "translations"
-  }
-
-  public init(editions: [BookRulesOfEdition], translations: LocaleMap<BookRulesByEditionTranslation>? = nil) {
-      self.editions = editions
-      self.translations = translations
-  }
-}
-
-public struct BookRulesByEditionTranslation: Decodable, Equatable, Sendable {
-
-  /// Additional rules text that comes after all other rules.
-  public let textAfter: String?
-
-  private enum CodingKeys: String, CodingKey {
-    case textAfter = "textAfter"
-  }
-
-  public init(textAfter: String? = nil) {
-      self.textAfter = textAfter
-  }
-}
-
-public struct BookRulesOfEdition: Decodable, Equatable, Sendable, Translatable {
-
-  /// The language(s) and script(s) the book is written in.
-  public let languageAndScript: BookPrerequisites?
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<BookRulesOfEditionTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case languageAndScript = "languageAndScript"
-    case translations = "translations"
-  }
-
-  public init(languageAndScript: BookPrerequisites? = nil, translations: LocaleMap<BookRulesOfEditionTranslation>) {
-      self.languageAndScript = languageAndScript
-      self.translations = translations
-  }
-}
-
-public struct BookRulesOfEditionTranslation: Decodable, Equatable, Sendable {
-
-  /// The edition(s) the rules apply to.
-  public let label: String
-
-  /// The language(s) and script(s) the book is written in.
-  public let languageAndScript: String?
-
-  /// The rules text.
-  public let text: String
-
-  /// Rules for reconstructing certain skills or abilities from the book.
-  public let reconstruction: String?
-
-  /// References to skills and abilities that, while mentioned in the book, cannot be learned from this book alone.
-  public let references: String?
-
-  private enum CodingKeys: String, CodingKey {
-    case label = "label"
-    case languageAndScript = "languageAndScript"
-    case text = "text"
-    case reconstruction = "reconstruction"
-    case references = "references"
-  }
-
-  public init(label: String, languageAndScript: String? = nil, text: String, reconstruction: String? = nil, references: String? = nil) {
-      self.label = label
-      self.languageAndScript = languageAndScript
-      self.text = text
-      self.reconstruction = reconstruction
-      self.references = references
-  }
-}
-
-public struct CeremonialItem: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
-
-  /// The name of the entity in the database schema.
-  public static let name = "CeremonialItem"
-
-  /// The plural name of the entity in the database schema.
-  public static let namePlural = "CeremonialItems"
-
-  public typealias ID = UUID
-
-  public let id: ID
-
-  /// The cost in silverthalers.
-  public let cost: Cost
-
-  /// The weight in kg.
-  public let weight: Weight
-
-  /// The complexity of crafting the item.
-  public let complexity: Complexity?
-
-  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
-  public let structurePoints: StructurePoints?
-
-  /// The deity associated with the equipment item.
-  public let associatedTradition: RestrictedToBlessedTraditionsScope
-
-  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
-  public let combatUse: CombatUse?
-
-  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
-  public let prerequisites: EquipmentPrerequisites?
-
-  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
-  public let src: PublicationRefs
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<CeremonialItemTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case cost = "cost"
-    case weight = "weight"
-    case complexity = "complexity"
-    case structurePoints = "structure_points"
-    case associatedTradition = "associated_tradition"
-    case combatUse = "combat_use"
-    case prerequisites = "prerequisites"
-    case src = "src"
-    case translations = "translations"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-
-    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
-    let explicitId = if let databaseInstanceIdKey {
-      decoder.userInfo[databaseInstanceIdKey] as? String
-    } else {
-      String?.none
-    }
-    let derivedId = decoder.codingPath.last?.stringValue
-
-    guard let id = explicitId ?? derivedId else {
-      throw DatabaseInstanceIdDecodingError.missingIdentifierString
-    }
-    guard let uuid = UUID(uuidString: id) else {
-      throw DatabaseInstanceIdDecodingError.invalidUUID
-    }
-
-    self.id = uuid
-    self.cost = try container.decode(Cost.self, forKey: .cost)
-    self.weight = try container.decode(Weight.self, forKey: .weight)
-    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
-    self.structurePoints = try container.decodeIfPresent(StructurePoints.self, forKey: .structurePoints)
-    self.associatedTradition = try container.decode(RestrictedToBlessedTraditionsScope.self, forKey: .associatedTradition)
-    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
-    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
-    self.src = try container.decode(PublicationRefs.self, forKey: .src)
-    self.translations = try container.decode(LocaleMap<CeremonialItemTranslation>.self, forKey: .translations)
-  }
-
-  public init(id: ID, cost: Cost, weight: Weight, complexity: Complexity? = nil, structurePoints: StructurePoints? = nil, associatedTradition: RestrictedToBlessedTraditionsScope, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<CeremonialItemTranslation>) {
-      self.id = id
-      self.cost = cost
-      self.weight = weight
-      self.complexity = complexity
-      self.structurePoints = structurePoints
-      self.associatedTradition = associatedTradition
-      self.combatUse = combatUse
-      self.prerequisites = prerequisites
-      self.src = src
-      self.translations = translations
-  }
-}
-
-public struct CeremonialItemTranslation: Decodable, Equatable, Sendable, NameableTranslation {
-
-  /// The item’s name.
-  public let name: String
-
-  /// An auxiliary name or label of the item, if available.
-  public let secondaryName: String?
-
-  /// Note text.
-  public let note: String?
-
-  /// Special rules text.
-  public let rules: String?
-
-  public let errata: Errata?
-
-  private enum CodingKeys: String, CodingKey {
-    case name = "name"
-    case secondaryName = "secondary_name"
-    case note = "note"
-    case rules = "rules"
-    case errata = "errata"
-  }
-
-  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
-      self.name = name
-      self.secondaryName = secondaryName
-      self.note = note
-      self.rules = rules
-      self.errata = errata
-  }
-}
-
-public struct Clothes: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
-
-  /// The name of the entity in the database schema.
-  public static let name = "Clothes"
-
-  /// The plural name of the entity in the database schema.
-  public static let namePlural = "Clothes"
-
-  public typealias ID = UUID
-
-  public let id: ID
-
-  /// The cost in silverthalers.
-  public let cost: Cost
-
-  /// The weight in kg.
-  public let weight: Weight
-
-  /// The complexity of crafting the item.
-  public let complexity: Complexity?
-
-  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
-  public let structurePoints: StructurePoints?
-
-  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
-  public let combatUse: CombatUse?
-
-  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
-  public let prerequisites: EquipmentPrerequisites?
-
-  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
-  public let src: PublicationRefs
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<ClothesTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case cost = "cost"
-    case weight = "weight"
-    case complexity = "complexity"
-    case structurePoints = "structure_points"
-    case combatUse = "combat_use"
-    case prerequisites = "prerequisites"
-    case src = "src"
-    case translations = "translations"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-
-    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
-    let explicitId = if let databaseInstanceIdKey {
-      decoder.userInfo[databaseInstanceIdKey] as? String
-    } else {
-      String?.none
-    }
-    let derivedId = decoder.codingPath.last?.stringValue
-
-    guard let id = explicitId ?? derivedId else {
-      throw DatabaseInstanceIdDecodingError.missingIdentifierString
-    }
-    guard let uuid = UUID(uuidString: id) else {
-      throw DatabaseInstanceIdDecodingError.invalidUUID
-    }
-
-    self.id = uuid
-    self.cost = try container.decode(Cost.self, forKey: .cost)
-    self.weight = try container.decode(Weight.self, forKey: .weight)
-    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
-    self.structurePoints = try container.decodeIfPresent(StructurePoints.self, forKey: .structurePoints)
-    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
-    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
-    self.src = try container.decode(PublicationRefs.self, forKey: .src)
-    self.translations = try container.decode(LocaleMap<ClothesTranslation>.self, forKey: .translations)
-  }
-
-  public init(id: ID, cost: Cost, weight: Weight, complexity: Complexity? = nil, structurePoints: StructurePoints? = nil, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<ClothesTranslation>) {
-      self.id = id
-      self.cost = cost
-      self.weight = weight
-      self.complexity = complexity
-      self.structurePoints = structurePoints
-      self.combatUse = combatUse
-      self.prerequisites = prerequisites
-      self.src = src
-      self.translations = translations
-  }
-}
-
-public struct ClothesTranslation: Decodable, Equatable, Sendable, NameableTranslation {
-
-  /// The item’s name.
-  public let name: String
-
-  /// An auxiliary name or label of the item, if available.
-  public let secondaryName: String?
-
-  /// Note text.
-  public let note: String?
-
-  /// Special rules text.
-  public let rules: String?
-
-  public let errata: Errata?
-
-  private enum CodingKeys: String, CodingKey {
-    case name = "name"
-    case secondaryName = "secondary_name"
-    case note = "note"
-    case rules = "rules"
-    case errata = "errata"
-  }
-
-  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
-      self.name = name
-      self.secondaryName = secondaryName
-      self.note = note
-      self.rules = rules
-      self.errata = errata
-  }
-}
-
 public struct ClothingPackage: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications {
 
   /// The name of the entity in the database schema.
@@ -47139,128 +51044,6 @@ public struct ConditionTranslation: Decodable, Equatable, Sendable, NameableTran
       self.name = name
       self.rules = rules
       self.effects = effects
-      self.errata = errata
-  }
-}
-
-public struct Container: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
-
-  /// The name of the entity in the database schema.
-  public static let name = "Container"
-
-  /// The plural name of the entity in the database schema.
-  public static let namePlural = "Containers"
-
-  public typealias ID = UUID
-
-  public let id: ID
-
-  /// The cost in silverthalers.
-  public let cost: Cost
-
-  /// The weight in kg.
-  public let weight: Weight
-
-  /// The complexity of crafting the item.
-  public let complexity: Complexity?
-
-  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
-  public let structurePoints: StructurePoints?
-
-  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
-  public let combatUse: CombatUse?
-
-  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
-  public let prerequisites: EquipmentPrerequisites?
-
-  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
-  public let src: PublicationRefs
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<ContainerTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case cost = "cost"
-    case weight = "weight"
-    case complexity = "complexity"
-    case structurePoints = "structure_points"
-    case combatUse = "combat_use"
-    case prerequisites = "prerequisites"
-    case src = "src"
-    case translations = "translations"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-
-    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
-    let explicitId = if let databaseInstanceIdKey {
-      decoder.userInfo[databaseInstanceIdKey] as? String
-    } else {
-      String?.none
-    }
-    let derivedId = decoder.codingPath.last?.stringValue
-
-    guard let id = explicitId ?? derivedId else {
-      throw DatabaseInstanceIdDecodingError.missingIdentifierString
-    }
-    guard let uuid = UUID(uuidString: id) else {
-      throw DatabaseInstanceIdDecodingError.invalidUUID
-    }
-
-    self.id = uuid
-    self.cost = try container.decode(Cost.self, forKey: .cost)
-    self.weight = try container.decode(Weight.self, forKey: .weight)
-    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
-    self.structurePoints = try container.decodeIfPresent(StructurePoints.self, forKey: .structurePoints)
-    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
-    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
-    self.src = try container.decode(PublicationRefs.self, forKey: .src)
-    self.translations = try container.decode(LocaleMap<ContainerTranslation>.self, forKey: .translations)
-  }
-
-  public init(id: ID, cost: Cost, weight: Weight, complexity: Complexity? = nil, structurePoints: StructurePoints? = nil, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<ContainerTranslation>) {
-      self.id = id
-      self.cost = cost
-      self.weight = weight
-      self.complexity = complexity
-      self.structurePoints = structurePoints
-      self.combatUse = combatUse
-      self.prerequisites = prerequisites
-      self.src = src
-      self.translations = translations
-  }
-}
-
-public struct ContainerTranslation: Decodable, Equatable, Sendable, NameableTranslation {
-
-  /// The item’s name.
-  public let name: String
-
-  /// An auxiliary name or label of the item, if available.
-  public let secondaryName: String?
-
-  /// Note text.
-  public let note: String?
-
-  /// Special rules text.
-  public let rules: String?
-
-  public let errata: Errata?
-
-  private enum CodingKeys: String, CodingKey {
-    case name = "name"
-    case secondaryName = "secondary_name"
-    case note = "note"
-    case rules = "rules"
-    case errata = "errata"
-  }
-
-  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
-      self.name = name
-      self.secondaryName = secondaryName
-      self.note = note
-      self.rules = rules
       self.errata = errata
   }
 }
@@ -47955,468 +51738,6 @@ public enum ReferenceListNodeImprovementCostSourceTarget: Decodable, Equatable, 
   }
 }
 
-public struct Elixir: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, NameableTranslatable {
-
-  /// The name of the entity in the database schema.
-  public static let name = "Elixir"
-
-  /// The plural name of the entity in the database schema.
-  public static let namePlural = "Elixirs"
-
-  public typealias ID = UUID
-
-  public let id: ID
-
-  /// Effect type(s) of an alchemical poison.
-  public let effectTypes: [EffectType]?
-
-  /// The raw (ingredients) value per level, in silverthalers.
-  public let value: Int?
-
-  /// The cost per ingredient level in silverthalers.
-  public let costPerIngredientLevel: Int
-
-  /// The laboratory level needed to brew the elixir.
-  public let laboratory: LaboratoryLevel
-
-  /// The brewing difficulty, which represents the challenge of creating an elixir.
-  public let brewingDifficulty: Int
-
-  /// AP value and prerequisites of the elixir recipe’s trade secret.
-  public let tradeSecret: RecipeTradeSecret?
-
-  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
-  public let prerequisites: EquipmentPrerequisites?
-
-  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
-  public let src: PublicationRefs
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<ElixirTranslationTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case effectTypes = "effect_types"
-    case value = "value"
-    case costPerIngredientLevel = "cost_per_ingredient_level"
-    case laboratory = "laboratory"
-    case brewingDifficulty = "brewing_difficulty"
-    case tradeSecret = "trade_secret"
-    case prerequisites = "prerequisites"
-    case src = "src"
-    case translations = "translations"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-
-    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
-    let explicitId = if let databaseInstanceIdKey {
-      decoder.userInfo[databaseInstanceIdKey] as? String
-    } else {
-      String?.none
-    }
-    let derivedId = decoder.codingPath.last?.stringValue
-
-    guard let id = explicitId ?? derivedId else {
-      throw DatabaseInstanceIdDecodingError.missingIdentifierString
-    }
-    guard let uuid = UUID(uuidString: id) else {
-      throw DatabaseInstanceIdDecodingError.invalidUUID
-    }
-
-    self.id = uuid
-    self.effectTypes = try container.decodeIfPresent([EffectType].self, forKey: .effectTypes)
-    self.value = try container.decodeIfPresent(Int.self, forKey: .value)
-    self.costPerIngredientLevel = try container.decode(Int.self, forKey: .costPerIngredientLevel)
-    self.laboratory = try container.decode(LaboratoryLevel.self, forKey: .laboratory)
-    self.brewingDifficulty = try container.decode(Int.self, forKey: .brewingDifficulty)
-    self.tradeSecret = try container.decodeIfPresent(RecipeTradeSecret.self, forKey: .tradeSecret)
-    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
-    self.src = try container.decode(PublicationRefs.self, forKey: .src)
-    self.translations = try container.decode(LocaleMap<ElixirTranslationTranslation>.self, forKey: .translations)
-  }
-
-  public init(id: ID, effectTypes: [EffectType]? = nil, value: Int? = nil, costPerIngredientLevel: Int, laboratory: LaboratoryLevel, brewingDifficulty: Int, tradeSecret: RecipeTradeSecret? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<ElixirTranslationTranslation>) {
-      self.id = id
-      self.effectTypes = effectTypes
-      self.value = value
-      self.costPerIngredientLevel = costPerIngredientLevel
-      self.laboratory = laboratory
-      self.brewingDifficulty = brewingDifficulty
-      self.tradeSecret = tradeSecret
-      self.prerequisites = prerequisites
-      self.src = src
-      self.translations = translations
-  }
-}
-
-public struct ElixirTranslationTranslation: Decodable, Equatable, Sendable, NameableTranslation {
-
-  /// The item’s name.
-  public let name: String
-
-  /// The recipe’s description.
-  public let description: String?
-
-  /// Special information about the elixir.
-  public let special: String?
-
-  /// A list of alternative names.
-  public let alternativeNames: [AlternativeName]?
-
-  /// A list of typical ingredients.
-  public let typicalIngredients: [String]
-
-  /// Prerequsites for the brewing process, if any.
-  public let brewingProcessPrerequisites: String?
-
-  /// The effect description may be either a plain text or a text that is divided by a list of effects for each quality level.
-  public let qualityLevels: ElixirEffect
-
-  public let errata: Errata?
-
-  private enum CodingKeys: String, CodingKey {
-    case name = "name"
-    case description = "description"
-    case special = "special"
-    case alternativeNames = "alternative_names"
-    case typicalIngredients = "typical_ingredients"
-    case brewingProcessPrerequisites = "brewing_process_prerequisites"
-    case qualityLevels = "quality_levels"
-    case errata = "errata"
-  }
-
-  public init(name: String, description: String? = nil, special: String? = nil, alternativeNames: [AlternativeName]? = nil, typicalIngredients: [String], brewingProcessPrerequisites: String? = nil, qualityLevels: ElixirEffect, errata: Errata? = nil) {
-      self.name = name
-      self.description = description
-      self.special = special
-      self.alternativeNames = alternativeNames
-      self.typicalIngredients = typicalIngredients
-      self.brewingProcessPrerequisites = brewingProcessPrerequisites
-      self.qualityLevels = qualityLevels
-      self.errata = errata
-  }
-}
-
-/// The effect description may be either a plain text or a text that is divided by a list of effects for each quality level.
-public enum ElixirEffect: Decodable, Equatable, Sendable {
-
-  case plain(ElixirPlainEffect)
-
-  case forEachQualityLevel(ElixirEffectForEachQualityLevel)
-
-  private enum CodingKeys: String, CodingKey {
-    case tag = "kind"
-    case plain = "Plain"
-    case forEachQualityLevel = "ForEachQualityLevel"
-  }
-
-  private enum Discriminator: String, Decodable {
-    case plain = "Plain"
-    case forEachQualityLevel = "ForEachQualityLevel"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-    let tag = try container.decode(Discriminator.self, forKey: .tag)
-    switch tag {
-    case .plain:
-      self = .plain(try container.decode(ElixirPlainEffect.self, forKey: .plain))
-    case .forEachQualityLevel:
-      self = .forEachQualityLevel(try container.decode(ElixirEffectForEachQualityLevel.self, forKey: .forEachQualityLevel))
-    }
-  }
-}
-
-public struct ElixirPlainEffect: Decodable, Equatable, Sendable {
-
-  /// The effect description.
-  public let text: String
-
-  private enum CodingKeys: String, CodingKey {
-    case text = "text"
-  }
-
-  public init(text: String) {
-      self.text = text
-  }
-}
-
-public struct ElixirEffectForEachQualityLevel: Decodable, Equatable, Sendable {
-
-  /// The list of effects for each quality level. The first element represents QL 1, the second element QL 2, and so on.
-  public let qualityLevels: [6 of String]
-
-  private enum CodingKeys: String, CodingKey {
-    case qualityLevels = "qualityLevels"
-  }
-
-  public init(qualityLevels: [6 of String]) {
-      self.qualityLevels = qualityLevels
-  }
-}
-
-public struct EquipmentCategory: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, NameableTranslatable {
-
-  /// The name of the entity in the database schema.
-  public static let name = "EquipmentCategory"
-
-  /// The plural name of the entity in the database schema.
-  public static let namePlural = "EquipmentCategories"
-
-  public typealias ID = UUID
-
-  public let id: ID
-
-  /// The position of the category in the list. This has to be a unique value.
-  public let position: Int
-
-  /// The type of the equipment category.
-  public let type: EquipmentCategoryType
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<EquipmentCategoryTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case position = "position"
-    case type = "type"
-    case translations = "translations"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-
-    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
-    let explicitId = if let databaseInstanceIdKey {
-      decoder.userInfo[databaseInstanceIdKey] as? String
-    } else {
-      String?.none
-    }
-    let derivedId = decoder.codingPath.last?.stringValue
-
-    guard let id = explicitId ?? derivedId else {
-      throw DatabaseInstanceIdDecodingError.missingIdentifierString
-    }
-    guard let uuid = UUID(uuidString: id) else {
-      throw DatabaseInstanceIdDecodingError.invalidUUID
-    }
-
-    self.id = uuid
-    self.position = try container.decode(Int.self, forKey: .position)
-    self.type = try container.decode(EquipmentCategoryType.self, forKey: .type)
-    self.translations = try container.decode(LocaleMap<EquipmentCategoryTranslation>.self, forKey: .translations)
-  }
-
-  public init(id: ID, position: Int, type: EquipmentCategoryType, translations: LocaleMap<EquipmentCategoryTranslation>) {
-      self.id = id
-      self.position = position
-      self.type = type
-      self.translations = translations
-  }
-}
-
-public struct EquipmentCategoryTranslation: Decodable, Equatable, Sendable, NameableTranslation {
-
-  /// The equipment category’s name.
-  public let name: String
-
-  private enum CodingKeys: String, CodingKey {
-    case name = "name"
-  }
-
-  public init(name: String) {
-      self.name = name
-  }
-}
-
-public enum EquipmentCategoryType: Decodable, Equatable, Sendable {
-
-  /// Items that can be expressed using the generic Item entity.
-  case `default`(DefaultEquipmentCategoryTypeRules)
-
-  /// Items whose rules and/or values cannot be expressed using the generic Item entity.
-  case special(SpecialEquipmentCategoryEntity)
-
-  private enum CodingKeys: String, CodingKey {
-    case tag = "kind"
-    case `default` = "Default"
-    case special = "Special"
-  }
-
-  private enum Discriminator: String, Decodable {
-    case `default` = "Default"
-    case special = "Special"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-    let tag = try container.decode(Discriminator.self, forKey: .tag)
-    switch tag {
-    case .`default`:
-      self = .`default`(try container.decode(DefaultEquipmentCategoryTypeRules.self, forKey: .`default`))
-    case .special:
-      self = .special(try container.decode(SpecialEquipmentCategoryEntity.self, forKey: .special))
-    }
-  }
-}
-
-public struct DefaultEquipmentCategoryTypeRules: Decodable, Equatable, Sendable {
-
-  /// The combat values that are allowed for this category. If any combat value is allowed and used, advantages, disadvantages and known item specifics are also allowed to be defined for the item.
-  public let combatValues: AllowedCombatValues
-
-  /// Presence of restrictions to certain groups for items in this category.
-  public let restrictedTo: ValueRule
-
-  /// Presence of structure points to certain groups for items in this category.
-  public let structurePoints: ValueRule
-
-  /// Presence of weight to certain groups for items in this category.
-  public let weight: ValueRule
-
-  /// Presence of complexity to certain groups for items in this category.
-  public let complexity: ValueRule
-
-  /// Presence of burning time to certain groups for items in this category.
-  public let burningTime: ValueRule
-
-  private enum CodingKeys: String, CodingKey {
-    case combatValues = "combatValues"
-    case restrictedTo = "restrictedTo"
-    case structurePoints = "structurePoints"
-    case weight = "weight"
-    case complexity = "complexity"
-    case burningTime = "burningTime"
-  }
-
-  public init(combatValues: AllowedCombatValues, restrictedTo: ValueRule, structurePoints: ValueRule, weight: ValueRule, complexity: ValueRule, burningTime: ValueRule) {
-      self.combatValues = combatValues
-      self.restrictedTo = restrictedTo
-      self.structurePoints = structurePoints
-      self.weight = weight
-      self.complexity = complexity
-      self.burningTime = burningTime
-  }
-}
-
-/// The combat values that are allowed for this category. If any combat value is allowed and used, advantages, disadvantages and known item specifics are also allowed to be defined for the item.
-public struct AllowedCombatValues: Decodable, Equatable, Sendable {
-
-  /// Is the item allowed to be used as a weapon?
-  public let isWeaponAllowed: Bool
-
-  /// Is the item allowed to be used as an armor?
-  public let isArmorAllowed: Bool
-
-  private enum CodingKeys: String, CodingKey {
-    case isWeaponAllowed = "isWeaponAllowed"
-    case isArmorAllowed = "isArmorAllowed"
-  }
-
-  public init(isWeaponAllowed: Bool, isArmorAllowed: Bool) {
-      self.isWeaponAllowed = isWeaponAllowed
-      self.isArmorAllowed = isArmorAllowed
-  }
-}
-
-/// Defines if an instance MUST/CAN/MUST NOT define a value for this parameter. If multiple rules apply to the same parameter, the order of precedence is Required > Optional > Prohibited.
-public enum ValueRule: Decodable, Equatable, Sendable {
-
-  /// The parameter MUST be present in all instances the rule applies to.
-  case required
-
-  /// The parameter CAN be present in any instances the rule applies to.
-  case optional
-
-  /// The parameter MUST NOT be present in any instances the rule applies to.
-  case prohibited
-
-  private enum CodingKeys: String, CodingKey {
-    case tag = "kind"
-    case required = "Required"
-    case optional = "Optional"
-    case prohibited = "Prohibited"
-  }
-
-  private enum Discriminator: String, Decodable {
-    case required = "Required"
-    case optional = "Optional"
-    case prohibited = "Prohibited"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-    let tag = try container.decode(Discriminator.self, forKey: .tag)
-    switch tag {
-    case .required:
-      self = .required
-    case .optional:
-      self = .optional
-    case .prohibited:
-      self = .prohibited
-    }
-  }
-}
-
-public enum SpecialEquipmentCategoryEntity: Decodable, Equatable, Sendable {
-
-  case animalCare
-
-  case book
-
-  case elixir
-
-  case gemOrPreciousStone
-
-  case newspaper
-
-  case poison
-
-  case workingSupernaturalCreature
-
-  private enum CodingKeys: String, CodingKey {
-    case tag = "kind"
-    case animalCare = "AnimalCare"
-    case book = "Book"
-    case elixir = "Elixir"
-    case gemOrPreciousStone = "GemOrPreciousStone"
-    case newspaper = "Newspaper"
-    case poison = "Poison"
-    case workingSupernaturalCreature = "WorkingSupernaturalCreature"
-  }
-
-  private enum Discriminator: String, Decodable {
-    case animalCare = "AnimalCare"
-    case book = "Book"
-    case elixir = "Elixir"
-    case gemOrPreciousStone = "GemOrPreciousStone"
-    case newspaper = "Newspaper"
-    case poison = "Poison"
-    case workingSupernaturalCreature = "WorkingSupernaturalCreature"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-    let tag = try container.decode(Discriminator.self, forKey: .tag)
-    switch tag {
-    case .animalCare:
-      self = .animalCare
-    case .book:
-      self = .book
-    case .elixir:
-      self = .elixir
-    case .gemOrPreciousStone:
-      self = .gemOrPreciousStone
-    case .newspaper:
-      self = .newspaper
-    case .poison:
-      self = .poison
-    case .workingSupernaturalCreature:
-      self = .workingSupernaturalCreature
-    }
-  }
-}
-
 public struct EquipmentOfBlessedOnes: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, NameableTranslatable {
 
   /// The name of the entity in the database schema.
@@ -49054,327 +52375,6 @@ public struct GemOrPreviousStoneProperty: Decodable, Equatable, Sendable {
   }
 }
 
-public struct IlluminationLightSource: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
-
-  /// The name of the entity in the database schema.
-  public static let name = "IlluminationLightSource"
-
-  /// The plural name of the entity in the database schema.
-  public static let namePlural = "IlluminationLightSources"
-
-  public typealias ID = UUID
-
-  public let id: ID
-
-  /// The cost in silverthalers.
-  public let cost: Cost
-
-  /// The weight in kg.
-  public let weight: Weight
-
-  /// The complexity of crafting the item.
-  public let complexity: Complexity?
-
-  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
-  public let structurePoints: StructurePoints
-
-  /// The burning time is the time how long the light source can be lit. After that time you have to use a new light source.
-  public let burningTime: BurningTime
-
-  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
-  public let combatUse: CombatUse?
-
-  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
-  public let prerequisites: EquipmentPrerequisites?
-
-  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
-  public let src: PublicationRefs
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<IlluminationLightSourceTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case cost = "cost"
-    case weight = "weight"
-    case complexity = "complexity"
-    case structurePoints = "structure_points"
-    case burningTime = "burning_time"
-    case combatUse = "combat_use"
-    case prerequisites = "prerequisites"
-    case src = "src"
-    case translations = "translations"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-
-    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
-    let explicitId = if let databaseInstanceIdKey {
-      decoder.userInfo[databaseInstanceIdKey] as? String
-    } else {
-      String?.none
-    }
-    let derivedId = decoder.codingPath.last?.stringValue
-
-    guard let id = explicitId ?? derivedId else {
-      throw DatabaseInstanceIdDecodingError.missingIdentifierString
-    }
-    guard let uuid = UUID(uuidString: id) else {
-      throw DatabaseInstanceIdDecodingError.invalidUUID
-    }
-
-    self.id = uuid
-    self.cost = try container.decode(Cost.self, forKey: .cost)
-    self.weight = try container.decode(Weight.self, forKey: .weight)
-    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
-    self.structurePoints = try container.decode(StructurePoints.self, forKey: .structurePoints)
-    self.burningTime = try container.decode(BurningTime.self, forKey: .burningTime)
-    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
-    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
-    self.src = try container.decode(PublicationRefs.self, forKey: .src)
-    self.translations = try container.decode(LocaleMap<IlluminationLightSourceTranslation>.self, forKey: .translations)
-  }
-
-  public init(id: ID, cost: Cost, weight: Weight, complexity: Complexity? = nil, structurePoints: StructurePoints, burningTime: BurningTime, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<IlluminationLightSourceTranslation>) {
-      self.id = id
-      self.cost = cost
-      self.weight = weight
-      self.complexity = complexity
-      self.structurePoints = structurePoints
-      self.burningTime = burningTime
-      self.combatUse = combatUse
-      self.prerequisites = prerequisites
-      self.src = src
-      self.translations = translations
-  }
-}
-
-public struct IlluminationLightSourceTranslation: Decodable, Equatable, Sendable, NameableTranslation {
-
-  /// The item’s name.
-  public let name: String
-
-  /// An auxiliary name or label of the item, if available.
-  public let secondaryName: String?
-
-  /// Note text.
-  public let note: String?
-
-  /// Special rules text.
-  public let rules: String?
-
-  public let errata: Errata?
-
-  private enum CodingKeys: String, CodingKey {
-    case name = "name"
-    case secondaryName = "secondary_name"
-    case note = "note"
-    case rules = "rules"
-    case errata = "errata"
-  }
-
-  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
-      self.name = name
-      self.secondaryName = secondaryName
-      self.note = note
-      self.rules = rules
-      self.errata = errata
-  }
-}
-
-public enum BurningTime: Decodable, Equatable, Sendable {
-
-  case unlimited
-
-  case limited(LimitedBurningTime)
-
-  private enum CodingKeys: String, CodingKey {
-    case tag = "kind"
-    case unlimited = "Unlimited"
-    case limited = "Limited"
-  }
-
-  private enum Discriminator: String, Decodable {
-    case unlimited = "Unlimited"
-    case limited = "Limited"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-    let tag = try container.decode(Discriminator.self, forKey: .tag)
-    switch tag {
-    case .unlimited:
-      self = .unlimited
-    case .limited:
-      self = .limited(try container.decode(LimitedBurningTime.self, forKey: .limited))
-    }
-  }
-}
-
-public struct LimitedBurningTime: Decodable, Equatable, Sendable {
-
-  /// The (unitless) time value.
-  public let value: Double
-
-  /// The time unit.
-  public let unit: LimitedBurningTimeUnit
-
-  private enum CodingKeys: String, CodingKey {
-    case value = "value"
-    case unit = "unit"
-  }
-
-  public init(value: Double, unit: LimitedBurningTimeUnit) {
-      self.value = value
-      self.unit = unit
-  }
-}
-
-public enum LimitedBurningTimeUnit: Decodable, Equatable, Sendable {
-
-  case hours
-
-  private enum CodingKeys: String, CodingKey {
-    case tag = "kind"
-    case hours = "Hours"
-  }
-
-  private enum Discriminator: String, Decodable {
-    case hours = "Hours"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-    let tag = try container.decode(Discriminator.self, forKey: .tag)
-    switch tag {
-    case .hours:
-      self = .hours
-    }
-  }
-}
-
-public struct IlluminationRefillOrSupply: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
-
-  /// The name of the entity in the database schema.
-  public static let name = "IlluminationRefillOrSupply"
-
-  /// The plural name of the entity in the database schema.
-  public static let namePlural = "IlluminationRefillsAndSupplies"
-
-  public typealias ID = UUID
-
-  public let id: ID
-
-  /// The cost in silverthalers.
-  public let cost: Cost
-
-  /// The weight in kg.
-  public let weight: Weight
-
-  /// The complexity of crafting the item.
-  public let complexity: Complexity?
-
-  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
-  public let structurePoints: StructurePoints?
-
-  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
-  public let combatUse: CombatUse?
-
-  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
-  public let prerequisites: EquipmentPrerequisites?
-
-  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
-  public let src: PublicationRefs
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<IlluminationRefillOrSupplyTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case cost = "cost"
-    case weight = "weight"
-    case complexity = "complexity"
-    case structurePoints = "structure_points"
-    case combatUse = "combat_use"
-    case prerequisites = "prerequisites"
-    case src = "src"
-    case translations = "translations"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-
-    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
-    let explicitId = if let databaseInstanceIdKey {
-      decoder.userInfo[databaseInstanceIdKey] as? String
-    } else {
-      String?.none
-    }
-    let derivedId = decoder.codingPath.last?.stringValue
-
-    guard let id = explicitId ?? derivedId else {
-      throw DatabaseInstanceIdDecodingError.missingIdentifierString
-    }
-    guard let uuid = UUID(uuidString: id) else {
-      throw DatabaseInstanceIdDecodingError.invalidUUID
-    }
-
-    self.id = uuid
-    self.cost = try container.decode(Cost.self, forKey: .cost)
-    self.weight = try container.decode(Weight.self, forKey: .weight)
-    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
-    self.structurePoints = try container.decodeIfPresent(StructurePoints.self, forKey: .structurePoints)
-    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
-    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
-    self.src = try container.decode(PublicationRefs.self, forKey: .src)
-    self.translations = try container.decode(LocaleMap<IlluminationRefillOrSupplyTranslation>.self, forKey: .translations)
-  }
-
-  public init(id: ID, cost: Cost, weight: Weight, complexity: Complexity? = nil, structurePoints: StructurePoints? = nil, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<IlluminationRefillOrSupplyTranslation>) {
-      self.id = id
-      self.cost = cost
-      self.weight = weight
-      self.complexity = complexity
-      self.structurePoints = structurePoints
-      self.combatUse = combatUse
-      self.prerequisites = prerequisites
-      self.src = src
-      self.translations = translations
-  }
-}
-
-public struct IlluminationRefillOrSupplyTranslation: Decodable, Equatable, Sendable, NameableTranslation {
-
-  /// The item’s name.
-  public let name: String
-
-  /// An auxiliary name or label of the item, if available.
-  public let secondaryName: String?
-
-  /// Note text.
-  public let note: String?
-
-  /// Special rules text.
-  public let rules: String?
-
-  public let errata: Errata?
-
-  private enum CodingKeys: String, CodingKey {
-    case name = "name"
-    case secondaryName = "secondary_name"
-    case note = "note"
-    case rules = "rules"
-    case errata = "errata"
-  }
-
-  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
-      self.name = name
-      self.secondaryName = secondaryName
-      self.note = note
-      self.rules = rules
-      self.errata = errata
-  }
-}
-
 public struct ItemComponent: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, NameableTranslatable {
 
   /// The name of the entity in the database schema.
@@ -49910,116 +52910,6 @@ public struct ApplicableAmmunition: Decodable, Equatable, Sendable {
   }
 }
 
-public struct SpecialAmmunition: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, NameableTranslatable {
-
-  /// The name of the entity in the database schema.
-  public static let name = "SpecialAmmunition"
-
-  /// The plural name of the entity in the database schema.
-  public static let namePlural = "SpecialAmmunition"
-
-  public typealias ID = UUID
-
-  public let id: ID
-
-  /// The base ammunition type that is affected by this specialization.
-  public let applicableTo: [Ammunition.ID]
-
-  /// The cost modifier for the base price of affected ammunition.
-  public let costModifier: Int
-
-  /// The complexity of crafting the item.
-  public let complexity: Complexity?
-
-  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
-  public let prerequisites: EquipmentPrerequisites?
-
-  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
-  public let src: PublicationRefs
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<SpecialAmmunitionTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case applicableTo = "applicableTo"
-    case costModifier = "costModifier"
-    case complexity = "complexity"
-    case prerequisites = "prerequisites"
-    case src = "src"
-    case translations = "translations"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-
-    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
-    let explicitId = if let databaseInstanceIdKey {
-      decoder.userInfo[databaseInstanceIdKey] as? String
-    } else {
-      String?.none
-    }
-    let derivedId = decoder.codingPath.last?.stringValue
-
-    guard let id = explicitId ?? derivedId else {
-      throw DatabaseInstanceIdDecodingError.missingIdentifierString
-    }
-    guard let uuid = UUID(uuidString: id) else {
-      throw DatabaseInstanceIdDecodingError.invalidUUID
-    }
-
-    self.id = uuid
-    self.applicableTo = try container.decode([Ammunition.ID].self, forKey: .applicableTo)
-    self.costModifier = try container.decode(Int.self, forKey: .costModifier)
-    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
-    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
-    self.src = try container.decode(PublicationRefs.self, forKey: .src)
-    self.translations = try container.decode(LocaleMap<SpecialAmmunitionTranslation>.self, forKey: .translations)
-  }
-
-  public init(id: ID, applicableTo: [Ammunition.ID], costModifier: Int, complexity: Complexity? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<SpecialAmmunitionTranslation>) {
-      self.id = id
-      self.applicableTo = applicableTo
-      self.costModifier = costModifier
-      self.complexity = complexity
-      self.prerequisites = prerequisites
-      self.src = src
-      self.translations = translations
-  }
-}
-
-public struct SpecialAmmunitionTranslation: Decodable, Equatable, Sendable, NameableTranslation {
-
-  /// The item’s name.
-  public let name: String
-
-  /// An auxiliary name or label of the item, if available.
-  public let secondaryName: String?
-
-  /// Note text.
-  public let note: String?
-
-  /// Special rules text.
-  public let rules: String?
-
-  public let errata: Errata?
-
-  private enum CodingKeys: String, CodingKey {
-    case name = "name"
-    case secondaryName = "secondary_name"
-    case note = "note"
-    case rules = "rules"
-    case errata = "errata"
-  }
-
-  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
-      self.name = name
-      self.secondaryName = secondaryName
-      self.note = note
-      self.rules = rules
-      self.errata = errata
-  }
-}
-
 public enum ApplicableAmmunitionCategory: Decodable, Equatable, Sendable {
 
   case arrowOrBolt
@@ -50152,773 +53042,6 @@ public struct ItemComponentBaseItemModifications: Decodable, Equatable, Sendable
   }
 }
 
-public struct Jewelry: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
-
-  /// The name of the entity in the database schema.
-  public static let name = "Jewelry"
-
-  /// The plural name of the entity in the database schema.
-  public static let namePlural = "Jewelries"
-
-  public typealias ID = UUID
-
-  public let id: ID
-
-  /// The cost in silverthalers.
-  public let cost: JewelryMaterialDifference<Double>
-
-  /// The weight in kg.
-  public let weight: JewelryMaterialDifference<Weight>
-
-  /// The complexity of crafting the item.
-  public let complexity: Complexity?
-
-  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
-  public let structurePoints: StructurePoints
-
-  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
-  public let prerequisites: EquipmentPrerequisites?
-
-  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
-  public let src: PublicationRefs
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<JewelryTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case cost = "cost"
-    case weight = "weight"
-    case complexity = "complexity"
-    case structurePoints = "structure_points"
-    case prerequisites = "prerequisites"
-    case src = "src"
-    case translations = "translations"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-
-    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
-    let explicitId = if let databaseInstanceIdKey {
-      decoder.userInfo[databaseInstanceIdKey] as? String
-    } else {
-      String?.none
-    }
-    let derivedId = decoder.codingPath.last?.stringValue
-
-    guard let id = explicitId ?? derivedId else {
-      throw DatabaseInstanceIdDecodingError.missingIdentifierString
-    }
-    guard let uuid = UUID(uuidString: id) else {
-      throw DatabaseInstanceIdDecodingError.invalidUUID
-    }
-
-    self.id = uuid
-    self.cost = try container.decode(JewelryMaterialDifference<Double>.self, forKey: .cost)
-    self.weight = try container.decode(JewelryMaterialDifference<Weight>.self, forKey: .weight)
-    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
-    self.structurePoints = try container.decode(StructurePoints.self, forKey: .structurePoints)
-    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
-    self.src = try container.decode(PublicationRefs.self, forKey: .src)
-    self.translations = try container.decode(LocaleMap<JewelryTranslation>.self, forKey: .translations)
-  }
-
-  public init(id: ID, cost: JewelryMaterialDifference<Double>, weight: JewelryMaterialDifference<Weight>, complexity: Complexity? = nil, structurePoints: StructurePoints, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<JewelryTranslation>) {
-      self.id = id
-      self.cost = cost
-      self.weight = weight
-      self.complexity = complexity
-      self.structurePoints = structurePoints
-      self.prerequisites = prerequisites
-      self.src = src
-      self.translations = translations
-  }
-}
-
-public struct JewelryTranslation: Decodable, Equatable, Sendable, NameableTranslation {
-
-  /// The item’s name.
-  public let name: String
-
-  /// An auxiliary name or label of the item, if available.
-  public let secondaryName: String?
-
-  /// Note text.
-  public let note: String?
-
-  /// Special rules text.
-  public let rules: String?
-
-  public let errata: Errata?
-
-  private enum CodingKeys: String, CodingKey {
-    case name = "name"
-    case secondaryName = "secondary_name"
-    case note = "note"
-    case rules = "rules"
-    case errata = "errata"
-  }
-
-  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
-      self.name = name
-      self.secondaryName = secondaryName
-      self.note = note
-      self.rules = rules
-      self.errata = errata
-  }
-}
-
-/// Jewelry can have different values for a property based on the material.
-public struct JewelryMaterialDifference<T: Decodable & Equatable & Sendable>: Decodable, Equatable, Sendable {
-
-  public let bronze: T
-
-  public let silver: T
-
-  public let gold: T
-
-  private enum CodingKeys: String, CodingKey {
-    case bronze = "bronze"
-    case silver = "silver"
-    case gold = "gold"
-  }
-
-  public init(bronze: T, silver: T, gold: T) {
-      self.bronze = bronze
-      self.silver = silver
-      self.gold = gold
-  }
-}
-
-public struct Laboratory: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
-
-  /// The name of the entity in the database schema.
-  public static let name = "Laboratory"
-
-  /// The plural name of the entity in the database schema.
-  public static let namePlural = "Laboratories"
-
-  public typealias ID = UUID
-
-  public let id: ID
-
-  /// The cost in silverthalers.
-  public let cost: Cost
-
-  /// The weight in kg.
-  public let weight: Weight
-
-  /// The complexity of crafting the item.
-  public let complexity: Complexity?
-
-  /// The level of the laboratory.
-  public let level: Int
-
-  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
-  public let prerequisites: EquipmentPrerequisites?
-
-  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
-  public let src: PublicationRefs
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<LaboratoryTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case cost = "cost"
-    case weight = "weight"
-    case complexity = "complexity"
-    case level = "level"
-    case prerequisites = "prerequisites"
-    case src = "src"
-    case translations = "translations"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-
-    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
-    let explicitId = if let databaseInstanceIdKey {
-      decoder.userInfo[databaseInstanceIdKey] as? String
-    } else {
-      String?.none
-    }
-    let derivedId = decoder.codingPath.last?.stringValue
-
-    guard let id = explicitId ?? derivedId else {
-      throw DatabaseInstanceIdDecodingError.missingIdentifierString
-    }
-    guard let uuid = UUID(uuidString: id) else {
-      throw DatabaseInstanceIdDecodingError.invalidUUID
-    }
-
-    self.id = uuid
-    self.cost = try container.decode(Cost.self, forKey: .cost)
-    self.weight = try container.decode(Weight.self, forKey: .weight)
-    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
-    self.level = try container.decode(Int.self, forKey: .level)
-    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
-    self.src = try container.decode(PublicationRefs.self, forKey: .src)
-    self.translations = try container.decode(LocaleMap<LaboratoryTranslation>.self, forKey: .translations)
-  }
-
-  public init(id: ID, cost: Cost, weight: Weight, complexity: Complexity? = nil, level: Int, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<LaboratoryTranslation>) {
-      self.id = id
-      self.cost = cost
-      self.weight = weight
-      self.complexity = complexity
-      self.level = level
-      self.prerequisites = prerequisites
-      self.src = src
-      self.translations = translations
-  }
-}
-
-public struct LaboratoryTranslation: Decodable, Equatable, Sendable, NameableTranslation {
-
-  /// The item’s name.
-  public let name: String
-
-  /// An auxiliary name or label of the item, if available.
-  public let secondaryName: String?
-
-  /// Note text.
-  public let note: String?
-
-  /// Special rules text.
-  public let rules: String?
-
-  public let errata: Errata?
-
-  private enum CodingKeys: String, CodingKey {
-    case name = "name"
-    case secondaryName = "secondary_name"
-    case note = "note"
-    case rules = "rules"
-    case errata = "errata"
-  }
-
-  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
-      self.name = name
-      self.secondaryName = secondaryName
-      self.note = note
-      self.rules = rules
-      self.errata = errata
-  }
-}
-
-public struct Liebesspielzeug: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
-
-  /// The name of the entity in the database schema.
-  public static let name = "Liebesspielzeug"
-
-  /// The plural name of the entity in the database schema.
-  public static let namePlural = "Liebesspielzeug"
-
-  public typealias ID = UUID
-
-  public let id: ID
-
-  /// The cost in silverthalers.
-  public let cost: Cost
-
-  /// The weight in kg.
-  public let weight: Weight?
-
-  /// The complexity of crafting the item.
-  public let complexity: Complexity?
-
-  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
-  public let structurePoints: StructurePoints?
-
-  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
-  public let combatUse: CombatUse?
-
-  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
-  public let prerequisites: EquipmentPrerequisites?
-
-  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
-  public let src: PublicationRefs
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<LiebesspielzeugTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case cost = "cost"
-    case weight = "weight"
-    case complexity = "complexity"
-    case structurePoints = "structure_points"
-    case combatUse = "combat_use"
-    case prerequisites = "prerequisites"
-    case src = "src"
-    case translations = "translations"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-
-    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
-    let explicitId = if let databaseInstanceIdKey {
-      decoder.userInfo[databaseInstanceIdKey] as? String
-    } else {
-      String?.none
-    }
-    let derivedId = decoder.codingPath.last?.stringValue
-
-    guard let id = explicitId ?? derivedId else {
-      throw DatabaseInstanceIdDecodingError.missingIdentifierString
-    }
-    guard let uuid = UUID(uuidString: id) else {
-      throw DatabaseInstanceIdDecodingError.invalidUUID
-    }
-
-    self.id = uuid
-    self.cost = try container.decode(Cost.self, forKey: .cost)
-    self.weight = try container.decodeIfPresent(Weight.self, forKey: .weight)
-    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
-    self.structurePoints = try container.decodeIfPresent(StructurePoints.self, forKey: .structurePoints)
-    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
-    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
-    self.src = try container.decode(PublicationRefs.self, forKey: .src)
-    self.translations = try container.decode(LocaleMap<LiebesspielzeugTranslation>.self, forKey: .translations)
-  }
-
-  public init(id: ID, cost: Cost, weight: Weight? = nil, complexity: Complexity? = nil, structurePoints: StructurePoints? = nil, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<LiebesspielzeugTranslation>) {
-      self.id = id
-      self.cost = cost
-      self.weight = weight
-      self.complexity = complexity
-      self.structurePoints = structurePoints
-      self.combatUse = combatUse
-      self.prerequisites = prerequisites
-      self.src = src
-      self.translations = translations
-  }
-}
-
-public struct LiebesspielzeugTranslation: Decodable, Equatable, Sendable, NameableTranslation {
-
-  /// The item’s name.
-  public let name: String
-
-  /// An auxiliary name or label of the item, if available.
-  public let secondaryName: String?
-
-  /// Note text.
-  public let note: String?
-
-  /// Special rules text.
-  public let rules: String?
-
-  public let errata: Errata?
-
-  private enum CodingKeys: String, CodingKey {
-    case name = "name"
-    case secondaryName = "secondary_name"
-    case note = "note"
-    case rules = "rules"
-    case errata = "errata"
-  }
-
-  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
-      self.name = name
-      self.secondaryName = secondaryName
-      self.note = note
-      self.rules = rules
-      self.errata = errata
-  }
-}
-
-public struct LuxuryGood: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
-
-  /// The name of the entity in the database schema.
-  public static let name = "LuxuryGood"
-
-  /// The plural name of the entity in the database schema.
-  public static let namePlural = "LuxuryGoods"
-
-  public typealias ID = UUID
-
-  public let id: ID
-
-  /// The cost in silverthalers.
-  public let cost: Cost
-
-  /// The weight in kg.
-  public let weight: Weight
-
-  /// The complexity of crafting the item.
-  public let complexity: Complexity?
-
-  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
-  public let structurePoints: StructurePoints?
-
-  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
-  public let combatUse: CombatUse?
-
-  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
-  public let prerequisites: EquipmentPrerequisites?
-
-  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
-  public let src: PublicationRefs
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<LuxuryGoodTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case cost = "cost"
-    case weight = "weight"
-    case complexity = "complexity"
-    case structurePoints = "structure_points"
-    case combatUse = "combat_use"
-    case prerequisites = "prerequisites"
-    case src = "src"
-    case translations = "translations"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-
-    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
-    let explicitId = if let databaseInstanceIdKey {
-      decoder.userInfo[databaseInstanceIdKey] as? String
-    } else {
-      String?.none
-    }
-    let derivedId = decoder.codingPath.last?.stringValue
-
-    guard let id = explicitId ?? derivedId else {
-      throw DatabaseInstanceIdDecodingError.missingIdentifierString
-    }
-    guard let uuid = UUID(uuidString: id) else {
-      throw DatabaseInstanceIdDecodingError.invalidUUID
-    }
-
-    self.id = uuid
-    self.cost = try container.decode(Cost.self, forKey: .cost)
-    self.weight = try container.decode(Weight.self, forKey: .weight)
-    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
-    self.structurePoints = try container.decodeIfPresent(StructurePoints.self, forKey: .structurePoints)
-    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
-    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
-    self.src = try container.decode(PublicationRefs.self, forKey: .src)
-    self.translations = try container.decode(LocaleMap<LuxuryGoodTranslation>.self, forKey: .translations)
-  }
-
-  public init(id: ID, cost: Cost, weight: Weight, complexity: Complexity? = nil, structurePoints: StructurePoints? = nil, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<LuxuryGoodTranslation>) {
-      self.id = id
-      self.cost = cost
-      self.weight = weight
-      self.complexity = complexity
-      self.structurePoints = structurePoints
-      self.combatUse = combatUse
-      self.prerequisites = prerequisites
-      self.src = src
-      self.translations = translations
-  }
-}
-
-public struct LuxuryGoodTranslation: Decodable, Equatable, Sendable, NameableTranslation {
-
-  /// The item’s name.
-  public let name: String
-
-  /// An auxiliary name or label of the item, if available.
-  public let secondaryName: String?
-
-  /// Note text.
-  public let note: String?
-
-  /// Special rules text.
-  public let rules: String?
-
-  public let errata: Errata?
-
-  private enum CodingKeys: String, CodingKey {
-    case name = "name"
-    case secondaryName = "secondary_name"
-    case note = "note"
-    case rules = "rules"
-    case errata = "errata"
-  }
-
-  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
-      self.name = name
-      self.secondaryName = secondaryName
-      self.note = note
-      self.rules = rules
-      self.errata = errata
-  }
-}
-
-public struct MagicalArtifact: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
-
-  /// The name of the entity in the database schema.
-  public static let name = "MagicalArtifact"
-
-  /// The plural name of the entity in the database schema.
-  public static let namePlural = "MagicalArtifacts"
-
-  public typealias ID = UUID
-
-  public let id: ID
-
-  /// The cost in silverthalers.
-  public let cost: Cost
-
-  /// The weight in kg.
-  public let weight: Weight?
-
-  /// The complexity of crafting the item.
-  public let complexity: Complexity?
-
-  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
-  public let structurePoints: StructurePoints?
-
-  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
-  public let combatUse: CombatUse?
-
-  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
-  public let prerequisites: EquipmentPrerequisites?
-
-  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
-  public let src: PublicationRefs
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<MagicalArtifactTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case cost = "cost"
-    case weight = "weight"
-    case complexity = "complexity"
-    case structurePoints = "structure_points"
-    case combatUse = "combat_use"
-    case prerequisites = "prerequisites"
-    case src = "src"
-    case translations = "translations"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-
-    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
-    let explicitId = if let databaseInstanceIdKey {
-      decoder.userInfo[databaseInstanceIdKey] as? String
-    } else {
-      String?.none
-    }
-    let derivedId = decoder.codingPath.last?.stringValue
-
-    guard let id = explicitId ?? derivedId else {
-      throw DatabaseInstanceIdDecodingError.missingIdentifierString
-    }
-    guard let uuid = UUID(uuidString: id) else {
-      throw DatabaseInstanceIdDecodingError.invalidUUID
-    }
-
-    self.id = uuid
-    self.cost = try container.decode(Cost.self, forKey: .cost)
-    self.weight = try container.decodeIfPresent(Weight.self, forKey: .weight)
-    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
-    self.structurePoints = try container.decodeIfPresent(StructurePoints.self, forKey: .structurePoints)
-    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
-    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
-    self.src = try container.decode(PublicationRefs.self, forKey: .src)
-    self.translations = try container.decode(LocaleMap<MagicalArtifactTranslation>.self, forKey: .translations)
-  }
-
-  public init(id: ID, cost: Cost, weight: Weight? = nil, complexity: Complexity? = nil, structurePoints: StructurePoints? = nil, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<MagicalArtifactTranslation>) {
-      self.id = id
-      self.cost = cost
-      self.weight = weight
-      self.complexity = complexity
-      self.structurePoints = structurePoints
-      self.combatUse = combatUse
-      self.prerequisites = prerequisites
-      self.src = src
-      self.translations = translations
-  }
-}
-
-public struct MagicalArtifactTranslation: Decodable, Equatable, Sendable, NameableTranslation {
-
-  /// The item’s name.
-  public let name: String
-
-  /// An auxiliary name or label of the item, if available.
-  public let secondaryName: String?
-
-  /// Description text.
-  public let description: String?
-
-  /// A note.
-  public let note: String?
-
-  /// Rules text.
-  public let rules: String?
-
-  /// Effect text.
-  public let effect: String?
-
-  /// Cost text.
-  public let cost: String?
-
-  /// How to trigger the effect of the artifact.
-  public let trigger: String?
-
-  /// The type of artifact.
-  public let type: String?
-
-  public let errata: Errata?
-
-  private enum CodingKeys: String, CodingKey {
-    case name = "name"
-    case secondaryName = "secondary_name"
-    case description = "description"
-    case note = "note"
-    case rules = "rules"
-    case effect = "effect"
-    case cost = "cost"
-    case trigger = "trigger"
-    case type = "type"
-    case errata = "errata"
-  }
-
-  public init(name: String, secondaryName: String? = nil, description: String? = nil, note: String? = nil, rules: String? = nil, effect: String? = nil, cost: String? = nil, trigger: String? = nil, type: String? = nil, errata: Errata? = nil) {
-      self.name = name
-      self.secondaryName = secondaryName
-      self.description = description
-      self.note = note
-      self.rules = rules
-      self.effect = effect
-      self.cost = cost
-      self.trigger = trigger
-      self.type = type
-      self.errata = errata
-  }
-}
-
-public struct MusicalInstrument: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
-
-  /// The name of the entity in the database schema.
-  public static let name = "MusicalInstrument"
-
-  /// The plural name of the entity in the database schema.
-  public static let namePlural = "MusicalInstruments"
-
-  public typealias ID = UUID
-
-  public let id: ID
-
-  /// The cost in silverthalers.
-  public let cost: Cost
-
-  /// The weight in kg.
-  public let weight: Weight
-
-  /// The complexity of crafting the item.
-  public let complexity: Complexity?
-
-  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
-  public let structurePoints: StructurePoints?
-
-  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
-  public let combatUse: CombatUse?
-
-  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
-  public let prerequisites: EquipmentPrerequisites?
-
-  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
-  public let src: PublicationRefs
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<MusicalInstrumentTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case cost = "cost"
-    case weight = "weight"
-    case complexity = "complexity"
-    case structurePoints = "structure_points"
-    case combatUse = "combat_use"
-    case prerequisites = "prerequisites"
-    case src = "src"
-    case translations = "translations"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-
-    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
-    let explicitId = if let databaseInstanceIdKey {
-      decoder.userInfo[databaseInstanceIdKey] as? String
-    } else {
-      String?.none
-    }
-    let derivedId = decoder.codingPath.last?.stringValue
-
-    guard let id = explicitId ?? derivedId else {
-      throw DatabaseInstanceIdDecodingError.missingIdentifierString
-    }
-    guard let uuid = UUID(uuidString: id) else {
-      throw DatabaseInstanceIdDecodingError.invalidUUID
-    }
-
-    self.id = uuid
-    self.cost = try container.decode(Cost.self, forKey: .cost)
-    self.weight = try container.decode(Weight.self, forKey: .weight)
-    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
-    self.structurePoints = try container.decodeIfPresent(StructurePoints.self, forKey: .structurePoints)
-    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
-    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
-    self.src = try container.decode(PublicationRefs.self, forKey: .src)
-    self.translations = try container.decode(LocaleMap<MusicalInstrumentTranslation>.self, forKey: .translations)
-  }
-
-  public init(id: ID, cost: Cost, weight: Weight, complexity: Complexity? = nil, structurePoints: StructurePoints? = nil, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<MusicalInstrumentTranslation>) {
-      self.id = id
-      self.cost = cost
-      self.weight = weight
-      self.complexity = complexity
-      self.structurePoints = structurePoints
-      self.combatUse = combatUse
-      self.prerequisites = prerequisites
-      self.src = src
-      self.translations = translations
-  }
-}
-
-public struct MusicalInstrumentTranslation: Decodable, Equatable, Sendable, NameableTranslation {
-
-  /// The item’s name.
-  public let name: String
-
-  /// An auxiliary name or label of the item, if available.
-  public let secondaryName: String?
-
-  /// Note text.
-  public let note: String?
-
-  /// Special rules text.
-  public let rules: String?
-
-  public let errata: Errata?
-
-  private enum CodingKeys: String, CodingKey {
-    case name = "name"
-    case secondaryName = "secondary_name"
-    case note = "note"
-    case rules = "rules"
-    case errata = "errata"
-  }
-
-  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
-      self.name = name
-      self.secondaryName = secondaryName
-      self.note = note
-      self.rules = rules
-      self.errata = errata
-  }
-}
-
 public struct Newspaper: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, NameableTranslatable {
 
   /// The name of the entity in the database schema.
@@ -50999,964 +53122,6 @@ public struct NewspaperTranslation: Decodable, Equatable, Sendable, NameableTran
       self.name = name
       self.topics = topics
       self.placeOfPublication = placeOfPublication
-  }
-}
-
-public struct OrienteeringAid: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
-
-  /// The name of the entity in the database schema.
-  public static let name = "OrienteeringAid"
-
-  /// The plural name of the entity in the database schema.
-  public static let namePlural = "OrienteeringAids"
-
-  public typealias ID = UUID
-
-  public let id: ID
-
-  /// The cost in silverthalers.
-  public let cost: Cost
-
-  /// The weight in kg.
-  public let weight: Weight
-
-  /// The complexity of crafting the item.
-  public let complexity: Complexity?
-
-  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
-  public let structurePoints: StructurePoints
-
-  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
-  public let combatUse: CombatUse?
-
-  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
-  public let prerequisites: EquipmentPrerequisites?
-
-  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
-  public let src: PublicationRefs
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<OrienteeringAidTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case cost = "cost"
-    case weight = "weight"
-    case complexity = "complexity"
-    case structurePoints = "structure_points"
-    case combatUse = "combat_use"
-    case prerequisites = "prerequisites"
-    case src = "src"
-    case translations = "translations"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-
-    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
-    let explicitId = if let databaseInstanceIdKey {
-      decoder.userInfo[databaseInstanceIdKey] as? String
-    } else {
-      String?.none
-    }
-    let derivedId = decoder.codingPath.last?.stringValue
-
-    guard let id = explicitId ?? derivedId else {
-      throw DatabaseInstanceIdDecodingError.missingIdentifierString
-    }
-    guard let uuid = UUID(uuidString: id) else {
-      throw DatabaseInstanceIdDecodingError.invalidUUID
-    }
-
-    self.id = uuid
-    self.cost = try container.decode(Cost.self, forKey: .cost)
-    self.weight = try container.decode(Weight.self, forKey: .weight)
-    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
-    self.structurePoints = try container.decode(StructurePoints.self, forKey: .structurePoints)
-    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
-    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
-    self.src = try container.decode(PublicationRefs.self, forKey: .src)
-    self.translations = try container.decode(LocaleMap<OrienteeringAidTranslation>.self, forKey: .translations)
-  }
-
-  public init(id: ID, cost: Cost, weight: Weight, complexity: Complexity? = nil, structurePoints: StructurePoints, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<OrienteeringAidTranslation>) {
-      self.id = id
-      self.cost = cost
-      self.weight = weight
-      self.complexity = complexity
-      self.structurePoints = structurePoints
-      self.combatUse = combatUse
-      self.prerequisites = prerequisites
-      self.src = src
-      self.translations = translations
-  }
-}
-
-public struct OrienteeringAidTranslation: Decodable, Equatable, Sendable, NameableTranslation {
-
-  /// The item’s name.
-  public let name: String
-
-  /// An auxiliary name or label of the item, if available.
-  public let secondaryName: String?
-
-  /// Note text.
-  public let note: String?
-
-  /// Special rules text.
-  public let rules: String?
-
-  public let errata: Errata?
-
-  private enum CodingKeys: String, CodingKey {
-    case name = "name"
-    case secondaryName = "secondary_name"
-    case note = "note"
-    case rules = "rules"
-    case errata = "errata"
-  }
-
-  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
-      self.name = name
-      self.secondaryName = secondaryName
-      self.note = note
-      self.rules = rules
-      self.errata = errata
-  }
-}
-
-public struct RopeOrChain: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
-
-  /// The name of the entity in the database schema.
-  public static let name = "RopeOrChain"
-
-  /// The plural name of the entity in the database schema.
-  public static let namePlural = "RopesAndChains"
-
-  public typealias ID = UUID
-
-  public let id: ID
-
-  /// The cost in silverthalers.
-  public let cost: Cost
-
-  /// The weight in kg.
-  public let weight: Weight
-
-  /// The complexity of crafting the item.
-  public let complexity: Complexity?
-
-  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
-  public let structurePoints: StructurePoints
-
-  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
-  public let combatUse: CombatUse?
-
-  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
-  public let prerequisites: EquipmentPrerequisites?
-
-  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
-  public let src: PublicationRefs
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<RopeOrChainTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case cost = "cost"
-    case weight = "weight"
-    case complexity = "complexity"
-    case structurePoints = "structure_points"
-    case combatUse = "combat_use"
-    case prerequisites = "prerequisites"
-    case src = "src"
-    case translations = "translations"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-
-    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
-    let explicitId = if let databaseInstanceIdKey {
-      decoder.userInfo[databaseInstanceIdKey] as? String
-    } else {
-      String?.none
-    }
-    let derivedId = decoder.codingPath.last?.stringValue
-
-    guard let id = explicitId ?? derivedId else {
-      throw DatabaseInstanceIdDecodingError.missingIdentifierString
-    }
-    guard let uuid = UUID(uuidString: id) else {
-      throw DatabaseInstanceIdDecodingError.invalidUUID
-    }
-
-    self.id = uuid
-    self.cost = try container.decode(Cost.self, forKey: .cost)
-    self.weight = try container.decode(Weight.self, forKey: .weight)
-    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
-    self.structurePoints = try container.decode(StructurePoints.self, forKey: .structurePoints)
-    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
-    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
-    self.src = try container.decode(PublicationRefs.self, forKey: .src)
-    self.translations = try container.decode(LocaleMap<RopeOrChainTranslation>.self, forKey: .translations)
-  }
-
-  public init(id: ID, cost: Cost, weight: Weight, complexity: Complexity? = nil, structurePoints: StructurePoints, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<RopeOrChainTranslation>) {
-      self.id = id
-      self.cost = cost
-      self.weight = weight
-      self.complexity = complexity
-      self.structurePoints = structurePoints
-      self.combatUse = combatUse
-      self.prerequisites = prerequisites
-      self.src = src
-      self.translations = translations
-  }
-}
-
-public struct RopeOrChainTranslation: Decodable, Equatable, Sendable, NameableTranslation {
-
-  /// The item’s name.
-  public let name: String
-
-  /// An auxiliary name or label of the item, if available.
-  public let secondaryName: String?
-
-  /// Note text.
-  public let note: String?
-
-  /// Special rules text.
-  public let rules: String?
-
-  public let errata: Errata?
-
-  private enum CodingKeys: String, CodingKey {
-    case name = "name"
-    case secondaryName = "secondary_name"
-    case note = "note"
-    case rules = "rules"
-    case errata = "errata"
-  }
-
-  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
-      self.name = name
-      self.secondaryName = secondaryName
-      self.note = note
-      self.rules = rules
-      self.errata = errata
-  }
-}
-
-public struct Stationery: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
-
-  /// The name of the entity in the database schema.
-  public static let name = "Stationery"
-
-  /// The plural name of the entity in the database schema.
-  public static let namePlural = "Stationery"
-
-  public typealias ID = UUID
-
-  public let id: ID
-
-  /// The cost in silverthalers.
-  public let cost: Cost
-
-  /// The weight in kg.
-  public let weight: Weight
-
-  /// The complexity of crafting the item.
-  public let complexity: Complexity?
-
-  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
-  public let structurePoints: StructurePoints
-
-  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
-  public let combatUse: CombatUse?
-
-  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
-  public let prerequisites: EquipmentPrerequisites?
-
-  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
-  public let src: PublicationRefs
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<StationeryTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case cost = "cost"
-    case weight = "weight"
-    case complexity = "complexity"
-    case structurePoints = "structure_points"
-    case combatUse = "combat_use"
-    case prerequisites = "prerequisites"
-    case src = "src"
-    case translations = "translations"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-
-    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
-    let explicitId = if let databaseInstanceIdKey {
-      decoder.userInfo[databaseInstanceIdKey] as? String
-    } else {
-      String?.none
-    }
-    let derivedId = decoder.codingPath.last?.stringValue
-
-    guard let id = explicitId ?? derivedId else {
-      throw DatabaseInstanceIdDecodingError.missingIdentifierString
-    }
-    guard let uuid = UUID(uuidString: id) else {
-      throw DatabaseInstanceIdDecodingError.invalidUUID
-    }
-
-    self.id = uuid
-    self.cost = try container.decode(Cost.self, forKey: .cost)
-    self.weight = try container.decode(Weight.self, forKey: .weight)
-    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
-    self.structurePoints = try container.decode(StructurePoints.self, forKey: .structurePoints)
-    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
-    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
-    self.src = try container.decode(PublicationRefs.self, forKey: .src)
-    self.translations = try container.decode(LocaleMap<StationeryTranslation>.self, forKey: .translations)
-  }
-
-  public init(id: ID, cost: Cost, weight: Weight, complexity: Complexity? = nil, structurePoints: StructurePoints, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<StationeryTranslation>) {
-      self.id = id
-      self.cost = cost
-      self.weight = weight
-      self.complexity = complexity
-      self.structurePoints = structurePoints
-      self.combatUse = combatUse
-      self.prerequisites = prerequisites
-      self.src = src
-      self.translations = translations
-  }
-}
-
-public struct StationeryTranslation: Decodable, Equatable, Sendable, NameableTranslation {
-
-  /// The item’s name.
-  public let name: String
-
-  /// An auxiliary name or label of the item, if available.
-  public let secondaryName: String?
-
-  /// Note text.
-  public let note: String?
-
-  /// Special rules text.
-  public let rules: String?
-
-  public let errata: Errata?
-
-  private enum CodingKeys: String, CodingKey {
-    case name = "name"
-    case secondaryName = "secondary_name"
-    case note = "note"
-    case rules = "rules"
-    case errata = "errata"
-  }
-
-  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
-      self.name = name
-      self.secondaryName = secondaryName
-      self.note = note
-      self.rules = rules
-      self.errata = errata
-  }
-}
-
-public struct ThievesTool: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
-
-  /// The name of the entity in the database schema.
-  public static let name = "ThievesTool"
-
-  /// The plural name of the entity in the database schema.
-  public static let namePlural = "ThievesTools"
-
-  public typealias ID = UUID
-
-  public let id: ID
-
-  /// The cost in silverthalers.
-  public let cost: Cost
-
-  /// The weight in kg.
-  public let weight: Weight
-
-  /// The complexity of crafting the item.
-  public let complexity: Complexity?
-
-  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
-  public let structurePoints: StructurePoints
-
-  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
-  public let combatUse: CombatUse?
-
-  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
-  public let prerequisites: EquipmentPrerequisites?
-
-  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
-  public let src: PublicationRefs
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<ThievesToolTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case cost = "cost"
-    case weight = "weight"
-    case complexity = "complexity"
-    case structurePoints = "structure_points"
-    case combatUse = "combat_use"
-    case prerequisites = "prerequisites"
-    case src = "src"
-    case translations = "translations"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-
-    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
-    let explicitId = if let databaseInstanceIdKey {
-      decoder.userInfo[databaseInstanceIdKey] as? String
-    } else {
-      String?.none
-    }
-    let derivedId = decoder.codingPath.last?.stringValue
-
-    guard let id = explicitId ?? derivedId else {
-      throw DatabaseInstanceIdDecodingError.missingIdentifierString
-    }
-    guard let uuid = UUID(uuidString: id) else {
-      throw DatabaseInstanceIdDecodingError.invalidUUID
-    }
-
-    self.id = uuid
-    self.cost = try container.decode(Cost.self, forKey: .cost)
-    self.weight = try container.decode(Weight.self, forKey: .weight)
-    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
-    self.structurePoints = try container.decode(StructurePoints.self, forKey: .structurePoints)
-    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
-    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
-    self.src = try container.decode(PublicationRefs.self, forKey: .src)
-    self.translations = try container.decode(LocaleMap<ThievesToolTranslation>.self, forKey: .translations)
-  }
-
-  public init(id: ID, cost: Cost, weight: Weight, complexity: Complexity? = nil, structurePoints: StructurePoints, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<ThievesToolTranslation>) {
-      self.id = id
-      self.cost = cost
-      self.weight = weight
-      self.complexity = complexity
-      self.structurePoints = structurePoints
-      self.combatUse = combatUse
-      self.prerequisites = prerequisites
-      self.src = src
-      self.translations = translations
-  }
-}
-
-public struct ThievesToolTranslation: Decodable, Equatable, Sendable, NameableTranslation {
-
-  /// The item’s name.
-  public let name: String
-
-  /// An auxiliary name or label of the item, if available.
-  public let secondaryName: String?
-
-  /// Note text.
-  public let note: String?
-
-  /// Special rules text.
-  public let rules: String?
-
-  public let errata: Errata?
-
-  private enum CodingKeys: String, CodingKey {
-    case name = "name"
-    case secondaryName = "secondary_name"
-    case note = "note"
-    case rules = "rules"
-    case errata = "errata"
-  }
-
-  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
-      self.name = name
-      self.secondaryName = secondaryName
-      self.note = note
-      self.rules = rules
-      self.errata = errata
-  }
-}
-
-public struct ToolOfTheTrade: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
-
-  /// The name of the entity in the database schema.
-  public static let name = "ToolOfTheTrade"
-
-  /// The plural name of the entity in the database schema.
-  public static let namePlural = "ToolsOfTheTrade"
-
-  public typealias ID = UUID
-
-  public let id: ID
-
-  /// The cost in silverthalers.
-  public let cost: Cost
-
-  /// The weight in kg.
-  public let weight: Weight
-
-  /// The complexity of crafting the item.
-  public let complexity: Complexity?
-
-  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
-  public let structurePoints: StructurePoints
-
-  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
-  public let prerequisites: EquipmentPrerequisites?
-
-  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
-  public let src: PublicationRefs
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<ToolOfTheTradeTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case cost = "cost"
-    case weight = "weight"
-    case complexity = "complexity"
-    case structurePoints = "structure_points"
-    case prerequisites = "prerequisites"
-    case src = "src"
-    case translations = "translations"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-
-    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
-    let explicitId = if let databaseInstanceIdKey {
-      decoder.userInfo[databaseInstanceIdKey] as? String
-    } else {
-      String?.none
-    }
-    let derivedId = decoder.codingPath.last?.stringValue
-
-    guard let id = explicitId ?? derivedId else {
-      throw DatabaseInstanceIdDecodingError.missingIdentifierString
-    }
-    guard let uuid = UUID(uuidString: id) else {
-      throw DatabaseInstanceIdDecodingError.invalidUUID
-    }
-
-    self.id = uuid
-    self.cost = try container.decode(Cost.self, forKey: .cost)
-    self.weight = try container.decode(Weight.self, forKey: .weight)
-    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
-    self.structurePoints = try container.decode(StructurePoints.self, forKey: .structurePoints)
-    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
-    self.src = try container.decode(PublicationRefs.self, forKey: .src)
-    self.translations = try container.decode(LocaleMap<ToolOfTheTradeTranslation>.self, forKey: .translations)
-  }
-
-  public init(id: ID, cost: Cost, weight: Weight, complexity: Complexity? = nil, structurePoints: StructurePoints, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<ToolOfTheTradeTranslation>) {
-      self.id = id
-      self.cost = cost
-      self.weight = weight
-      self.complexity = complexity
-      self.structurePoints = structurePoints
-      self.prerequisites = prerequisites
-      self.src = src
-      self.translations = translations
-  }
-}
-
-public struct ToolOfTheTradeTranslation: Decodable, Equatable, Sendable, NameableTranslation {
-
-  /// The item’s name.
-  public let name: String
-
-  /// An auxiliary name or label of the item, if available.
-  public let secondaryName: String?
-
-  /// Note text.
-  public let note: String?
-
-  /// Special rules text.
-  public let rules: String?
-
-  public let errata: Errata?
-
-  private enum CodingKeys: String, CodingKey {
-    case name = "name"
-    case secondaryName = "secondary_name"
-    case note = "note"
-    case rules = "rules"
-    case errata = "errata"
-  }
-
-  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
-      self.name = name
-      self.secondaryName = secondaryName
-      self.note = note
-      self.rules = rules
-      self.errata = errata
-  }
-}
-
-public struct TravelGearOrTool: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
-
-  /// The name of the entity in the database schema.
-  public static let name = "TravelGearOrTool"
-
-  /// The plural name of the entity in the database schema.
-  public static let namePlural = "TravelGearAndTools"
-
-  public typealias ID = UUID
-
-  public let id: ID
-
-  /// The cost in silverthalers.
-  public let cost: Cost
-
-  /// The weight in kg.
-  public let weight: Weight
-
-  /// The complexity of crafting the item.
-  public let complexity: Complexity?
-
-  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
-  public let structurePoints: StructurePoints?
-
-  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
-  public let combatUse: CombatUse?
-
-  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
-  public let prerequisites: EquipmentPrerequisites?
-
-  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
-  public let src: PublicationRefs
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<TravelGearOrToolTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case cost = "cost"
-    case weight = "weight"
-    case complexity = "complexity"
-    case structurePoints = "structure_points"
-    case combatUse = "combat_use"
-    case prerequisites = "prerequisites"
-    case src = "src"
-    case translations = "translations"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-
-    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
-    let explicitId = if let databaseInstanceIdKey {
-      decoder.userInfo[databaseInstanceIdKey] as? String
-    } else {
-      String?.none
-    }
-    let derivedId = decoder.codingPath.last?.stringValue
-
-    guard let id = explicitId ?? derivedId else {
-      throw DatabaseInstanceIdDecodingError.missingIdentifierString
-    }
-    guard let uuid = UUID(uuidString: id) else {
-      throw DatabaseInstanceIdDecodingError.invalidUUID
-    }
-
-    self.id = uuid
-    self.cost = try container.decode(Cost.self, forKey: .cost)
-    self.weight = try container.decode(Weight.self, forKey: .weight)
-    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
-    self.structurePoints = try container.decodeIfPresent(StructurePoints.self, forKey: .structurePoints)
-    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
-    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
-    self.src = try container.decode(PublicationRefs.self, forKey: .src)
-    self.translations = try container.decode(LocaleMap<TravelGearOrToolTranslation>.self, forKey: .translations)
-  }
-
-  public init(id: ID, cost: Cost, weight: Weight, complexity: Complexity? = nil, structurePoints: StructurePoints? = nil, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<TravelGearOrToolTranslation>) {
-      self.id = id
-      self.cost = cost
-      self.weight = weight
-      self.complexity = complexity
-      self.structurePoints = structurePoints
-      self.combatUse = combatUse
-      self.prerequisites = prerequisites
-      self.src = src
-      self.translations = translations
-  }
-}
-
-public struct TravelGearOrToolTranslation: Decodable, Equatable, Sendable, NameableTranslation {
-
-  /// The item’s name.
-  public let name: String
-
-  /// An auxiliary name or label of the item, if available.
-  public let secondaryName: String?
-
-  /// Note text.
-  public let note: String?
-
-  /// Special rules text.
-  public let rules: String?
-
-  public let errata: Errata?
-
-  private enum CodingKeys: String, CodingKey {
-    case name = "name"
-    case secondaryName = "secondary_name"
-    case note = "note"
-    case rules = "rules"
-    case errata = "errata"
-  }
-
-  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
-      self.name = name
-      self.secondaryName = secondaryName
-      self.note = note
-      self.rules = rules
-      self.errata = errata
-  }
-}
-
-public struct Vehicle: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
-
-  /// The name of the entity in the database schema.
-  public static let name = "Vehicle"
-
-  /// The plural name of the entity in the database schema.
-  public static let namePlural = "Vehicles"
-
-  public typealias ID = UUID
-
-  public let id: ID
-
-  /// The cost in silverthalers.
-  public let cost: Cost
-
-  /// The weight in kg.
-  public let weight: Weight?
-
-  /// The complexity of crafting the item.
-  public let complexity: Complexity?
-
-  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
-  public let prerequisites: EquipmentPrerequisites?
-
-  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
-  public let src: PublicationRefs
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<VehicleTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case cost = "cost"
-    case weight = "weight"
-    case complexity = "complexity"
-    case prerequisites = "prerequisites"
-    case src = "src"
-    case translations = "translations"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-
-    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
-    let explicitId = if let databaseInstanceIdKey {
-      decoder.userInfo[databaseInstanceIdKey] as? String
-    } else {
-      String?.none
-    }
-    let derivedId = decoder.codingPath.last?.stringValue
-
-    guard let id = explicitId ?? derivedId else {
-      throw DatabaseInstanceIdDecodingError.missingIdentifierString
-    }
-    guard let uuid = UUID(uuidString: id) else {
-      throw DatabaseInstanceIdDecodingError.invalidUUID
-    }
-
-    self.id = uuid
-    self.cost = try container.decode(Cost.self, forKey: .cost)
-    self.weight = try container.decodeIfPresent(Weight.self, forKey: .weight)
-    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
-    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
-    self.src = try container.decode(PublicationRefs.self, forKey: .src)
-    self.translations = try container.decode(LocaleMap<VehicleTranslation>.self, forKey: .translations)
-  }
-
-  public init(id: ID, cost: Cost, weight: Weight? = nil, complexity: Complexity? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<VehicleTranslation>) {
-      self.id = id
-      self.cost = cost
-      self.weight = weight
-      self.complexity = complexity
-      self.prerequisites = prerequisites
-      self.src = src
-      self.translations = translations
-  }
-}
-
-public struct VehicleTranslation: Decodable, Equatable, Sendable, NameableTranslation {
-
-  /// The item’s name.
-  public let name: String
-
-  /// An auxiliary name or label of the item, if available.
-  public let secondaryName: String?
-
-  /// Note text.
-  public let note: String?
-
-  /// Special rules text.
-  public let rules: String?
-
-  public let errata: Errata?
-
-  private enum CodingKeys: String, CodingKey {
-    case name = "name"
-    case secondaryName = "secondary_name"
-    case note = "note"
-    case rules = "rules"
-    case errata = "errata"
-  }
-
-  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
-      self.name = name
-      self.secondaryName = secondaryName
-      self.note = note
-      self.rules = rules
-      self.errata = errata
-  }
-}
-
-public struct WeaponAccessory: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, EquipmentWithComplexity, NameableTranslatable {
-
-  /// The name of the entity in the database schema.
-  public static let name = "WeaponAccessory"
-
-  /// The plural name of the entity in the database schema.
-  public static let namePlural = "WeaponAccessories"
-
-  public typealias ID = UUID
-
-  public let id: ID
-
-  /// The cost in silverthalers.
-  public let cost: Cost
-
-  /// The weight in kg.
-  public let weight: Weight?
-
-  /// The complexity of crafting the item.
-  public let complexity: Complexity?
-
-  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
-  public let structurePoints: StructurePoints?
-
-  /// The item can also be used either as an improvised weapon or as an armor, although this is not the primary use case of the item.
-  public let combatUse: CombatUse?
-
-  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
-  public let prerequisites: EquipmentPrerequisites?
-
-  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
-  public let src: PublicationRefs
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<WeaponAccessoryTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case cost = "cost"
-    case weight = "weight"
-    case complexity = "complexity"
-    case structurePoints = "structure_points"
-    case combatUse = "combat_use"
-    case prerequisites = "prerequisites"
-    case src = "src"
-    case translations = "translations"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-
-    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
-    let explicitId = if let databaseInstanceIdKey {
-      decoder.userInfo[databaseInstanceIdKey] as? String
-    } else {
-      String?.none
-    }
-    let derivedId = decoder.codingPath.last?.stringValue
-
-    guard let id = explicitId ?? derivedId else {
-      throw DatabaseInstanceIdDecodingError.missingIdentifierString
-    }
-    guard let uuid = UUID(uuidString: id) else {
-      throw DatabaseInstanceIdDecodingError.invalidUUID
-    }
-
-    self.id = uuid
-    self.cost = try container.decode(Cost.self, forKey: .cost)
-    self.weight = try container.decodeIfPresent(Weight.self, forKey: .weight)
-    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
-    self.structurePoints = try container.decodeIfPresent(StructurePoints.self, forKey: .structurePoints)
-    self.combatUse = try container.decodeIfPresent(CombatUse.self, forKey: .combatUse)
-    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
-    self.src = try container.decode(PublicationRefs.self, forKey: .src)
-    self.translations = try container.decode(LocaleMap<WeaponAccessoryTranslation>.self, forKey: .translations)
-  }
-
-  public init(id: ID, cost: Cost, weight: Weight? = nil, complexity: Complexity? = nil, structurePoints: StructurePoints? = nil, combatUse: CombatUse? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<WeaponAccessoryTranslation>) {
-      self.id = id
-      self.cost = cost
-      self.weight = weight
-      self.complexity = complexity
-      self.structurePoints = structurePoints
-      self.combatUse = combatUse
-      self.prerequisites = prerequisites
-      self.src = src
-      self.translations = translations
-  }
-}
-
-public struct WeaponAccessoryTranslation: Decodable, Equatable, Sendable, NameableTranslation {
-
-  /// The item’s name.
-  public let name: String
-
-  /// An auxiliary name or label of the item, if available.
-  public let secondaryName: String?
-
-  /// Note text.
-  public let note: String?
-
-  /// Special rules text.
-  public let rules: String?
-
-  public let errata: Errata?
-
-  private enum CodingKeys: String, CodingKey {
-    case name = "name"
-    case secondaryName = "secondary_name"
-    case note = "note"
-    case rules = "rules"
-    case errata = "errata"
-  }
-
-  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, errata: Errata? = nil) {
-      self.name = name
-      self.secondaryName = secondaryName
-      self.note = note
-      self.rules = rules
-      self.errata = errata
   }
 }
 
@@ -52480,279 +53645,6 @@ public struct FamiliarsTrickNameForTradition: Decodable, Equatable, Sendable {
   }
 }
 
-public struct HerbalAid: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, NameableTranslatable {
-
-  /// The name of the entity in the database schema.
-  public static let name = "HerbalAid"
-
-  /// The plural name of the entity in the database schema.
-  public static let namePlural = "HerbalAids"
-
-  public typealias ID = UUID
-
-  public let id: ID
-
-  /// The plant types this aid belongs to.
-  public let types: [EffectType]
-
-  /// The difficulty for this aid to craft.
-  public let craftingDifficulty: Int?
-
-  /// AP value and prerequisites of the herbal aid�s trade secret.
-  public let tradeSecret: RecipeTradeSecret?
-
-  /// The armor or weapon this herbal aid represents.
-  public let combatUse: HerbalAidCombatUse?
-
-  /// How long this herbal aid lasts.
-  public let longevity: HerbalPreservationLongevity?
-
-  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
-  public let src: PublicationRefs
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<HerbalAidTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case types = "types"
-    case craftingDifficulty = "crafting_difficulty"
-    case tradeSecret = "trade_secret"
-    case combatUse = "combatUse"
-    case longevity = "longevity"
-    case src = "src"
-    case translations = "translations"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-
-    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
-    let explicitId = if let databaseInstanceIdKey {
-      decoder.userInfo[databaseInstanceIdKey] as? String
-    } else {
-      String?.none
-    }
-    let derivedId = decoder.codingPath.last?.stringValue
-
-    guard let id = explicitId ?? derivedId else {
-      throw DatabaseInstanceIdDecodingError.missingIdentifierString
-    }
-    guard let uuid = UUID(uuidString: id) else {
-      throw DatabaseInstanceIdDecodingError.invalidUUID
-    }
-
-    self.id = uuid
-    self.types = try container.decode([EffectType].self, forKey: .types)
-    self.craftingDifficulty = try container.decodeIfPresent(Int.self, forKey: .craftingDifficulty)
-    self.tradeSecret = try container.decodeIfPresent(RecipeTradeSecret.self, forKey: .tradeSecret)
-    self.combatUse = try container.decodeIfPresent(HerbalAidCombatUse.self, forKey: .combatUse)
-    self.longevity = try container.decodeIfPresent(HerbalPreservationLongevity.self, forKey: .longevity)
-    self.src = try container.decode(PublicationRefs.self, forKey: .src)
-    self.translations = try container.decode(LocaleMap<HerbalAidTranslation>.self, forKey: .translations)
-  }
-
-  public init(id: ID, types: [EffectType], craftingDifficulty: Int? = nil, tradeSecret: RecipeTradeSecret? = nil, combatUse: HerbalAidCombatUse? = nil, longevity: HerbalPreservationLongevity? = nil, src: PublicationRefs, translations: LocaleMap<HerbalAidTranslation>) {
-      self.id = id
-      self.types = types
-      self.craftingDifficulty = craftingDifficulty
-      self.tradeSecret = tradeSecret
-      self.combatUse = combatUse
-      self.longevity = longevity
-      self.src = src
-      self.translations = translations
-  }
-}
-
-public struct HerbalAidTranslation: Decodable, Equatable, Sendable, NameableTranslation {
-
-  /// The herbal aid's name.
-  public let name: String
-
-  /// The herbal aid's description.
-  public let description: String?
-
-  /// The ingredients used to craft this herbal aid.
-  public let ingredients: [String]
-
-  /// The typical tools used to craft this.
-  public let typicalTools: [String]?
-
-  private enum CodingKeys: String, CodingKey {
-    case name = "name"
-    case description = "description"
-    case ingredients = "ingredients"
-    case typicalTools = "typical_tools"
-  }
-
-  public init(name: String, description: String? = nil, ingredients: [String], typicalTools: [String]? = nil) {
-      self.name = name
-      self.description = description
-      self.ingredients = ingredients
-      self.typicalTools = typicalTools
-  }
-}
-
-public enum HerbalAidCombatUse: Decodable, Equatable, Sendable, Hashable {
-
-  case weapon(Weapon.ID)
-
-  case armor(Armor.ID)
-
-  private enum CodingKeys: String, CodingKey {
-    case tag = "kind"
-    case weapon = "Weapon"
-    case armor = "Armor"
-  }
-
-  private enum Discriminator: String, Decodable {
-    case weapon = "Weapon"
-    case armor = "Armor"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-    let tag = try container.decode(Discriminator.self, forKey: .tag)
-    switch tag {
-    case .weapon:
-      self = .weapon(try container.decode(Weapon.ID.self, forKey: .weapon))
-    case .armor:
-      self = .armor(try container.decode(Armor.ID.self, forKey: .armor))
-    }
-  }
-
-  /// An iterable of all referenced entities.
-  public static let allEntities: [(any Entity.Type, @Sendable (UUID) -> HerbalAidCombatUse)] = [
-    (Weapon.self, HerbalAidCombatUse.weapon),
-    (Armor.self, HerbalAidCombatUse.armor),
-  ]
-}
-
-public enum HerbalPreservationLongevity: Decodable, Equatable, Sendable {
-
-  case expression(ExpressionBasedHerbalPreservationLongevity)
-
-  case indefinite(IndefiniteHerbalPreservationLongevity)
-
-  private enum CodingKeys: String, CodingKey {
-    case tag = "kind"
-    case expression = "Expression"
-    case indefinite = "Indefinite"
-  }
-
-  private enum Discriminator: String, Decodable {
-    case expression = "Expression"
-    case indefinite = "Indefinite"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-    let tag = try container.decode(Discriminator.self, forKey: .tag)
-    switch tag {
-    case .expression:
-      self = .expression(try container.decode(ExpressionBasedHerbalPreservationLongevity.self, forKey: .expression))
-    case .indefinite:
-      self = .indefinite(try container.decode(IndefiniteHerbalPreservationLongevity.self, forKey: .indefinite))
-    }
-  }
-}
-
-public struct ExpressionBasedHerbalPreservationLongevity: Decodable, Equatable, Sendable {
-
-  /// An expression that evaluates to the duration.
-  public let value: HerbalPreservationLongevityExpression
-
-  /// The duration unit.
-  public let unit: DurationUnit
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<ExpressionHerbalPreservationLongevityTranslation>?
-
-  private enum CodingKeys: String, CodingKey {
-    case value = "value"
-    case unit = "unit"
-    case translations = "translations"
-  }
-
-  public init(value: HerbalPreservationLongevityExpression, unit: DurationUnit, translations: LocaleMap<ExpressionHerbalPreservationLongevityTranslation>? = nil) {
-      self.value = value
-      self.unit = unit
-      self.translations = translations
-  }
-}
-
-public struct ExpressionHerbalPreservationLongevityTranslation: Decodable, Equatable, Sendable {
-
-  /// A replacement string.
-  public let replacement: ResponsiveTextReplace
-
-  private enum CodingKeys: String, CodingKey {
-    case replacement = "replacement"
-  }
-
-  public init(replacement: ResponsiveTextReplace) {
-      self.replacement = replacement
-  }
-}
-
-public typealias HerbalPreservationLongevityExpression = MathOperation<HerbalPreservationLongevityValue>
-
-public enum HerbalPreservationLongevityValue: Decodable, Equatable, Sendable {
-
-  case constant(Int)
-
-  case dice(Dice)
-
-  private enum CodingKeys: String, CodingKey {
-    case tag = "kind"
-    case constant = "Constant"
-    case dice = "Dice"
-  }
-
-  private enum Discriminator: String, Decodable {
-    case constant = "Constant"
-    case dice = "Dice"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-    let tag = try container.decode(Discriminator.self, forKey: .tag)
-    switch tag {
-    case .constant:
-      self = .constant(try container.decode(Int.self, forKey: .constant))
-    case .dice:
-      self = .dice(try container.decode(Dice.self, forKey: .dice))
-    }
-  }
-}
-
-public struct IndefiniteHerbalPreservationLongevity: Decodable, Equatable, Sendable, Translatable {
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<IndefiniteHerbalPreservationLongevityTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case translations = "translations"
-  }
-
-  public init(translations: LocaleMap<IndefiniteHerbalPreservationLongevityTranslation>) {
-      self.translations = translations
-  }
-}
-
-public struct IndefiniteHerbalPreservationLongevityTranslation: Decodable, Equatable, Sendable {
-
-  /// A text describing the duration.
-  public let text: ResponsiveText
-
-  private enum CodingKeys: String, CodingKey {
-    case text = "text"
-  }
-
-  public init(text: ResponsiveText) {
-      self.text = text
-  }
-}
-
 public struct HerbalPreservation: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, NameableTranslatable {
 
   /// The name of the entity in the database schema.
@@ -52900,183 +53792,6 @@ public struct HomunculusTypeTranslation: Decodable, Equatable, Sendable, Nameabl
 
   public init(name: String) {
       self.name = name
-  }
-}
-
-public struct Item: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, NameableTranslatable {
-
-  /// The name of the entity in the database schema.
-  public static let name = "Item"
-
-  /// The plural name of the entity in the database schema.
-  public static let namePlural = "Items"
-
-  public typealias ID = UUID
-
-  public let id: ID
-
-  /// The categories this item belongs to.
-  public let categories: [EquipmentCategory.ID]
-
-  /// The cost in silverthalers.
-  public let cost: Cost
-
-  /// The weight in kg.
-  public let weight: Weight
-
-  /// The complexity of crafting the item.
-  public let complexity: Complexity?
-
-  /// The structure points of the item. Use an array if the item consists of multiple components that have individual structure points.
-  public let structurePoints: StructurePoints
-
-  /// The burning time is the time how long the light source can be lit. After that time you have to use a new light source.
-  public let burningTime: BurningTime?
-
-  /// A list of stat blocks for each close combat technique this weapon can be used with.
-  public let meleeUses: [CloseCombatTechnique.ID: MeleeWeaponUse2]?
-
-  /// A list of stat blocks for each ranged combat technique this weapon can be used with.
-  public let rangedUses: [RangedCombatTechnique.ID: RangedWeaponUse2]?
-
-  /// Stats for this item being used as an armor.
-  public let armorUse: SecondaryArmor?
-
-  /// Define if during character creation this weapon can only be bought by a specific subset of characters.
-  public let restrictedTo: RestrictedTo?
-
-  /// The weapon is a known item, which implies some additional values.
-  public let knownItemSpecifics: KnownItemSpecifics?
-
-  /// The prerequisites of the item, if any. Note that this is fully separate from the prerequisites of the item’s trade secret, which are defined independently from this.
-  public let prerequisites: EquipmentPrerequisites?
-
-  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
-  public let src: PublicationRefs
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<ItemTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case categories = "categories"
-    case cost = "cost"
-    case weight = "weight"
-    case complexity = "complexity"
-    case structurePoints = "structurePoints"
-    case burningTime = "burningTime"
-    case meleeUses = "meleeUses"
-    case rangedUses = "rangedUses"
-    case armorUse = "armorUse"
-    case restrictedTo = "restrictedTo"
-    case knownItemSpecifics = "knownItemSpecifics"
-    case prerequisites = "prerequisites"
-    case src = "src"
-    case translations = "translations"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-
-    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
-    let explicitId = if let databaseInstanceIdKey {
-      decoder.userInfo[databaseInstanceIdKey] as? String
-    } else {
-      String?.none
-    }
-    let derivedId = decoder.codingPath.last?.stringValue
-
-    guard let id = explicitId ?? derivedId else {
-      throw DatabaseInstanceIdDecodingError.missingIdentifierString
-    }
-    guard let uuid = UUID(uuidString: id) else {
-      throw DatabaseInstanceIdDecodingError.invalidUUID
-    }
-
-    self.id = uuid
-    self.categories = try container.decode([EquipmentCategory.ID].self, forKey: .categories)
-    self.cost = try container.decode(Cost.self, forKey: .cost)
-    self.weight = try container.decode(Weight.self, forKey: .weight)
-    self.complexity = try container.decodeIfPresent(Complexity.self, forKey: .complexity)
-    self.structurePoints = try container.decode(StructurePoints.self, forKey: .structurePoints)
-    self.burningTime = try container.decodeIfPresent(BurningTime.self, forKey: .burningTime)
-    self.meleeUses = try container.decodeIfPresent([CloseCombatTechnique.ID: MeleeWeaponUse2].self, forKey: .meleeUses)
-    self.rangedUses = try container.decodeIfPresent([RangedCombatTechnique.ID: RangedWeaponUse2].self, forKey: .rangedUses)
-    self.armorUse = try container.decodeIfPresent(SecondaryArmor.self, forKey: .armorUse)
-    self.restrictedTo = try container.decodeIfPresent(RestrictedTo.self, forKey: .restrictedTo)
-    self.knownItemSpecifics = try container.decodeIfPresent(KnownItemSpecifics.self, forKey: .knownItemSpecifics)
-    self.prerequisites = try container.decodeIfPresent(EquipmentPrerequisites.self, forKey: .prerequisites)
-    self.src = try container.decode(PublicationRefs.self, forKey: .src)
-    self.translations = try container.decode(LocaleMap<ItemTranslation>.self, forKey: .translations)
-  }
-
-  public init(id: ID, categories: [EquipmentCategory.ID], cost: Cost, weight: Weight, complexity: Complexity? = nil, structurePoints: StructurePoints, burningTime: BurningTime? = nil, meleeUses: [CloseCombatTechnique.ID: MeleeWeaponUse2]? = nil, rangedUses: [RangedCombatTechnique.ID: RangedWeaponUse2]? = nil, armorUse: SecondaryArmor? = nil, restrictedTo: RestrictedTo? = nil, knownItemSpecifics: KnownItemSpecifics? = nil, prerequisites: EquipmentPrerequisites? = nil, src: PublicationRefs, translations: LocaleMap<ItemTranslation>) {
-      self.id = id
-      self.categories = categories
-      self.cost = cost
-      self.weight = weight
-      self.complexity = complexity
-      self.structurePoints = structurePoints
-      self.burningTime = burningTime
-      self.meleeUses = meleeUses
-      self.rangedUses = rangedUses
-      self.armorUse = armorUse
-      self.restrictedTo = restrictedTo
-      self.knownItemSpecifics = knownItemSpecifics
-      self.prerequisites = prerequisites
-      self.src = src
-      self.translations = translations
-  }
-}
-
-public typealias MeleeWeaponUse2 = MeleeWeapon
-
-public typealias RangedWeaponUse2 = RangedWeapon
-
-public struct ItemTranslation: Decodable, Equatable, Sendable, NameableTranslation {
-
-  /// The item’s name.
-  public let name: String
-
-  /// An auxiliary name or label of the item, if available.
-  public let secondaryName: String?
-
-  /// Note text.
-  public let note: String?
-
-  /// Special rules text.
-  public let rules: String?
-
-  /// The weapon advantage text.
-  public let advantage: String?
-
-  /// The weapon disadvantage text.
-  public let disadvantage: String?
-
-  /// The weapon is a known item, which implies some additional values.
-  public let knownItemSpecifics: KnownItemSpecificsTranslation?
-
-  public let errata: Errata?
-
-  private enum CodingKeys: String, CodingKey {
-    case name = "name"
-    case secondaryName = "secondaryName"
-    case note = "note"
-    case rules = "rules"
-    case advantage = "advantage"
-    case disadvantage = "disadvantage"
-    case knownItemSpecifics = "knownItemSpecifics"
-    case errata = "errata"
-  }
-
-  public init(name: String, secondaryName: String? = nil, note: String? = nil, rules: String? = nil, advantage: String? = nil, disadvantage: String? = nil, knownItemSpecifics: KnownItemSpecificsTranslation? = nil, errata: Errata? = nil) {
-      self.name = name
-      self.secondaryName = secondaryName
-      self.note = note
-      self.rules = rules
-      self.advantage = advantage
-      self.disadvantage = disadvantage
-      self.knownItemSpecifics = knownItemSpecifics
-      self.errata = errata
   }
 }
 
@@ -54526,346 +55241,3 @@ public struct SexPracticeTranslation: Decodable, Equatable, Sendable, NameableTr
       self.failed = failed
   }
 }
-
-public struct Talisman: Decodable, Equatable, Sendable, Identifiable, GeneralEntity, ReferencingPublications, NameableTranslatable {
-
-  /// The name of the entity in the database schema.
-  public static let name = "Talisman"
-
-  /// The plural name of the entity in the database schema.
-  public static let namePlural = "Talismans"
-
-  public typealias ID = UUID
-
-  public let id: ID
-
-  /// The tradition(s) the talisman belongs to.
-  public let tradition: [BlessedTradition.ID]?
-
-  /// The talisman type, if any.
-  public let type: TalismanType?
-
-  /// The activation parameters.
-  public let activation: [TalismanActivation]?
-
-  /// The AP value for the required trade secret, if possible.
-  public let apValue: Int?
-
-  public let combatUse: TalismanCombatUse?
-
-  /// References to where in which publications this entry has been defined. Entries may also be added or removed in later printings.
-  public let src: PublicationRefs
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<TalismanTranslation>
-
-  private enum CodingKeys: String, CodingKey {
-    case tradition = "tradition"
-    case type = "type"
-    case activation = "activation"
-    case apValue = "ap_value"
-    case combatUse = "combatUse"
-    case src = "src"
-    case translations = "translations"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-
-    let databaseInstanceIdKey = CodingUserInfoKey.databaseInstanceIdKey
-    let explicitId = if let databaseInstanceIdKey {
-      decoder.userInfo[databaseInstanceIdKey] as? String
-    } else {
-      String?.none
-    }
-    let derivedId = decoder.codingPath.last?.stringValue
-
-    guard let id = explicitId ?? derivedId else {
-      throw DatabaseInstanceIdDecodingError.missingIdentifierString
-    }
-    guard let uuid = UUID(uuidString: id) else {
-      throw DatabaseInstanceIdDecodingError.invalidUUID
-    }
-
-    self.id = uuid
-    self.tradition = try container.decodeIfPresent([BlessedTradition.ID].self, forKey: .tradition)
-    self.type = try container.decodeIfPresent(TalismanType.self, forKey: .type)
-    self.activation = try container.decodeIfPresent([TalismanActivation].self, forKey: .activation)
-    self.apValue = try container.decodeIfPresent(Int.self, forKey: .apValue)
-    self.combatUse = try container.decodeIfPresent(TalismanCombatUse.self, forKey: .combatUse)
-    self.src = try container.decode(PublicationRefs.self, forKey: .src)
-    self.translations = try container.decode(LocaleMap<TalismanTranslation>.self, forKey: .translations)
-  }
-
-  public init(id: ID, tradition: [BlessedTradition.ID]? = nil, type: TalismanType? = nil, activation: [TalismanActivation]? = nil, apValue: Int? = nil, combatUse: TalismanCombatUse? = nil, src: PublicationRefs, translations: LocaleMap<TalismanTranslation>) {
-      self.id = id
-      self.tradition = tradition
-      self.type = type
-      self.activation = activation
-      self.apValue = apValue
-      self.combatUse = combatUse
-      self.src = src
-      self.translations = translations
-  }
-}
-
-public struct TalismanTranslation: Decodable, Equatable, Sendable, NameableTranslation {
-
-  /// The talisman’s name.
-  public let name: String
-
-  /// The effect description.
-  public let effect: String
-
-  public let errata: Errata?
-
-  private enum CodingKeys: String, CodingKey {
-    case name = "name"
-    case effect = "effect"
-    case errata = "errata"
-  }
-
-  public init(name: String, effect: String, errata: Errata? = nil) {
-      self.name = name
-      self.effect = effect
-      self.errata = errata
-  }
-}
-
-public enum TalismanType: Decodable, Equatable, Sendable {
-
-  case mainTalisman
-
-  case talisman
-
-  case minorTalisman
-
-  case regalia
-
-  case powerfulTalisman
-
-  private enum CodingKeys: String, CodingKey {
-    case tag = "kind"
-    case mainTalisman = "MainTalisman"
-    case talisman = "Talisman"
-    case minorTalisman = "MinorTalisman"
-    case regalia = "Regalia"
-    case powerfulTalisman = "PowerfulTalisman"
-  }
-
-  private enum Discriminator: String, Decodable {
-    case mainTalisman = "MainTalisman"
-    case talisman = "Talisman"
-    case minorTalisman = "MinorTalisman"
-    case regalia = "Regalia"
-    case powerfulTalisman = "PowerfulTalisman"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-    let tag = try container.decode(Discriminator.self, forKey: .tag)
-    switch tag {
-    case .mainTalisman:
-      self = .mainTalisman
-    case .talisman:
-      self = .talisman
-    case .minorTalisman:
-      self = .minorTalisman
-    case .regalia:
-      self = .regalia
-    case .powerfulTalisman:
-      self = .powerfulTalisman
-    }
-  }
-}
-
-public struct TalismanActivation: Decodable, Equatable, Sendable {
-
-  /// The cost to activate the talisman.
-  public let cost: TalismanActivationCost
-
-  /// The duration of how long the talisman will be active.
-  public let duration: TalismanActivationDuration
-
-  private enum CodingKeys: String, CodingKey {
-    case cost = "cost"
-    case duration = "duration"
-  }
-
-  public init(cost: TalismanActivationCost, duration: TalismanActivationDuration) {
-      self.cost = cost
-      self.duration = duration
-  }
-}
-
-public struct TalismanActivationCost: Decodable, Equatable, Sendable {
-
-  /// The (numeric) cost value.
-  public let value: Int
-
-  /// The unit in which to pay the cost.
-  public let unit: DerivedCharacteristic.ID
-
-  private enum CodingKeys: String, CodingKey {
-    case value = "value"
-    case unit = "unit"
-  }
-
-  public init(value: Int, unit: DerivedCharacteristic.ID) {
-      self.value = value
-      self.unit = unit
-  }
-}
-
-public struct TalismanActivationDuration: Decodable, Equatable, Sendable {
-
-  /// The (numeric) duration value.
-  public let value: TalismanActivationDurationExpression
-
-  /// The unit of the duration.
-  public let unit: DurationUnit
-
-  private enum CodingKeys: String, CodingKey {
-    case value = "value"
-    case unit = "unit"
-  }
-
-  public init(value: TalismanActivationDurationExpression, unit: DurationUnit) {
-      self.value = value
-      self.unit = unit
-  }
-}
-
-public typealias TalismanActivationDurationExpression = MathOperation<TalismanActivationDurationExpressionValue>
-
-public enum TalismanActivationDurationExpressionValue: Decodable, Equatable, Sendable {
-
-  case constant(Int)
-
-  case qualityLevels
-
-  private enum CodingKeys: String, CodingKey {
-    case tag = "kind"
-    case constant = "Constant"
-    case qualityLevels = "QualityLevels"
-  }
-
-  private enum Discriminator: String, Decodable {
-    case constant = "Constant"
-    case qualityLevels = "QualityLevels"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-    let tag = try container.decode(Discriminator.self, forKey: .tag)
-    switch tag {
-    case .constant:
-      self = .constant(try container.decode(Int.self, forKey: .constant))
-    case .qualityLevels:
-      self = .qualityLevels
-    }
-  }
-}
-
-public struct TalismanCombatUse: Decodable, Equatable, Sendable {
-
-  /// The weight in kg.
-  public let weight: Weight
-
-  /// A list of stat blocks for each close combat technique this talisman can be used with.
-  public let meleeUses: [CloseCombatTechnique.ID: MeleeTalismanUse]?
-
-  /// A list of stat blocks for each ranged combat technique this talisman can be used with.
-  public let rangedUses: [RangedCombatTechnique.ID: RangedTalismanUse]?
-
-  /// All translations for the entry, identified by IETF language tag (BCP47).
-  public let translations: LocaleMap<TalismanCombatUseTranslation>?
-
-  private enum CodingKeys: String, CodingKey {
-    case weight = "weight"
-    case meleeUses = "meleeUses"
-    case rangedUses = "rangedUses"
-    case translations = "translations"
-  }
-
-  public init(weight: Weight, meleeUses: [CloseCombatTechnique.ID: MeleeTalismanUse]? = nil, rangedUses: [RangedCombatTechnique.ID: RangedTalismanUse]? = nil, translations: LocaleMap<TalismanCombatUseTranslation>? = nil) {
-      self.weight = weight
-      self.meleeUses = meleeUses
-      self.rangedUses = rangedUses
-      self.translations = translations
-  }
-}
-
-public typealias MeleeTalismanUse = TalismanMeleeWeapon
-
-public typealias RangedTalismanUse = TalismanRangedWeapon
-
-public struct TalismanCombatUseTranslation: Decodable, Equatable, Sendable {
-
-  /// Note text.
-  public let note: String?
-
-  /// Special rules text.
-  public let rules: String?
-
-  /// The weapon advantage text.
-  public let advantage: String?
-
-  /// The weapon disadvantage text.
-  public let disadvantage: String?
-
-  private enum CodingKeys: String, CodingKey {
-    case note = "note"
-    case rules = "rules"
-    case advantage = "advantage"
-    case disadvantage = "disadvantage"
-  }
-
-  public init(note: String? = nil, rules: String? = nil, advantage: String? = nil, disadvantage: String? = nil) {
-      self.note = note
-      self.rules = rules
-      self.advantage = advantage
-      self.disadvantage = disadvantage
-  }
-}
-
-public typealias TalismanMeleeWeapon = GenMeleeWeapon<TalismanDamage>
-
-public typealias TalismanDamage = MathOperation<TalismanDamageOption>
-
-public enum TalismanDamageOption: Decodable, Equatable, Sendable {
-
-  case random(Dice)
-
-  case constant(Int)
-
-  case qualityLevels
-
-  private enum CodingKeys: String, CodingKey {
-    case tag = "kind"
-    case random = "Random"
-    case constant = "Constant"
-    case qualityLevels = "QualityLevels"
-  }
-
-  private enum Discriminator: String, Decodable {
-    case random = "Random"
-    case constant = "Constant"
-    case qualityLevels = "QualityLevels"
-  }
-
-  public init(from decoder: Decoder) throws {
-    let container = try decoder.container(keyedBy: CodingKeys.self)
-    let tag = try container.decode(Discriminator.self, forKey: .tag)
-    switch tag {
-    case .random:
-      self = .random(try container.decode(Dice.self, forKey: .random))
-    case .constant:
-      self = .constant(try container.decode(Int.self, forKey: .constant))
-    case .qualityLevels:
-      self = .qualityLevels
-    }
-  }
-}
-
-public typealias TalismanRangedWeapon = GenRangedWeapon<TalismanDamage>

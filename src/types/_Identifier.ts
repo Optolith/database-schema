@@ -147,6 +147,7 @@ import { VampiricGift } from "./specialAbility/VampiricGift.js"
 import { Vision } from "./specialAbility/Vision.js"
 import { Spell } from "./Spell.js"
 import { State } from "./State.js"
+import { Talisman } from "./Talisman.js"
 import { TargetCategory } from "./TargetCategory.js"
 import { Adoruzepterzauber } from "./traditionArtifacts/Adoruzepterzauber.ts"
 import { ArcaneOrbEnchantment } from "./traditionArtifacts/ArcaneOrbEnchantment.js"
@@ -353,6 +354,7 @@ export const StateIdentifier: () => R = () => R(State)
 export const StationeryIdentifier: () => R = () => R(Stationery)
 export const SubBiomeIdentifier: () => R = () => R(SubBiome)
 export const SubjectIdentifier: () => R = () => R(Subject)
+export const TalismanIdentifier: () => R = () => R(Talisman)
 export const TargetCategoryIdentifier: () => R = () => R(TargetCategory)
 export const ThievesToolIdentifier: () => R = () => R(ThievesTool)
 export const ToolOfTheTradeIdentifier: () => R = () => R(ToolOfTheTrade)
