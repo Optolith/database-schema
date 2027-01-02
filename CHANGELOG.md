@@ -2,6 +2,26 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.125.0](https://github.com/Optolith/database-schema/compare/v0.124.2...v0.125.0) (2027-01-02)
+
+### ⚠ BREAKING CHANGES
+
+* allow derived trade secret entities in prerequisite options
+
+### Features
+
+* add various plant schema improvements and translations ([0b0ff80](https://github.com/Optolith/database-schema/commit/0b0ff809d566ae75a694ab5d21fcb13ba592b2b7)), closes [Optolith/database-schema#209](https://github.com/Optolith/database-schema/issues/209), references [#210](https://github.com/Optolith/database-schema/issues/210)
+* allow derived trade secret entities in prerequisite options ([b26eda0](https://github.com/Optolith/database-schema/commit/b26eda0341b380c943d84bb97eccce97b3496564)), references [#212](https://github.com/Optolith/database-schema/issues/212)
+* **swift:** countChildInstances database method ([dce483f](https://github.com/Optolith/database-schema/commit/dce483f4f4d87a7b8c1ed3a59ee4623ee0fdc2eb))
+* **swift:** countInstances database method ([5dffd9d](https://github.com/Optolith/database-schema/commit/5dffd9dadb55f895508a2bec301acc14ee4ad1bf))
+* **swift:** reimplement in Swift ([b16d725](https://github.com/Optolith/database-schema/commit/b16d725ad5bad09ab2ef059cfbd679f06bc6c3fc))
+
+### Bug Fixes
+
+* **cache:** include derived trade secrets in select options ([dce7d92](https://github.com/Optolith/database-schema/commit/dce7d9272c55c219c7e1a39a4647ce4303dd901e)), references [#211](https://github.com/Optolith/database-schema/issues/211)
+* **swift:** cache initializer needs to be public ([1dc9fca](https://github.com/Optolith/database-schema/commit/1dc9fcacf5b5c1afa838551d1634f767b35e22fa))
+* **swift:** more missing visibility indicators ([72441c9](https://github.com/Optolith/database-schema/commit/72441c9a857bae701d23fc4f80cbb4568d80c784))
+
 ## [0.124.2](https://github.com/Optolith/database-schema/compare/v0.124.1...v0.124.2) (2026-11-17)
 
 ### Bug Fixes
