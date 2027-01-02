@@ -71,9 +71,13 @@ export const createCache = (db: ReadonlyTSONDB<TSONDBTypes>): Cache => {
     throw new Error("Settings not found in the database.")
   }
 
-  const activatableSelectOptions = activatableSelectOptionsCacheBuilder(db, settings)
-  const ancestorBloodAdvantages = buildAncestorBloodAdvantagesCache(db, settings)
   const derivedTradeSecrets = buildDerivedTradeSecretsCache(db, settings)
+  const activatableSelectOptions = activatableSelectOptionsCacheBuilder(
+    db,
+    settings,
+    derivedTradeSecrets,
+  )
+  const ancestorBloodAdvantages = buildAncestorBloodAdvantagesCache(db, settings)
   const magicalAndBlessedAdvantagesAndDisadvantages =
     buildMagicalAndBlessedAdvantagesAndDisadvantagesCache(db, settings)
   const newApplicationsAndUses = buildNewApplicationsAndUsesCache(
