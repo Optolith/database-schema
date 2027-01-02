@@ -21,22 +21,22 @@ type EquipmentEntitiesWithComplexities =
         ? K
         : never
     }[EquipmentIdentifier["kind"]]
+  | "Item"
   | "SpecialAmmunition"
 
 type HerbaryEntitiesWithTradeSecrets = "Disease" | "Elixir" | "HerbalAid" | "Poison"
+
+export type DerivedTradeSecretIdentifier = Case<
+  "TradeSecret" | EquipmentEntitiesWithComplexities | HerbaryEntitiesWithTradeSecrets | "Talisman",
+  string
+>
 
 export type DerivedTradeSecretsCache = {
   equipment: { [K in EquipmentEntitiesWithComplexities]: Record<string, TradeSecret> }
   herbary: { [K in HerbaryEntitiesWithTradeSecrets]: Record<string, TradeSecret> }
   talismans: Record<string, TradeSecret>
   all: {
-    id: Case<
-      | "TradeSecret"
-      | EquipmentEntitiesWithComplexities
-      | HerbaryEntitiesWithTradeSecrets
-      | "Talisman",
-      string
-    >
+    id: DerivedTradeSecretIdentifier
     content: TradeSecret
   }[]
 }
@@ -53,6 +53,7 @@ const emptyDerivedEquipmentTradeSecretsCache: DerivedTradeSecretsCache["equipmen
   Container: {},
   IlluminationLightSource: {},
   IlluminationRefillOrSupply: {},
+  Item: {},
   Jewelry: {},
   Laboratory: {},
   Liebesspielzeug: {},
